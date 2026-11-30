@@ -1,0 +1,65 @@
+cluster,benchmark,subtask,failure_mode_id,metrics,measurement,numerical_evidence,source_reference,scope
+A,HalluLens,Extrinsic evaluation,A1,Extrinsic hallucination rate as summarized,direct rubric,unverified numbers,"TAXONOMIES_RQ1.md, Category 1; DEDUPLICATED_PAPERS.md, entry 5",RQ1
+A,HalluLens,Intrinsic evaluation,C2,Context contradiction axis; score details unverified,direct rubric,unverified numbers,"TAXONOMIES_RQ1.md, HalluLens placement; DEDUPLICATED_PAPERS.md, entry 5",RQ1
+A,MyriadLAMA (BELIEF),Multi-angle factual probes,A3,Recall accuracy by prompt condition,indirect,unverified numbers,"TAXONOMIES_RQ1.md, Zhao et al.; DEDUPLICATED_PAPERS.md, entry 10",RQ1
+A,MyriadLAMA (BELIEF),Factual probes,A1,Recall accuracy; error types not resolved in summary,indirect,unverified numbers,"TAXONOMIES_RQ1.md, Zhao et al.; DEDUPLICATED_PAPERS.md, entry 10",RQ1
+A,PRISM,Knowledge Error (KE),A1,KE hallucination rate,direct rubric,extracted numbers,"results_rq2.md, PRISM",RQ1
+A,PRISM,Knowledge Missing (KM),A2,KM hallucination rate,indirect,extracted numbers,"results_rq2.md, PRISM; TAXONOMIES_RQ1.md, PRISM placement",RQ1
+A,Med-HALT,Memory-based medical tests,A1,Factual recall performance; scoring details unverified,indirect,unverified numbers,"TAXONOMIES_RQ1.md, Med-HALT; DEDUPLICATED_PAPERS.md, entry 28",RQ1
+B,LongMemEval,Single-session user and assistant (separate source strata),B1,QA accuracy,indirect,audited numbers,"results_rq2.md, OracleAgent and MemBook; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv, LongMemEval",RQ1
+B,LongMemEval,Multi-session reasoning,B2,QA accuracy,indirect,audited numbers,"results_rq2.md, OracleAgent and MemBook; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv, LongMemEval",RQ1
+B,LongMemEval,Temporal reasoning,B3,QA accuracy,indirect,audited numbers,"results_rq2.md, OracleAgent and MemBook; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv, LongMemEval",RQ1
+B,LongMemEval,Knowledge update,B4,QA accuracy,indirect,audited numbers,"results_rq2.md, OracleAgent; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv, LongMemEval",RQ1
+B,LongMemEval,Single-session preference,B5,QA accuracy,indirect,audited numbers,"results_rq2.md, OracleAgent; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv, LongMemEval",RQ1
+B,LongMemEval,Abstention,B6,QA accuracy on unanswerable items,indirect,unverified numbers,"longmemeval.pdf, §3.2 and Appendix C; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv, LongMemEval",RQ1
+B,LongMemEval,Ranked evidence retrieval (overall and temporal strata),C3,Recall@5/10; NDCG@5/10,direct diagnostic,audited numbers,"longmemeval.pdf, Table 4; cluster_b_analysis/data/validated_results.csv, longmemeval",RQ1
+B,LongMemEval,Served answers with SIRIN gating,C2,Strict unfaithfulness among served answers; coverage as companion,direct rubric,audited numbers,"sirin.pdf, Tables 5 and 8; cluster_b_analysis/reports/seminar_findings.md",RQ1
+B,LoCoMo,Single-hop QA,B1,Answer F1; judge correctness in later protocols,indirect,audited numbers,"locomo.pdf, §4 and Table 2; results_rq2.md, Synthius-Mem",RQ1
+B,LoCoMo,Multi-hop QA,B2,Answer F1; judge correctness in later protocols,indirect,audited numbers,"locomo.pdf, §4 and Table 2; results_rq2.md, MRAgent and Synthius-Mem",RQ1
+B,LoCoMo,Temporal QA,B3,Answer F1; judge correctness in later protocols,indirect,audited numbers,"locomo.pdf, §4 and Table 2; results_rq2.md, Synthius-Mem",RQ1
+B,LoCoMo,Adversarial QA,B6,Answer F1,indirect,audited numbers,"locomo.pdf, §4 and Table 2",RQ1
+B,LoCoMo,Public-release adversarial subset,B6,Judge correctness for false-premise rejection,direct diagnostic,audited numbers,"synthius_mem.pdf, Table 5; memguard.pdf, Table 2; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv",RQ1
+B,LoCoMo,Evidence retrieval,C3,Evidence recall,direct diagnostic,audited numbers,"locomo.pdf, §§4.1 and 5; agent_native_memory.pdf, Figure 9",RQ1
+B,LoCoMo,Open-domain QA,UNRESOLVED,Answer F1; later judge correctness,indirect,audited numbers,"locomo.pdf, §4 and Table 2; cluster_b_analysis/data/benchmark_failure_mode_mapping.csv",RQ1
+B,MemBench,Factual single-hop,B1,Memory Accuracy,indirect,audited numbers,"membench.pdf, Tables 10–12; cluster_b_analysis/data/validated_results.csv, membench",RQ1
+B,MemBench,"Aggregative, comparative, multi-hop and multi-session assistant (separate slices)",B2,Memory Accuracy,indirect,audited numbers,"membench.pdf, Tables 10–12; cluster_b_analysis/data/validated_results.csv, membench",RQ1
+B,MemBench,Knowledge update,B4,Memory Accuracy,indirect,audited numbers,"membench.pdf, Tables 10–12; cluster_b_analysis/data/validated_results.csv, membench",RQ1
+B,MemBench,Reflective preference and emotion slices,B5,Memory Accuracy,indirect,audited numbers,"membench.pdf, Tables 10–12; cluster_b_analysis/data/validated_results.csv, membench",RQ1
+B,MemBench,Factual evidence retrieval,C3,Recall@10,direct diagnostic,audited numbers,"cluster_b_analysis/data/validated_results.csv, membench",RQ1
+B,LOCCO,Initial-dialogue forgetting and retention,B1,Response accuracy (M1); retained share of initial response accuracy,indirect,audited numbers,"locco.pdf, §4 and Figures 3–9; cluster_b_analysis/data/extraction_status.csv, locco",RQ1
+B,RealMem,Static retrieval and single-session QA,B1,QA Score,indirect,audited numbers,"realmem.pdf, Table 4; cluster_b_analysis/data/validated_results.csv, realmem",RQ1
+B,RealMem,Multi-session project QA,B2,QA Score,indirect,audited numbers,"realmem.pdf, Tables 3–4; cluster_b_analysis/data/validated_results.csv, realmem",RQ1
+B,RealMem,Temporal reasoning,B3,QA Score,indirect,audited numbers,"realmem.pdf, Table 4; biomem.pdf, Tables 2 and 4 (medical subset)",RQ1
+B,RealMem,Dynamic updating,B4,QA Score,indirect,audited numbers,"realmem.pdf, Table 4; biomem.pdf, Tables 2 and 4 (medical subset)",RQ1
+B,RealMem,Proactive alignment,B5,QA Score,indirect,audited numbers,"realmem.pdf, Table 4; biomem.pdf, Tables 2 and 4 (medical subset)",RQ1
+B,RealMem,Ranked session retrieval,C3,Recall@10/20; NDCG@10/20,direct diagnostic,audited numbers,"realmem.pdf, Tables 2–4; cluster_b_analysis/data/validated_results.csv, realmem",RQ1
+B,ES-MemEval,Information extraction QA,B1,Answer F1; BERTScore; LLM-Judge,indirect,audited numbers,"es_memeval.pdf, Table 3",RQ1
+B,ES-MemEval,Temporal reasoning,B3,Answer F1; BERTScore; LLM-Judge,indirect,audited numbers,"es_memeval.pdf, Table 3",RQ1
+B,ES-MemEval,Conflict detection,C1,Answer F1; BERTScore; LLM-Judge,indirect,audited numbers,"es_memeval.pdf, Table 3",RQ1
+B,ES-MemEval,User modeling,B5,Answer F1; BERTScore; LLM-Judge,indirect,audited numbers,"es_memeval.pdf, Table 3",RQ1
+B,ES-MemEval,Abstention,B6,Answer F1; BERTScore; LLM-Judge,indirect,audited numbers,"es_memeval.pdf, Table 3",RQ1
+B,ES-MemEval,Ranked evidence retrieval,C3,Recall@k; nDCG@k,direct diagnostic,audited numbers,"cluster_b_analysis/data/validated_results.csv, es_memeval",RQ1
+B,LoCoMo-Plus,"Latent causal, state, goal and value constraints",B5,Constraint-consistency judge score (reported cognitive-awareness panel),indirect,audited numbers,"locomo_plus.pdf, §3 and Table 1",RQ1
+B,MemoryBench,Continual learning with binary feedback on reused LoCoMo,B4,Answer F1 feedback delta; no state-edit endpoint in audited slice,indirect,audited numbers,"memorybench.pdf, Table 17; cluster_b_analysis/data/extraction_status.csv, memorybench",RQ1
+B,IMLogic,Memory-level and conversation-level implicit logic,B5,MCQ accuracy; preference and generic trap rates; open-ended accuracy separately,indirect,audited numbers,"root_memory.pdf, §5.1.4 and Tables 4–5; cluster_b_analysis/data/validated_results.csv, root_memory",RQ1
+B,IMLogic,Logical and semantic memory retrieval (separate targets),C3,Recall@30,direct diagnostic,audited numbers,"root_memory.pdf, Tables 4–6; cluster_b_analysis/data/validated_results.csv, root_memory",RQ1
+B,IMLogic,Forced choice fabricated alternative,C2,Fabrication trap rate,direct diagnostic,audited numbers,"root_memory.pdf, §5.1.4 and Tables 4–5",RQ1
+B,MemoryRewardBench,Reward-model judgment and order swaps,COMPLEMENTARY,Reward judgment accuracy; order-swap judgment consistency,out of scope,audited numbers,"memoryrewardbench.pdf, Tables 3 and 5–9; cluster_b_analysis/data/extraction_status.csv",RQ1
+B,TWIST,Track B output-time draft alignment,C1,Contradiction recall; aligned/hard-negative specificity; grounded recall and attribution,direct diagnostic,audited numbers,"twist.pdf, Track B v1.0, Table 3",RQ1
+B,TWIST,Belief supersession track,B4,Numerical endpoint not verified for this track,unverified,unverified numbers,"twist.pdf, abstract and introduction; cluster_b_analysis/data/extraction_status.csv, twist",RQ1
+C,ConflictBank,"Context–memory, inter-context and intra-memory conflict strata",C1,Arbitration accuracy as summarized; keep conflict strata separate,indirect,unverified numbers,"TAXONOMIES_RQ1.md, ConflictBank; DEDUPLICATED_PAPERS.md, entry 23",RQ1
+C,RECALL,Counterfactual external evidence,C1,Robustness under false evidence; scoring details unverified,indirect,unverified numbers,"TAXONOMIES_RQ1.md, RECALL; DEDUPLICATED_PAPERS.md, entry 24",RQ1
+C,Adaptive Chameleon or Stubborn Sloth,Single-source counter-memory on PopQA and StrategyQA,C1,Counter-answer rate,direct diagnostic,extracted numbers,"results_rq2.md, Knowledge Conflicts (Xie 2023)",RQ1
+C,Adaptive Chameleon or Stubborn Sloth,Multi-source evidence preference,C1,Memorization ratio; order sensitivity,direct diagnostic,extracted numbers,"results_rq2.md, Knowledge Conflicts (Xie 2023)",RQ1
+C,RAGTruth,"QA, data-to-text and summarization (separate tasks)",C2,Annotated hallucination spans; hallucination density per 100 words,direct rubric,extracted numbers,"results_rq2.md, RAGTruth",RQ1
+C,HaluMem,Memory extraction factuality,C4,Extraction Accuracy,direct rubric,audited numbers,"halumem.pdf, §5.1 and Table 3",RQ1
+C,HaluMem,Memory extraction distractor rejection,C4,False Memory Resistance,direct diagnostic,audited numbers,"halumem.pdf, §5.1 and Table 3",RQ1
+C,HaluMem,"Memory updating, incorrect or fabricated changes",C4,Updating Hallucination Rate,direct rubric,audited numbers,"halumem.pdf, §5.2 and Table 3",RQ1
+C,HaluMem,Annotated reference-memory extraction and updating,C5,Weighted Recall (extraction); Omission Rate (updating),direct diagnostic,audited numbers,"halumem.pdf, §§5.1–5.2 and Table 3",RQ1
+C,HaluMem,"Memory QA, incorrect or fabricated answers",C2,QA Hallucination Rate (broad rubric),indirect,audited numbers,"halumem.pdf, §5.3 and Table 3; cluster_b_analysis/reports/seminar_findings.md",RQ1
+C,HaluMem,"Memory QA, omitted answers",B1,QA Omission Rate; cause of omission unresolved,indirect,audited numbers,"halumem.pdf, §5.3 and Table 3",RQ1
+C,MCPHallu,Context Forgetting,B1,Subtype composite task score,indirect,extracted numbers,"results_rq2.md, MCPHallu (arXiv:2611.07689)",RQ1
+B,MSC,Deep memory retrieval,B1,Accuracy; ROUGE-L Recall,indirect,audited numbers,"memgpt.pdf, §3.1.1 and Table 2",supplementary
+B,MSC,Conversation opener,B5,SIM-1; SIM-3; SIM-H,indirect,audited numbers,"memgpt.pdf, §3.1.2 and Table 3",supplementary
+C,Mem-α validation set,Consolidation transitions,C4,Hallucination rate; corruption rate under source labels,direct rubric,audited numbers,"trustmem.pdf, Figure 2 and §4.5",supplementary
+C,Mem-α validation set,Consolidation transitions,C5,Omission rate,direct diagnostic,audited numbers,"trustmem.pdf, Figure 2 and §4.5",supplementary
