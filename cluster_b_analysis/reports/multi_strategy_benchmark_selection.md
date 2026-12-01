@@ -1,6 +1,6 @@
 # RQ3 benchmark selection across five strategies
 
-**Recommendation.** Use **maximum architectures per type** as the main RQ3 strategy. It gives the broadest individual matched rankings and includes MemOS wherever the verified panels allow. Use the **minimum-benchmark assignment** if workload is the deciding constraint. It retains the same total of 43 architecture–type entries across six benchmarks and eight source papers, with three fewer distinct designs. Use the overlap assignment for a focused discussion of architecture profiles across types. [Detailed mapping](multi_strategy_benchmark_mapping.csv) · [Strategy summary](benchmark_selection_strategy_summary.csv)
+**Recommendation.** Maximum architectures and minimum benchmarks now select the same panels. They retain 43 architecture–type entries across six benchmarks and eight source papers. Use the overlap assignment to prioritize recurring designs across types. [Detailed mapping](multi_strategy_benchmark_mapping.csv) · [Strategy summary](benchmark_selection_strategy_summary.csv)
 
 ## Common eligible panels
 
@@ -12,11 +12,11 @@ A directly comparable result can still be a **proxy** for the failure type. For 
 
 **Parametric comparisons.** The Xie closed-book PopQA extract names five LLMs with explicit P01 scores on the same endpoint. The PRISM extract names two LLMs with explicit main-study P02 KM scores. The earlier metrics reference listed PRISM KE as a P01 source. Here its exact directly comparable KE roster remains unverified because the extract gives one identifiable main-study KE result and describes another KE result in an intervention ablation. The 24-model PRISM study roster is broader than the subtype-specific scores recoverable from the extract. Both selected empirical LLM panels remain outside architecture counts and recurrence. [RQ2 result extracts](../../results_rq2.md) · [Original benchmark mapping](original_failure_mode_benchmark_mapping.csv)
 
-**Citation access.** OpenAlex, Semantic Scholar and Crossref each failed the access probe with HTTP 403 from the environment’s proxy on 1 December 2026. The citation CSV records publication identities from the repository and OpenAlex lookup URLs where an identifier is known. Blank counts mean unavailable. The original source for the Mem-α validation set remains unresolved, so the set retains its own row with TRUSTMEM recorded as the source of the comparison endpoint only. Separate conference and arXiv versions count once per original study. The citation strategy shows seven provisional breadth fallbacks and five choices fixed by eligibility. No selected workload has a verified citation count. [Citation metadata](benchmark_citation_metadata.csv)
+**Citation source.** All ten counts were manually retrieved from Google Scholar on 1 December 2026 and matched to the original publications by arXiv ID or DOI. Google Scholar is the sole bibliometric source. Mem-α supplies the publication identity for its validation set, and TRUSTMEM Figure 2 supplies the eligible evaluation results. All 12 citation-based choices are resolved. Five types have only one eligible benchmark. [Citation metadata](benchmark_citation_metadata.csv)
 
 ## Selected benchmark by type
 
-Parentheses give the architecture count, or the LLM count where indicated. Panel IDs tie each cell to its exact subtask, metric, source and system names. A dagger marks a provisional citation fallback.
+Parentheses give the architecture count, or the LLM count where indicated. Panel IDs tie each cell to its exact subtask, metric, source and system names.
 
 | Type | Citation-based | Maximum architectures | MemOS inclusion | Minimum benchmarks | Maximum architecture overlap |
 |---|---|---|---|---|---|
@@ -24,15 +24,15 @@ Parentheses give the architecture count, or the LLM count where indicated. Panel
 | P02 Knowledge-missing behavior | PRISM (2 LLMs, RQ3-163) | PRISM (2 LLMs, RQ3-163) | PRISM (2 LLMs, RQ3-163) | PRISM (2 LLMs, RQ3-163) | PRISM (2 LLMs, RQ3-163) |
 | P03 Cue-dependent recall instability | Unrankable | Unrankable | Unrankable | Unrankable | Unrankable |
 | P04 Stale parametric recall after correction | Unrankable | Unrankable | Unrankable | Unrankable | Unrankable |
-| L01 Loss of explicit episodic detail | HaluMem† (5, RQ3-040) | HaluMem (5, RQ3-040) | HaluMem (5, RQ3-040) | LoCoMo (5, RQ3-046) | MemBench (4, RQ3-049) |
-| L02 Cross-episode synthesis failure | LongMemEval† (5, RQ3-062) | LongMemEval (5, RQ3-062) | LongMemEval (5, RQ3-062) | LoCoMo (5, RQ3-059) | LongMemEval (5, RQ3-062) |
-| L03 Temporal misbinding | LongMemEval† (5, RQ3-078) | LongMemEval (5, RQ3-078) | LongMemEval (5, RQ3-078) | LoCoMo (5, RQ3-075) | LongMemEval (5, RQ3-078) |
-| L04 Stale episodic state after update | MemBench† (4, RQ3-083) | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) |
-| L05 Failure to apply prior preferences or constraints | IMLogic† (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) |
+| L01 Loss of explicit episodic detail | LoCoMo (5, RQ3-046) | LoCoMo (5, RQ3-046) | HaluMem (5, RQ3-040) | LoCoMo (5, RQ3-046) | LoCoMo (5, RQ3-046) |
+| L02 Cross-episode synthesis failure | LoCoMo (5, RQ3-059) | LoCoMo (5, RQ3-059) | LoCoMo (5, RQ3-059) | LoCoMo (5, RQ3-059) | MemBench (4, RQ3-063) |
+| L03 Temporal misbinding | LoCoMo (5, RQ3-075) | LoCoMo (5, RQ3-075) | LoCoMo (5, RQ3-075) | LoCoMo (5, RQ3-075) | LoCoMo (5, RQ3-075) |
+| L04 Stale episodic state after update | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) | MemBench (4, RQ3-083) |
+| L05 Failure to apply prior preferences or constraints | MemBench (4, RQ3-153) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) |
 | L06 Unsupported commitment on unanswerable history | LoCoMo (2, RQ3-158) | LoCoMo (2, RQ3-158) | LoCoMo (2, RQ3-158) | LoCoMo (2, RQ3-158) | LoCoMo (2, RQ3-158) |
 | E01 Missed conflict or wrong-source reliance | Unrankable | Unrankable | Unrankable | Unrankable | Unrankable |
-| E02 Unsupported or contradictory output | IMLogic† (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) |
-| E03 Required evidence not selected | LoCoMo† (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) |
+| E02 Unsupported or contradictory output | HaluMem (5, RQ3-003) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) |
+| E03 Required evidence not selected | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) |
 | E04 Unsupported or corrupted memory writes | Mem-α validation set (2, RQ3-032) | Mem-α validation set (2, RQ3-032) | Mem-α validation set (2, RQ3-032) | Mem-α validation set (2, RQ3-032) | Mem-α validation set (2, RQ3-032) |
 | E05 Required memory writes or edits omitted | Mem-α validation set (2, RQ3-036) | Mem-α validation set (2, RQ3-036) | Mem-α validation set (2, RQ3-036) | Mem-α validation set (2, RQ3-036) | Mem-α validation set (2, RQ3-036) |
 
@@ -42,26 +42,36 @@ Mean and median refer to the ten architecture rankings. All strategies cover the
 
 | Strategy | Types | Benchmarks / source papers | Designs / LLMs | Architecture–type entries | Mean / median panel | Direct / proxy types | MemOS types | Designs in ≥2 / ≥3 / ≥4 / ≥5 | Designs once | Repeat appearances | Cross-type overlap | Recurring competitor pairs / pair overlap |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citation-based | 12 | 8 / 9 | 21 / 7 | 43 | 4.3 / 4.5 | 5 / 7 | 4 | 12 / 4 / 3 / 2 | 9 | 22 | 42 | 31 / 44 |
-| Maximum architectures | 12 | 8 / 9 | 21 / 7 | 43 | 4.3 / 4.5 | 5 / 7 | 4 | 12 / 4 / 3 / 2 | 9 | 22 | 42 | 31 / 44 |
-| MemOS inclusion | 12 | 8 / 9 | 21 / 7 | 43 | 4.3 / 4.5 | 5 / 7 | 4 | 12 / 4 / 3 / 2 | 9 | 22 | 42 | 31 / 44 |
+| Citation-based | 12 | 6 / 8 | 18 / 7 | 38 | 3.8 / 4.0 | 4 / 8 | 2 | 12 / 5 / 2 / 1 | 6 | 20 | 32 | 17 / 37 |
+| Maximum architectures | 12 | 6 / 8 | 18 / 7 | 43 | 4.3 / 4.5 | 5 / 7 | 3 | 12 / 7 / 2 / 2 | 6 | 25 | 51 | 31 / 64 |
+| MemOS inclusion | 12 | 7 / 9 | 21 / 7 | 43 | 4.3 / 4.5 | 5 / 7 | 4 | 12 / 4 / 3 / 2 | 9 | 22 | 42 | 31 / 44 |
 | Minimum benchmarks | 12 | 6 / 8 | 18 / 7 | 43 | 4.3 / 4.5 | 5 / 7 | 3 | 12 / 7 / 2 / 2 | 6 | 25 | 51 | 31 / 64 |
-| Maximum architecture overlap | 12 | 7 / 8 | 18 / 7 | 42 | 4.2 / 4.0 | 5 / 7 | 3 | 16 / 4 / 2 / 1 | 2 | 24 | 39 | 37 / 48 |
+| Maximum architecture overlap | 12 | 6 / 8 | 18 / 7 | 42 | 4.2 / 4.0 | 5 / 7 | 3 | 16 / 4 / 2 / 1 | 2 | 24 | 39 | 37 / 48 |
 
 Repeat appearances count each design’s appearances beyond its first. Cross-type overlap counts the pairs of types linked by each design. The competitor columns count unique design pairs recurring in at least two types and the total pairs of types linked by those competitors. The summary CSV lists exact type IDs for each architecture and recurring competitor pair.
 
 ## Strategy trade-offs
 
-**Citation-based and maximum architectures.** The provisional citation mapping is identical to maximum architectures. Unavailable counts could change E02, E03 and L01–L05. Maximum architectures sorts by comparable panel size, then measurement directness, known citations and experimental documentation. Five types have direct endpoints in this assignment, including false-premise rejection, evidence retrieval and explicit memory diagnostics. A difference in panel size can matter more than citation popularity for choosing a useful RQ3 comparison.
+**Changes after adding citations.** All entries below are benchmark changes. Other selected panels stayed the same.
 
-**MemOS inclusion.** This architecture-focused strategy also returns the maximum-architecture assignment, so the breadth cost is **zero**. It maximizes confirmed MemOS coverage at **four types**.
+| Strategy | Benchmark changes by type |
+|---|---|
+| Citation-based | L01 HaluMem → LoCoMo. L02 and L03 LongMemEval → LoCoMo. L05 IMLogic → MemBench. E02 IMLogic → HaluMem. |
+| Maximum architectures | L01 HaluMem → LoCoMo. L02 and L03 LongMemEval → LoCoMo. |
+| MemOS inclusion | L02 and L03 LongMemEval → LoCoMo. |
+| Minimum benchmarks | No changes. |
+| Maximum architecture overlap | L01 MemBench → LoCoMo. L02 LongMemEval → MemBench. L03 LongMemEval → LoCoMo. |
+
+The citation-based strategy selects the most cited eligible benchmark per type. Its selections cover 38 architecture–type entries and two MemOS types. L04 and E03 retain their previous benchmarks after applying citations. Maximum architectures sorts by comparable panel size, then measurement directness, citations and experimental documentation.
+
+**MemOS inclusion.** This strategy maximizes confirmed MemOS coverage at **four types** and retains 43 architecture–type entries. It selects HaluMem for L01, where maximum architectures selects a five-design LoCoMo panel.
 
 | Type | Benchmark | Other architectures in MemOS’s panel |
 |---|---|---|
-| L01 | HaluMem | Mem0, Memobase, Supermemory, Zep |
-| L05 | IMLogic | A-Mem, EverMemOS, LightMem, Mem0, T-Mem, TACITREE |
-| E02 | IMLogic | A-Mem, EverMemOS, LightMem, Mem0, T-Mem, TACITREE |
-| E03 | LoCoMo | A-Mem, LightMem, MemTree |
+| L01 | LoCoMo (5, RQ3-046) | LoCoMo (5, RQ3-046) | HaluMem (5, RQ3-040) | LoCoMo (5, RQ3-046) | LoCoMo (5, RQ3-046) |
+| L05 | MemBench (4, RQ3-153) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) | IMLogic (7, RQ3-088) |
+| E02 | HaluMem (5, RQ3-003) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) | IMLogic (7, RQ3-005) |
+| E03 | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) | LoCoMo (4, RQ3-021) |
 
 Existing E04/E05 HaluMem write scores and L03/L04 figures for MemOS have no strict eligible MemOS panel. L02/L06 lack audited subtype scores for MemOS in the selection matrices. E01 lacks an eligible panel. The two P rankings concern underlying LLMs, with P03/P04 unresolved at the corpus level. These evidence gaps leave applicability open. [Architecture coverage](failure_mode_architecture_coverage.csv)
 
@@ -76,16 +86,16 @@ Existing E04/E05 HaluMem write scores and L03/L04 figures for MemOS have no stri
 
 **Maximum architecture overlap.** The exact search considers 128 assignments after compressing equivalent architecture sets and requiring every panel to retain all but at most one design from the type’s largest eligible panel. The objective first maximizes architectures appearing in at least two rankings. Ties favor repeat appearances, recurring competitor pairs, architecture diversity, total panel breadth and cross-type overlap. Directness, citations and documentation break remaining ties. The unguarded exhaustive search across 155,520 assignments yields the same selection. The two parametric panels remain fixed.
 
-Relative to maximum architectures, the overlap strategy trades HaluMem L01’s five-system omission-rate panel for MemBench’s four-system single-hop accuracy panel. Memobase, Supermemory and Zep drop out of the selected designs, and MemOS remains eligible for three types. The new panel yields 16 recurring designs and 37 distinct recurring competitor pairs. A-Mem and Mem0 co-occur on four types. The exact subtype membership for each design is below and in the CSV.
+Relative to maximum architectures, the overlap strategy trades LoCoMo’s five-design L02 panel for a four-design MemBench panel. It yields 16 recurring designs and 37 distinct recurring competitor pairs. A-Mem and Mem0 co-occur on four types.
 
 | Ranked types | Architectures in the maximum-overlap assignment |
 |---:|---|
-| 6 | A-Mem (L02, L03, L05, L06, E02, E03) |
-| 4 | Mem0 (L02, L03, L05, E02) |
+| 6 | A-Mem (L01, L03, L05, L06, E02, E03) |
+| 4 | Mem0 (L01, L03, L05, E02) |
 | 3 | LightMem (L05, E02, E03), MemOS (L05, E02, E03) |
-| 2 | EverMemOS (L05, E02), Generative Agents (L01, L04), LangMem (L02, L03), MEM1 (E04, E05), MRAgent (L02, L03), MemAgent (E04, E05), MemGPT (L01, L04), MemoryBank (L01, L04), MemoryOS (L02, L03), SCMemory (L01, L04), T-Mem (L05, E02), TACITREE (L05, E02) |
+| 2 | EverMemOS (L05, E02), Generative Agents (L02, L04), LangMem (L01, L03), MEM1 (E04, E05), MRAgent (L01, L03), MemAgent (E04, E05), MemGPT (L02, L04), MemoryBank (L02, L04), MemoryOS (L01, L03), SCMemory (L02, L04), T-Mem (L05, E02), TACITREE (L05, E02) |
 | 1 | MemGuard (L06), MemTree (E03) |
 
-Optimizing cross-type overlap first gives **61** shared-design type pairs instead of **39**, with **12** recurring designs instead of **16**. It uses LoCoMo for L01 and the medical RealMem panel for L04. The breadth cost remains one architecture–type entry, now at L04. This alternative favors a smaller group appearing on more types. [Both overlap assignments](benchmark_selection_strategy_summary.csv)
+Optimizing cross-type overlap first gives **61** shared-design type pairs instead of **39**, with **12** recurring designs instead of **16**. It uses LoCoMo for L01–L03 and the medical RealMem panel for L04. The breadth cost remains one architecture–type entry, now at L04. This alternative favors a smaller group appearing on more types. [Both overlap assignments](benchmark_selection_strategy_summary.csv)
 
-Use maximum architectures for the primary per-type rankings, minimum benchmarks to reduce the number of workloads, and maximum overlap to examine the same designs across types. The MemOS strategy is suitable for the targeted MemOS question. Citation-based selection remains provisional until citation counts are available. Across all strategies, compare scores only within the selected panel. A numeric rank reflects the chosen endpoint and set of comparators. Shared architecture names alone provide no common cross-benchmark performance scale.
+Use maximum architectures for the primary per-type rankings, minimum benchmarks to reduce the number of workloads, and maximum overlap to examine the same designs across types. The MemOS strategy is suitable for the targeted MemOS question. Across all strategies, compare scores only within the selected panel. A numeric rank reflects the chosen endpoint and set of comparators. Shared architecture names alone provide no common cross-benchmark performance scale.
