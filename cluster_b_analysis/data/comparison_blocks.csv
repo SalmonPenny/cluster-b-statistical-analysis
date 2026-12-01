@@ -1,0 +1,157 @@
+paper_id,benchmark,cohort_group,block_id,table_id,metrics,configurations,graph_eligible
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-deepseek-chat,Figure 9(a),Answer F1,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-deepseek-chat,Figure 9(b),Evidence Recall,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-gpt-5.4,Figure 9(a),Answer F1,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-gpt-5.4,Figure 9(b),Evidence Recall,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-gpt-5.4-mini,Figure 9(a),Answer F1,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-gpt-5.4-mini,Figure 9(b),Evidence Recall,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-qwen3-8b,Figure 9(a),Answer F1,5,yes
+agent_native_memory,LoCoMo,agent_native_memory-locomo-cohort-overlap-unresolved,agent_native_memory-locomo-fig9-qwen3-8b,Figure 9(b),Evidence Recall,5,yes
+biomem,RealMem,biomem-realmem-medical-question-cohort,biomem-realmem-medical-huatuogpt-3-27b,Table 2,Memory Recall; QA Score,3,yes
+biomem,RealMem,biomem-realmem-medical-question-cohort,biomem-realmem-medical-huatuogpt-3-27b,Table 4,Memory Recall; QA Score,4,yes
+biomem,RealMem,biomem-realmem-medical-question-cohort,biomem-realmem-medical-meditron3-qwen2-5-14b,Table 2,Memory Recall; QA Score,4,yes
+biomem,RealMem,biomem-realmem-medical-question-cohort,biomem-realmem-medical-qwen3-30b-a3b-instruct-2507,Table 2,Memory Recall; QA Score,4,yes
+biomem,RealMem,biomem-realmem-medical-question-cohort,biomem-realmem-medical-qwen3-8b,Table 2,Memory Recall; QA Score,4,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-gpt-3.5-turbo,Table 7,Observation Recall; Observation Weighted Score,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-gpt-3.5-turbo,Table 8,Emotional Support Rating; Long-term Memory Rating; Personalization Rating,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-gpt-4o,Table 7,Observation Recall; Observation Weighted Score,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-gpt-4o,Table 8,Emotional Support Rating; Long-term Memory Rating; Personalization Rating,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-mistral-24b,Table 7,Observation Recall; Observation Weighted Score,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-mistral-24b,Table 8,Emotional Support Rating; Long-term Memory Rating; Personalization Rating,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-mistral-8b,Table 7,Observation Recall; Observation Weighted Score,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-mistral-8b,Table 8,Emotional Support Rating; Long-term Memory Rating; Personalization Rating,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-phi-3-medium,Table 7,Observation Recall; Observation Weighted Score,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-dialogue-generation,es_memeval-dialogue-phi-3-medium,Table 8,Emotional Support Rating; Long-term Memory Rating; Personalization Rating,3,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-context-mistral-24b,Table 5,Answer F1; BERTScore; LLM-Judge,3,no
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-context-mistral-8b,Table 5,Answer F1; BERTScore; LLM-Judge,3,no
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-gpt-3.5-turbo,Table 3,Answer F1; BERTScore; LLM-Judge,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-gpt-4o,Table 3,Answer F1; BERTScore; LLM-Judge,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-mistral-24b,Table 3,Answer F1; BERTScore; LLM-Judge,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-mistral-8b,Table 3,Answer F1; BERTScore; LLM-Judge,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-phi-3-medium,Table 3,Answer F1; BERTScore; LLM-Judge,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-retrieval-round-level,Table 4,Answer F1; BERTScore; LLM-Judge; Recall@k; nDCG@k,3,no
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-retrieval-session-level,Table 4,Answer F1; BERTScore; LLM-Judge; Recall@k; nDCG@k,3,no
+es_memeval,ES-MemEval,es_memeval-evoemo-qa,es_memeval-qa-retrieval-turn-level,Table 4,Answer F1; BERTScore; LLM-Judge; Recall@k; nDCG@k,3,no
+es_memeval,ES-MemEval,es_memeval-evoemo-summarization,es_memeval-summarization-gpt-3.5-turbo,Table 6,Event F1; Event Precision; Event Recall; ROUGE-1; ROUGE-2; ROUGE-L; Summary LLM Rating,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-summarization,es_memeval-summarization-gpt-4o,Table 6,Event F1; Event Precision; Event Recall; ROUGE-1; ROUGE-2; ROUGE-L; Summary LLM Rating,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-summarization,es_memeval-summarization-mistral-24b,Table 6,Event F1; Event Precision; Event Recall; ROUGE-1; ROUGE-2; ROUGE-L; Summary LLM Rating,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-summarization,es_memeval-summarization-mistral-8b,Table 6,Event F1; Event Precision; Event Recall; ROUGE-1; ROUGE-2; ROUGE-L; Summary LLM Rating,2,yes
+es_memeval,ES-MemEval,es_memeval-evoemo-summarization,es_memeval-summarization-phi-3-medium,Table 6,Event F1; Event Precision; Event Recall; ROUGE-1; ROUGE-2; ROUGE-L; Summary LLM Rating,2,yes
+halumem,HaluMem,halumem-v3-shared-20-user-reference-cohort,halumem-long-original,Table 3,Accuracy; Hallucination rate; Omission rate,5,yes
+halumem,HaluMem,halumem-v3-shared-20-user-reference-cohort,halumem-medium-original,Table 3,Accuracy; Hallucination rate; Omission rate,6,yes
+locomo,LoCoMo,locomo-original-qa,locomo-original-qa,Table 2,Answer F1,4,no
+locomo,LoCoMo,locomo-original-qa,locomo-original-rag,Table 3,Answer F1; Recall@10; Recall@25; Recall@5; Recall@50,11,no
+locomo_plus,LoCoMo,locomo_plus-matched-benchmark-evaluations,locomo_plus-locomo-factual-qa,Table 1,Constraint-consistency judge score,7,yes
+locomo_plus,LoCoMo-Plus,locomo_plus-matched-benchmark-evaluations,locomo_plus-locomo-plus-cognitive-qa,Table 1,Constraint-consistency judge score,7,yes
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-GPT-4o-k10,Table 3,Accuracy,5,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-GPT-4o-k5,Table 3,Accuracy,5,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-L3.1 70B-k10,Table 3,Accuracy,5,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-L3.1 70B-k5,Table 3,Accuracy,5,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-L3.1 8B-k10,Table 3,Accuracy,5,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-L3.1 8B-k5,Table 3,Accuracy,5,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-round-retrieval,Table 3,NDCG@10; NDCG@5; Recall@10; Recall@5,10,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-GPT-4o-k10,Table 3,Accuracy,7,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-GPT-4o-k5,Table 3,Accuracy,7,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-L3.1 70B-k10,Table 3,Accuracy,7,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-L3.1 70B-k5,Table 3,Accuracy,7,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-L3.1 8B-k10,Table 3,Accuracy,7,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-L3.1 8B-k5,Table 3,Accuracy,7,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-t3-session-retrieval,Table 3,NDCG@10; NDCG@5; Recall@10; Recall@5,14,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-temporal-round-k10,Table 4,NDCG@10; Recall@10,6,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-temporal-round-k5,Table 4,NDCG@5; Recall@5,6,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-temporal-session-k10,Table 4,NDCG@10; Recall@10,6,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-m-temporal-session-k5,Table 4,NDCG@5; Recall@5,6,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-M:Llama-3.2-1B-Instruct,Table 8,Accuracy,2,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-M:Llama-3.2-3B-Instruct,Table 8,Accuracy,2,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-M:Mistral-Nemo-Instruct-2407,Table 8,Accuracy,2,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-M:Phi-3.5-mini-instruct,Table 8,Accuracy,2,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-M:Qwen2.5-7B,Table 8,Accuracy,2,no
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-S:Llama-3.2-1B-Instruct,Table 8,Accuracy,4,yes
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-S:Llama-3.2-3B-Instruct,Table 8,Accuracy,4,yes
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-S:Mistral-Nemo-Instruct-2407,Table 8,Accuracy,4,yes
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-S:Phi-3.5-mini-instruct,Table 8,Accuracy,4,yes
+longmemeval,LongMemEval,longmemeval-original-questions,longmemeval-t8-LongMemEval-S:Qwen2.5-7B,Table 8,Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-appendix-table-10-participation-qwen2.5-7b-instruct,Table 10,Memory Accuracy,7,no
+membench,MemBench,membench-sampled-membench-inputs,membench-appendix-table-11-participation-qwen2.5-7b-instruct,Table 11,Memory Accuracy,7,no
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-observation-1k-qwen2.5-7b-instruct,Table 3,Memory Accuracy,6,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-observation-sub-dataset-1-glm-4-9b-chat,Table 5,Memory Accuracy; Read time; Write time,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-observation-sub-dataset-1-gpt-4o-mini,Table 5,Memory Accuracy; Read time; Write time,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-observation-sub-dataset-1-meta-llama-3.1-8b-instruct,Table 5,Memory Accuracy; Read time; Write time,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-observation-timing-size-unlabelled-qwen2.5-7b-instruct,Table 3,Read time; Write time,5,no
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-participation-100k-qwen2.5-7b-instruct,Table 3,Memory Accuracy,6,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-participation-10k-qwen2.5-7b-instruct,Table 3,Memory Accuracy,6,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-participation-sub-dataset-1-glm-4-9b-chat,Table 5,Memory Accuracy; Read time; Write time,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-participation-sub-dataset-1-gpt-4o-mini,Table 5,Memory Accuracy; Read time; Write time,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-participation-sub-dataset-1-meta-llama-3.1-8b-instruct,Table 5,Memory Accuracy; Read time; Write time,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-factual-participation-timing-size-unlabelled-qwen2.5-7b-instruct,Table 3,Read time; Write time,7,no
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-observation-sub-dataset-1-glm-4-9b-chat,Table 5,Memory Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-observation-sub-dataset-1-gpt-4o-mini,Table 5,Memory Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-observation-sub-dataset-1-meta-llama-3.1-8b-instruct,Table 5,Memory Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-observation-timing-size-unlabelled-qwen2.5-7b-instruct,Table 4,Read time; Write time,5,no
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-participation-100k-qwen2.5-7b-instruct,Table 4,Memory Accuracy,6,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-participation-sub-dataset-1-glm-4-9b-chat,Table 5,Memory Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-participation-sub-dataset-1-gpt-4o-mini,Table 5,Memory Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-participation-sub-dataset-1-meta-llama-3.1-8b-instruct,Table 5,Memory Accuracy,4,yes
+membench,MemBench,membench-sampled-membench-inputs,membench-reflective-participation-timing-size-unlabelled-qwen2.5-7b-instruct,Table 4,Read time; Write time,5,no
+membook,HaluMem,membook:HaluMem,membook-halu-long-ablation-a,Table 4a,F1,5,no
+membook,HaluMem,membook:HaluMem,membook-halu-long-ablation-b,Table 4b,Accuracy,7,no
+membook,HaluMem,membook:HaluMem,membook-halu-medium-ablation-a,Table 4a,F1,5,no
+membook,HaluMem,membook:HaluMem,membook-halu-medium-ablation-b,Table 4b,Accuracy,7,no
+memgpt,MSC,memgpt-msc-dmr-items,memgpt-msc-dmr-gpt-3-5-turbo,Table 2,Accuracy; ROUGE-L Recall,2,yes
+memgpt,MSC,memgpt-msc-dmr-items,memgpt-msc-dmr-gpt-4,Table 2,Accuracy; ROUGE-L Recall,2,yes
+memgpt,MSC,memgpt-msc-dmr-items,memgpt-msc-dmr-gpt-4-turbo,Table 2,Accuracy; ROUGE-L Recall,2,yes
+memguard,HaluMem,halumem-v3-shared-20-user-reference-cohort,memguard-halu-medium-gpt-4-1-mini,Table 1,Accuracy; Extraction accuracy; F1; Hallucination rate; Omission rate; Recall; Target precision; Weighted recall,2,no
+memguard,LoCoMo,memguard-locomo-test-reference-cohort,memguard-locomo-gpt-4-1-mini,Table 2,Accuracy; Average retrieved tokens,3,yes
+memguard,LoCoMo,memguard-locomo-test-reference-cohort,memguard-locomo-gpt-4o-mini,Table 2,Accuracy; Average retrieved tokens,3,yes
+memguard,LongMemEval,memguard-longmemeval-test-reference-cohort,memguard-longmemeval-gpt-4-1-mini,Table 2,Accuracy,3,yes
+memguard,LongMemEval,memguard-longmemeval-test-reference-cohort,memguard-longmemeval-gpt-4o-mini,Table 2,Accuracy,3,yes
+memguard,PerLTQA,memguard-perltqa-test-reference-cohort,memguard-perltqa-gpt-4-1-mini,Table 2,Accuracy,3,yes
+memguard,PerLTQA,memguard-perltqa-test-reference-cohort,memguard-perltqa-gpt-4o-mini,Table 2,Accuracy,3,yes
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-feedback-a-mem,Table 17,Answer F1,2,no
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-feedback-bm25-m,Table 17,Answer F1,2,no
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-feedback-bm25-s,Table 17,Answer F1,2,no
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-feedback-embed-m,Table 17,Answer F1,2,no
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-feedback-embed-s,Table 17,Answer F1,2,no
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-feedback-memoryos,Table 17,Answer F1,2,no
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-off-policy,Table 13,Answer F1,2,yes
+memorybench,LoCoMo,memorybench-locomo-cohort-possibly-overlapping,memorybench-locomo-off-policy,Table 14,Answer F1,4,no
+mragent,LoCoMo,mragent:LoCoMo,mragent-locomo-claude,Table 1,LLM-Judge,6,yes
+mragent,LoCoMo,mragent:LoCoMo,mragent-locomo-gemini,Table 1,LLM-Judge,6,yes
+mragent,LongMemEval,mragent:LongMemEval,mragent-longmemeval-s,Table 3,Runtime; Token consumption,5,no
+mragent,LongMemEval,mragent:LongMemEval,mragent-longmemeval-s,Table 5,LLM-Judge,6,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-memory-gpt-4o,Table 2,QA Score,5,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-memory-gpt-4o-mini,Table 2,QA Score,5,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-memory-semantic-retrieval,Table 2,Memory Helpfulness; Memory Recall,5,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-session-gpt-4o,Table 2,QA Score,4,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-session-gpt-4o-mini,Table 2,QA Score,4,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-session-indexed-retrieval,Table 3,NDCG@10; NDCG@20; Recall@10; Recall@20,3,yes
+realmem,RealMem,realmem-full-project-state-question-cohort,realmem-session-semantic-retrieval,Table 2,Memory Helpfulness; Memory Recall,4,yes
+rmm,LongMemEval,rmm:LongMemEval,rmm-longmemeval-ablation,Table 2,Accuracy; Recall@5,5,no
+rmm,LongMemEval,rmm:LongMemEval,rmm-longmemeval-gemini-1-5-pro,Table 4,Accuracy,2,no
+rmm,LongMemEval,rmm:LongMemEval,rmm-longmemeval-granularity,Figure 4,Accuracy; Recall@5,4,no
+rmm,LongMemEval,rmm:LongMemEval,rmm-longmemeval-granularity-offline-delta,Figure 5,Change in Accuracy; Change in Recall@5,4,no
+rmm,LongMemEval,rmm:LongMemEval,rmm-longmemeval-k50-m10,Table 6,Accuracy; Recall@10,3,no
+rmm,LongMemEval,rmm:LongMemEval,rmm-longmemeval-main,Table 1,Accuracy; Recall@5,10,yes
+rmm,MSC,rmm:MSC,rmm-msc-ablation,Table 2,BERTScore; METEOR,5,no
+rmm,MSC,rmm:MSC,rmm-msc-gemini-1-5-pro,Table 4,BERTScore; METEOR,2,no
+rmm,MSC,rmm:MSC,rmm-msc-gemini-1-5-pro,Table 5,LLM judge agreement rate,2,no
+rmm,MSC,rmm:MSC,rmm-msc-main,Table 1,BERTScore; METEOR,10,yes
+rmm,MSC,rmm:MSC,rmm-msc-main,Table 5,LLM judge agreement rate,2,no
+root_memory,IMLogic,imlogic-v2-full-20-conversation-cohort,root-memory-imlogic-conversation-level-full,Table 5,Accuracy; Fabrication trap rate; Generic trap rate; Preference trap rate,11,yes
+root_memory,IMLogic,imlogic-v2-full-20-conversation-cohort,root-memory-imlogic-memory-level-ablation,Figure 6,Accuracy,3,no
+root_memory,IMLogic,imlogic-v2-full-20-conversation-cohort,root-memory-imlogic-memory-level-top30,Table 4,Accuracy; Fabrication trap rate; Generic trap rate; Preference trap rate,10,yes
+root_memory,IMLogic,imlogic-v2-full-20-conversation-cohort,root-memory-imlogic-open-ended-deepseek-flash,Table 7,Accuracy,6,yes
+root_memory,IMLogic,imlogic-v2-full-20-conversation-cohort,root-memory-imlogic-open-ended-qwen3-7-max,Table 7,Accuracy,6,yes
+sirin,LongMemEval,sirin-longmemeval-shared-questions,sirin-longmemeval-lightmem,Table 8,Relative generator completion token change; Served accuracy; Strict unfaithfulness,7,no
+sirin,LongMemEval,sirin-longmemeval-shared-questions,sirin-longmemeval-lightmem,Table 8 caption,Paired served accuracy change,2,no
+sirin,LongMemEval,sirin-longmemeval-shared-questions,sirin-longmemeval-mem0,Table 8,Relative generator completion token change; Served accuracy; Strict unfaithfulness,7,no
+sirin,LongMemEval,sirin-longmemeval-shared-questions,sirin-longmemeval-mem0,Table 8 caption,Paired served accuracy change,2,no
+sirin,LongMemEval,sirin-longmemeval-shared-questions,sirin-longmemeval-simplemem,Table 5,Relative generator completion token change; Served accuracy,7,no
+synthius_mem,LoCoMo,synthius_mem-controlled-qa,synthius_mem-controlled-qa,Table 5,LLM-Judge,3,yes
+telemem,LoCoMo,telemem:LoCoMo,telemem-locomo,Table 3,LLM-Judge,5,yes
+telemem,ZH-4O,telemem:ZH-4O,telemem-zh-4o,Table 1,QA Accuracy,5,yes
+telemem,ZH-4O,telemem:ZH-4O,telemem-zh-4o-scaling,Table 2,QA Accuracy,35,no
+trustmem,Mem-α validation set,trustmem-mem-alpha-validation-463,trustmem-mem-alpha-component-ablation,Table 4,Aggregate task score,5,no
+trustmem,Mem-α validation set,trustmem-mem-alpha-validation-463,trustmem-mem-alpha-transition-errors,Figure 2,Corruption rate; Hallucination rate; Omission rate,4,yes
+trustmem,Mem-α validation set,trustmem-mem-alpha-validation-463,trustmem-mem-alpha-validation,Table 1,Average task score; Task performance score,6,yes
+trustmem,MemoryAgentBench,trustmem-memoryagentbench-held-out-evaluation,trustmem-memoryagentbench,Table 2,Average task score; Task performance score,7,yes
