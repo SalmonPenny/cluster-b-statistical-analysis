@@ -29,9 +29,10 @@ SOURCE_CHECKS = {
     "RQ3-021": "Agent-Native Memory Figure 9(b) visually confirms the selected winner. Exact values use the validated extract.",
     "RQ3-032": "TRUSTMEM Figure 2(b), both scores confirmed.",
     "RQ3-036": "TRUSTMEM Figure 2(a), both scores confirmed.",
-    "RQ3-040": "HaluMem Table 3 confirms the winner. It gives Mem0 54.60%, versus 27.81% in the validated extract. Mem0 stays fifth. Its source-based gap is 37.01 percentage points.",
+    "RQ3-040": "HaluMem Table 3, Medium QA omission column, confirms all five selected scores.",
 }
-DISCREPANCY_ID = "halumem-322a2a0289694b4"
+HALUMEM_MEDIUM_OMISSIONS = {"Mem0": "27.81", "Memobase": "34.71", "MemOS": "17.59",
+                            "Supermemory": "23.69", "Zep": "22.62"}
 
 
 def read(path):
@@ -94,14 +95,16 @@ def architecture_observations(panel, observations, registry, edges):
         value = printed[1] if printed and Decimal(printed[1]) == Decimal(r["score"]) else r["score"]
         if panel["panel_id"] == "RQ3-088":
             value = format(Decimal(value), ".2f")
-        discrepancy = r["observation_id"] == DISCREPANCY_ID
+        checked = HALUMEM_MEDIUM_OMISSIONS[r["architecture"]] if panel["panel_id"] == "RQ3-040" else ""
+        if checked:
+            assert Decimal(checked) == Decimal(value)
         yield dict(entity=registry.get(r["architecture"]) or r["architecture"], entity_kind="architecture",
                    evaluated_configuration=r["architecture"], source_row=r["source_row"], source_column=r["source_column"],
                    architecture_version=r["architecture_version"], configuration_id=r["configuration_id"],
                    observation_id=r["observation_id"], extract_locator="", pdf_page=r["pdf_page"], paper_title=r["paper_title"],
                    original_source_url=r["source_url"], score=value, score_as_printed=r["score_as_printed"],
-                   source_checked_score="54.60" if discrepancy else "",
-                   observation_note="Source discrepancy. See panel note." if discrepancy else "")
+                   source_checked_score=checked,
+                   observation_note="Confirmed in Table 3, Medium." if checked else "")
 
 
 def rank_panel(panel, members):
@@ -248,7 +251,7 @@ def comparison_report(plans, ranked):
 
 Targeted local PDF checks covered the tabular winners, the TRUSTMEM figure values and all three IMLogic E02 tie groups. Agent-Native Memory Figure 9(b) visibly supports MemOS as the E03 winner. The bar figure leaves exact values to the validated extract. P01 and P02 use the existing RQ2 extracts. Their original table locations remain unverified and the CSV gives the extract lines in place of observation IDs.
 
-**HaluMem discrepancy.** HaluMem Table 3 on PDF page 11 gives Mem0 a Medium QA omission rate of 54.60%. Validated observation `halumem-322a2a0289694b4` records 27.81%, which produces a 10.22 percentage-point gap from MemOS. The table value produces a 37.01 percentage-point gap. Mem0 is fifth in either case. The rankings retain the validated score for reproducibility and record the paper value separately. Use the paper value when citing Mem0’s source result.
+**HaluMem source check.** Table 3 on PDF page 11 confirms Mem0’s Medium QA omission rate of 27.81%, fourth of five and 10.22 percentage points above MemOS. The previously flagged 54.60% belongs to the Long split. All five Medium scores match the validated observations.
 
 ## Data and reproduction
 

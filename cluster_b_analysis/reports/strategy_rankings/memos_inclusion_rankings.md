@@ -14,7 +14,7 @@ HaluMem: Evaluating Hallucinations in Memory Systems of Agents, Table 3. Questio
 
 Version HaluMem benchmark release documented in arXiv:2511.03506v3 · Split Medium · Backbone GPT-4o · Judge GPT-4o · Protocol Chronological per-session evaluation against gold memory references; GPT-4o consistency scoring and method-specific answer prompts; HaluMem pp. 8–10 and 21–27..
 
-HaluMem Table 3 confirms the winner. It gives Mem0 54.60%, versus 27.81% in the validated extract. Mem0 stays fifth. Its source-based gap is 37.01 percentage points.
+HaluMem Table 3, Medium QA omission column, confirms all five selected scores.
 
 | Rank | Architecture / LLM | Evaluated configuration | Metric value | Gap (percentage points) |
 | --- | --- | --- | --- | --- |

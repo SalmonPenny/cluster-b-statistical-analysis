@@ -48,7 +48,7 @@ The four strategies reuse **14 unique panels** with 52 architecture observations
 
 Targeted local PDF checks covered the tabular winners, the TRUSTMEM figure values and all three IMLogic E02 tie groups. Agent-Native Memory Figure 9(b) visibly supports MemOS as the E03 winner. The bar figure leaves exact values to the validated extract. P01 and P02 use the existing RQ2 extracts. Their original table locations remain unverified and the CSV gives the extract lines in place of observation IDs.
 
-**HaluMem discrepancy.** HaluMem Table 3 on PDF page 11 gives Mem0 a Medium QA omission rate of 54.60%. Validated observation `halumem-322a2a0289694b4` records 27.81%, which produces a 10.22 percentage-point gap from MemOS. The table value produces a 37.01 percentage-point gap. Mem0 is fifth in either case. The rankings retain the validated score for reproducibility and record the paper value separately. Use the paper value when citing Mem0’s source result.
+**HaluMem source check.** Table 3 on PDF page 11 confirms Mem0’s Medium QA omission rate of 27.81%, fourth of five and 10.22 percentage points above MemOS. The previously flagged 54.60% belongs to the Long split. All five Medium scores match the validated observations.
 
 ## Data and reproduction
 
