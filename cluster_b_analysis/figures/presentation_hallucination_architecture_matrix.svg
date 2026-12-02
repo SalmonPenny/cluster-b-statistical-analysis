@@ -1,0 +1,550 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title description">
+<title id="title">Hallucination types by memory architecture</title>
+<desc id="description">Balanced benchmark selection. Solid squares indicate matched architecture comparisons. Open rings indicate numerical evidence without a strict matched comparison. Blank cells indicate no established architecture-level evidence in this set.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#ffffff" stroke="none"/>
+<text x="64" y="68" fill="#102941" font-size="47" font-weight="700" text-anchor="start" >Hallucination types by memory architecture</text>
+<text x="67" y="109" fill="#435971" font-size="22" font-weight="400" text-anchor="start" >RQ3  /  Balanced benchmark selection</text>
+<text x="1854" y="106" fill="#435971" font-size="22" font-weight="400" text-anchor="end" >31 designs  ·  15 types</text>
+<rect x="64" y="146" width="1791" height="773" rx="10" fill="#ffffff" stroke="none"/>
+<rect x="342" y="142" width="400" height="38" rx="7" fill="#e9eff8" stroke="none"/>
+<rect x="340" y="180" width="404" height="57" rx="0" fill="#f7f9fd" stroke="none"/>
+<text x="542.0" y="168" fill="#2e527e" font-size="21" font-weight="700" text-anchor="middle" >Parametric Recall (P)</text>
+<rect x="746" y="142" width="602" height="38" rx="7" fill="#e3f2ef" stroke="none"/>
+<rect x="744" y="180" width="606" height="57" rx="0" fill="#f3faf8" stroke="none"/>
+<text x="1047.0" y="168" fill="#0c5d55" font-size="21" font-weight="700" text-anchor="middle" >Long-term Memory (L)</text>
+<rect x="1352" y="142" width="501" height="38" rx="7" fill="#eeeaf7" stroke="none"/>
+<rect x="1350" y="180" width="505" height="57" rx="0" fill="#faf8fd" stroke="none"/>
+<text x="1602.5" y="168" fill="#57437e" font-size="21" font-weight="700" text-anchor="middle" >External Integration (E)</text>
+<text x="76" y="218" fill="#102941" font-size="21" font-weight="700" text-anchor="start" >Architecture / method</text>
+<text x="390.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="P01">P01</text>
+<text x="390.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Incorrect</text>
+<text x="390.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >recall</text>
+<text x="491.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="P02">P02</text>
+<text x="491.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Missing</text>
+<text x="491.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >knowledge</text>
+<text x="592.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="P03">P03</text>
+<text x="592.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Cue</text>
+<text x="592.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >instability</text>
+<text x="693.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="P04">P04</text>
+<text x="693.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Stale after</text>
+<text x="693.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >editing</text>
+<text x="794.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="L01">L01</text>
+<text x="794.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Detail</text>
+<text x="794.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >loss</text>
+<text x="895.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="L02">L02</text>
+<text x="895.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Cross-episode</text>
+<text x="895.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >synthesis</text>
+<text x="996.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="L03">L03</text>
+<text x="996.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Temporal</text>
+<text x="996.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >misbinding</text>
+<text x="1097.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="L04">L04</text>
+<text x="1097.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Stale after</text>
+<text x="1097.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >update</text>
+<text x="1198.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="L05">L05</text>
+<text x="1198.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Preference</text>
+<text x="1198.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >use</text>
+<text x="1299.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="L06">L06</text>
+<text x="1299.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Unsupported</text>
+<text x="1299.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >answer</text>
+<text x="1400.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="E01">E01</text>
+<text x="1400.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Conflict</text>
+<text x="1400.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >handling</text>
+<text x="1501.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="E02">E02</text>
+<text x="1501.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Unsupported</text>
+<text x="1501.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >output</text>
+<text x="1602.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="E03">E03</text>
+<text x="1602.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Missed</text>
+<text x="1602.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >evidence</text>
+<text x="1703.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="E04">E04</text>
+<text x="1703.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Corrupted</text>
+<text x="1703.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >writes</text>
+<text x="1804.5" y="201" fill="#102941" font-size="19" font-weight="700" text-anchor="middle" data-mode="E05">E05</text>
+<text x="1804.5" y="218" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >Omitted</text>
+<text x="1804.5" y="233" fill="#435971" font-size="13.4" font-weight="400" text-anchor="middle" >writes</text>
+<rect x="64" y="237" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="254" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="A-Mem">A-Mem</text>
+<g data-architecture-cell="A-Mem" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="L04" data-evidence="matched">
+<rect x="1090.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="L05" data-evidence="matched">
+<rect x="1191.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="L06" data-evidence="matched">
+<rect x="1292.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="248.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="A-Mem" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="240.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="259" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="276" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="AtomMem">AtomMem</text>
+<g data-architecture-cell="AtomMem" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="270.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="AtomMem" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="270.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="281" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="298" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Cognee">Cognee</text>
+<g data-architecture-cell="Cognee" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="292.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Cognee" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="292.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="303" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="320" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="GAM">GAM</text>
+<g data-architecture-cell="GAM" data-type="L01" data-evidence="numeric">
+<circle cx="794.5" cy="314.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="GAM" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="314.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="GAM" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="314.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="GAM" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="314.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="GAM" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="314.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="GAM" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="314.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="325" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="342" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="LangMem">LangMem</text>
+<g data-architecture-cell="LangMem" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="328.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LangMem" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="328.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LangMem" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="328.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LangMem" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="336.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="LangMem" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="336.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="347" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="364" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="LD-Agent">LD-Agent</text>
+<g data-architecture-cell="LD-Agent" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="350.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="369" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="386" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Letta">Letta</text>
+<g data-architecture-cell="Letta" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="380.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Letta" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="380.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="391" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="408" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="LightMem">LightMem</text>
+<g data-architecture-cell="LightMem" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="394.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LightMem" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="394.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LightMem" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="394.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LightMem" data-type="L04" data-evidence="matched">
+<rect x="1090.0" y="394.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LightMem" data-type="L05" data-evidence="matched">
+<rect x="1191.0" y="394.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="LightMem" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="402.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="LightMem" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="394.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="413" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="430" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Mem-T">Mem-T</text>
+<g data-architecture-cell="Mem-T" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="424.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Mem-T" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="424.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="435" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="452" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Mem0">Mem0</text>
+<g data-architecture-cell="Mem0" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="438.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="438.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="438.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="446.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="446.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="E02" data-evidence="matched">
+<rect x="1494.0" y="438.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="438.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="446.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Mem0" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="446.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="457" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="474" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemAgent">MemAgent</text>
+<g data-architecture-cell="MemAgent" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="468.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemAgent" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="468.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="479" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="496" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemBook">MemBook</text>
+<g data-architecture-cell="MemBook" data-type="L01" data-evidence="numeric">
+<circle cx="794.5" cy="490.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemBook" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="490.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemBook" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="490.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemBook" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="490.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemBook" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="490.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemBook" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="490.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="501" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="518" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemGPT">MemGPT</text>
+<g data-architecture-cell="MemGPT" data-type="L01" data-evidence="numeric">
+<circle cx="794.5" cy="512.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemGPT" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="512.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemGPT" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="512.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemGPT" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="512.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemGPT" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="512.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="523" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="540" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemGuard">MemGuard</text>
+<g data-architecture-cell="MemGuard" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="526.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemGuard" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="526.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemGuard" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="526.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemGuard" data-type="L06" data-evidence="matched">
+<rect x="1292.0" y="526.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemGuard" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="534.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemGuard" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="534.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemGuard" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="534.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="545" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="562" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Memobase">Memobase</text>
+<g data-architecture-cell="Memobase" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="548.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Memobase" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="548.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Memobase" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="548.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Memobase" data-type="E02" data-evidence="matched">
+<rect x="1494.0" y="548.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Memobase" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="556.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Memobase" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="556.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="567" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="584" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemoChat">MemoChat</text>
+<g data-architecture-cell="MemoChat" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="578.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemoChat" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="578.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="589" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="606" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemoryBank">MemoryBank</text>
+<g data-architecture-cell="MemoryBank" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="592.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="611" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="628" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemoryOS">MemoryOS</text>
+<g data-architecture-cell="MemoryOS" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="614.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemoryOS" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="614.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemoryOS" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="614.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemoryOS" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="622.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemoryOS" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="622.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemoryOS" data-type="E03" data-evidence="numeric">
+<circle cx="1602.5" cy="622.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="633" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="650" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemOS">MemOS</text>
+<g data-architecture-cell="MemOS" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="636.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemOS" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="644.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemOS" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="644.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemOS" data-type="E02" data-evidence="matched">
+<rect x="1494.0" y="636.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemOS" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="636.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemOS" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="644.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemOS" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="644.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="655" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="672" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemTree">MemTree</text>
+<g data-architecture-cell="MemTree" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="666.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemTree" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="666.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="MemTree" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="658.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="677" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="694" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MemZero">MemZero</text>
+<g data-architecture-cell="MemZero" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="680.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemZero" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="680.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemZero" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="680.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemZero" data-type="L04" data-evidence="matched">
+<rect x="1090.0" y="680.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MemZero" data-type="L05" data-evidence="matched">
+<rect x="1191.0" y="680.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="699" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="716" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="MRAgent">MRAgent</text>
+<g data-architecture-cell="MRAgent" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="702.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MRAgent" data-type="L02" data-evidence="matched">
+<rect x="888.0" y="702.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="MRAgent" data-type="L03" data-evidence="matched">
+<rect x="989.0" y="702.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="721" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="738" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Oracle Agent Memory">Oracle Agent Memory</text>
+<g data-architecture-cell="Oracle Agent Memory" data-type="L01" data-evidence="numeric">
+<circle cx="794.5" cy="732.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Oracle Agent Memory" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="732.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Oracle Agent Memory" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="732.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Oracle Agent Memory" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="732.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Oracle Agent Memory" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="732.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="743" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="760" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="RMM">RMM</text>
+<g data-architecture-cell="RMM" data-type="E03" data-evidence="matched">
+<rect x="1595.0" y="746.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<rect x="64" y="765" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="782" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="SimpleMem">SimpleMem</text>
+<g data-architecture-cell="SimpleMem" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="776.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="SimpleMem" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="776.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="SimpleMem" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="776.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="SimpleMem" data-type="E03" data-evidence="numeric">
+<circle cx="1602.5" cy="776.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="787" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="804" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="SIRIN">SIRIN</text>
+<g data-architecture-cell="SIRIN" data-type="E02" data-evidence="numeric">
+<circle cx="1501.5" cy="798.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="809" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="826" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Supermemory">Supermemory</text>
+<g data-architecture-cell="Supermemory" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="812.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="820.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="820.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="820.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="L05" data-evidence="numeric">
+<circle cx="1198.5" cy="820.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="E02" data-evidence="matched">
+<rect x="1494.0" y="812.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="820.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Supermemory" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="820.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="831" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="848" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Synthius-Mem">Synthius-Mem</text>
+<g data-architecture-cell="Synthius-Mem" data-type="L01" data-evidence="numeric">
+<circle cx="794.5" cy="842.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Synthius-Mem" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="842.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Synthius-Mem" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="842.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Synthius-Mem" data-type="L06" data-evidence="numeric">
+<circle cx="1299.5" cy="842.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="853" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="870" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="TeleMem">TeleMem</text>
+<g data-architecture-cell="TeleMem" data-type="L01" data-evidence="numeric">
+<circle cx="794.5" cy="864.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="TeleMem" data-type="L02" data-evidence="numeric">
+<circle cx="895.5" cy="864.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="TeleMem" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="864.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="875" width="1791" height="22" rx="0" fill="#ffffff" stroke="none"/>
+<text x="76" y="892" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="TRUSTMEM">TRUSTMEM</text>
+<g data-architecture-cell="TRUSTMEM" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="886.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="TRUSTMEM" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="886.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<rect x="64" y="897" width="1791" height="22" rx="0" fill="#f3f7fa" stroke="none"/>
+<text x="76" y="914" fill="#102941" font-size="17.8" font-weight="700" text-anchor="start" data-architecture="Zep">Zep</text>
+<g data-architecture-cell="Zep" data-type="L01" data-evidence="matched">
+<rect x="787.0" y="900.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Zep" data-type="L03" data-evidence="numeric">
+<circle cx="996.5" cy="908.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Zep" data-type="L04" data-evidence="numeric">
+<circle cx="1097.5" cy="908.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Zep" data-type="E02" data-evidence="matched">
+<rect x="1494.0" y="900.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+</g>
+<g data-architecture-cell="Zep" data-type="E03" data-evidence="numeric">
+<circle cx="1602.5" cy="908.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Zep" data-type="E04" data-evidence="numeric">
+<circle cx="1703.5" cy="908.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<g data-architecture-cell="Zep" data-type="E05" data-evidence="numeric">
+<circle cx="1804.5" cy="908.0" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+</g>
+<path d="M 340 237 L 340 919" stroke="#b0c1d1" stroke-width="1.8"/>
+<path d="M 441 240 L 441 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 542 240 L 542 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 643 240 L 643 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 744 237 L 744 919" stroke="#b0c1d1" stroke-width="1.8"/>
+<path d="M 845 240 L 845 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 946 240 L 946 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1047 240 L 1047 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1148 240 L 1148 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1249 240 L 1249 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1350 237 L 1350 919" stroke="#b0c1d1" stroke-width="1.8"/>
+<path d="M 1451 240 L 1451 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1552 240 L 1552 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1653 240 L 1653 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1754 240 L 1754 919" stroke="#e4ebf2" stroke-width="1"/>
+<path d="M 1855 237 L 1855 919" stroke="#b0c1d1" stroke-width="1.8"/>
+<path d="M 64 237 L 1855 237" stroke="#b0c1d1" stroke-width="1.8"/>
+<path d="M 64 919 L 1855 919" stroke="#b0c1d1" stroke-width="1.8"/>
+<rect x="69.5" y="946.5" width="15" height="15" rx="3" fill="#067269" stroke="none"/>
+<text x="96" y="961" fill="#102941" font-size="19" font-weight="700" text-anchor="start" >Matched architecture comparison</text>
+<circle cx="516" cy="954" r="6.3" fill="#ffffff" stroke="#527394" stroke-width="2.5"/>
+<text x="535" y="961" fill="#102941" font-size="19" font-weight="700" text-anchor="start" >Numerical evidence only</text>
+<rect x="896" y="946" width="15" height="15" rx="2" fill="#ffffff" stroke="#9bafc0"/>
+<text x="921" y="961" fill="#102941" font-size="19" font-weight="700" text-anchor="start" >Blank · no established architecture evidence in this set</text>
+<path d="M 64 979 L 1855 979" stroke="#dce6ef" stroke-width="1"/>
+<text x="65" y="1007" fill="#435971" font-size="18" font-weight="400" text-anchor="start" >LongMemEval  ·  HaluMem  ·  PRISM  ·  LoCoMo  ·  RealMem</text>
+<text x="65" y="1036" fill="#435971" font-size="18" font-weight="400" text-anchor="start" >PRISM compares underlying LLMs for P01 and P02. Marked cells indicate evidence availability. Some endpoints are proxies.</text>
+</g></svg>
