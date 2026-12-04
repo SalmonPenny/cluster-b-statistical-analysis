@@ -1,0 +1,45 @@
+strategy,property,types,n_types,n_direct_types,n_components,n_papers,n_cohorts,n_systems,n_configurations,n_ranked_cells,observed_type_mean,lowest_panel_mean,highest_panel_mean
+Citation-based,Agent-directed memory access,L01 | L02 | L03 | L04 | L05,5,0,2,2,2,2,3,5,1.000000,1.000000,1.000000
+Citation-based,Explicit temporal organization,E02,1,0,1,1,1,1,1,1,0.500000,0.500000,0.500000
+Citation-based,Graph or linked-note memory,E02 | E03 | L01 | L02 | L03 | L06,6,2,1,4,2,4,6,10,0.597222,0.333333,0.750000
+Citation-based,Hierarchical or tiered organization,E03,1,1,1,1,1,2,2,2,0.500000,0.500000,0.500000
+Citation-based,Memory consolidation,E02,1,0,1,1,1,1,1,1,0.750000,0.750000,0.750000
+Citation-based,RL-trained memory management,E04 | E05,2,2,1,1,1,2,2,4,0.500000,0.500000,0.500000
+Citation-based,Staged processing or retrieval,E02 | E03 | L01 | L02 | L03,5,1,1,3,2,3,3,5,0.633333,0.250000,0.750000
+Citation-based,Verification,L06,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000
+Maximum architecture overlap,Agent-directed memory access,L01 | L02 | L03 | L04,4,0,2,2,2,2,2,4,0.833333,0.333333,1.000000
+Maximum architecture overlap,Explicit temporal organization,E02 | L05,2,1,1,1,1,1,1,2,0.875000,0.833333,0.916667
+Maximum architecture overlap,Graph or linked-note memory,E02 | E03 | L01 | L03 | L05 | L06,6,3,1,4,2,3,6,9,0.430556,0.083333,0.750000
+Maximum architecture overlap,Hierarchical or tiered organization,E02 | E03 | L05,3,2,1,2,2,3,3,4,0.472222,0.000000,0.916667
+Maximum architecture overlap,Memory consolidation,E02 | L05,2,1,1,1,1,2,3,4,0.479167,0.291667,0.666667
+Maximum architecture overlap,RL-trained memory management,E04 | E05,2,2,1,1,1,2,2,4,0.500000,0.500000,0.500000
+Maximum architecture overlap,Rule-augmented retrieval,E02 | L05,2,1,1,1,1,3,3,3,0.750000,0.500000,1.000000
+Maximum architecture overlap,Staged processing or retrieval,E02 | E03 | L01 | L03 | L05,5,2,1,3,2,2,4,5,0.733333,0.500000,1.000000
+Maximum architecture overlap,Verification,L06,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000
+Maximum architectures,Agent-directed memory access,L01 | L02 | L03 | L04,4,0,2,2,2,2,2,4,1.000000,1.000000,1.000000
+Maximum architectures,Explicit temporal organization,E02 | L05,2,1,1,1,1,1,1,2,0.875000,0.833333,0.916667
+Maximum architectures,Graph or linked-note memory,E02 | E03 | L01 | L02 | L03 | L05 | L06,7,3,1,4,2,3,6,11,0.476190,0.083333,0.750000
+Maximum architectures,Hierarchical or tiered organization,E02 | E03 | L05,3,2,1,2,2,3,3,4,0.472222,0.000000,0.916667
+Maximum architectures,Memory consolidation,E02 | L05,2,1,1,1,1,2,3,4,0.479167,0.291667,0.666667
+Maximum architectures,RL-trained memory management,E04 | E05,2,2,1,1,1,2,2,4,0.500000,0.500000,0.500000
+Maximum architectures,Rule-augmented retrieval,E02 | L05,2,1,1,1,1,3,3,3,0.750000,0.500000,1.000000
+Maximum architectures,Staged processing or retrieval,E02 | E03 | L01 | L02 | L03 | L05,6,2,1,3,2,2,4,6,0.652778,0.250000,1.000000
+Maximum architectures,Verification,L06,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000
+MemOS inclusion,Agent-directed memory access,L02 | L03 | L04,3,0,2,2,2,2,2,3,1.000000,1.000000,1.000000
+MemOS inclusion,Explicit temporal organization,E02 | L01 | L05,3,1,1,2,1,2,2,3,0.833333,0.750000,0.916667
+MemOS inclusion,Graph or linked-note memory,E02 | E03 | L01 | L02 | L03 | L05 | L06,7,3,1,5,2,4,7,10,0.476190,0.083333,0.750000
+MemOS inclusion,Hierarchical or tiered organization,E02 | E03 | L05,3,2,1,2,2,3,3,4,0.472222,0.000000,0.916667
+MemOS inclusion,Memory consolidation,E02 | L01 | L05,3,1,1,2,1,2,4,5,0.402778,0.250000,0.666667
+MemOS inclusion,RL-trained memory management,E04 | E05,2,2,1,1,1,2,2,4,0.500000,0.500000,0.500000
+MemOS inclusion,Rule-augmented retrieval,E02 | L05,2,1,1,1,1,3,3,3,0.750000,0.500000,1.000000
+MemOS inclusion,Staged processing or retrieval,E02 | E03 | L01 | L02 | L03 | L05,6,2,1,4,2,3,5,6,0.569444,0.250000,1.000000
+MemOS inclusion,Verification,L06,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000
+Minimum benchmarks,Agent-directed memory access,L01 | L02 | L03 | L04,4,0,2,2,2,2,2,4,1.000000,1.000000,1.000000
+Minimum benchmarks,Explicit temporal organization,E02 | L05,2,1,1,1,1,1,1,2,0.875000,0.833333,0.916667
+Minimum benchmarks,Graph or linked-note memory,E02 | E03 | L01 | L02 | L03 | L05 | L06,7,3,1,4,2,3,6,11,0.476190,0.083333,0.750000
+Minimum benchmarks,Hierarchical or tiered organization,E02 | E03 | L05,3,2,1,2,2,3,3,4,0.472222,0.000000,0.916667
+Minimum benchmarks,Memory consolidation,E02 | L05,2,1,1,1,1,2,3,4,0.479167,0.291667,0.666667
+Minimum benchmarks,RL-trained memory management,E04 | E05,2,2,1,1,1,2,2,4,0.500000,0.500000,0.500000
+Minimum benchmarks,Rule-augmented retrieval,E02 | L05,2,1,1,1,1,3,3,3,0.750000,0.500000,1.000000
+Minimum benchmarks,Staged processing or retrieval,E02 | E03 | L01 | L02 | L03 | L05,6,2,1,3,2,2,4,6,0.652778,0.250000,1.000000
+Minimum benchmarks,Verification,L06,1,1,1,1,1,1,1,1,1.000000,1.000000,1.000000

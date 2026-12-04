@@ -1,0 +1,16 @@
+strategy,members,n_architectures,n_panels,n_source_papers,n_protocol_blocks,n_pairs,n_pair_types_in_multiple_papers,strongly_connected_groups,largest_strongly_connected_group,connected_even_directionally
+Citation-based,A-Mem | LangMem | LightMem | MRAgent | Mem0 | MemGuard | MemOS | MemTree | Memobase | MemoryOS | Supermemory | Zep,12,6,4,4,27,0,10,3,False
+Citation-based,Generative Agents | MemGPT | MemoryBank | SCMemory,4,2,1,2,6,0,3,2,False
+Citation-based,MEM1 | MemAgent,2,2,1,1,1,0,2,1,False
+Maximum architectures,A-Mem | EverMemOS | LangMem | LightMem | MRAgent | Mem0 | MemGuard | MemOS | MemTree | MemoryOS | T-Mem | TACITREE,12,7,4,4,34,0,5,8,False
+Maximum architectures,Generative Agents | MemGPT | MemoryBank | SCMemory,4,1,1,1,6,0,4,1,False
+Maximum architectures,MEM1 | MemAgent,2,2,1,1,1,0,2,1,False
+MemOS inclusion,A-Mem | EverMemOS | LangMem | LightMem | MRAgent | Mem0 | MemGuard | MemOS | MemTree | Memobase | MemoryOS | Supermemory | T-Mem | TACITREE | Zep,15,7,5,5,43,0,6,10,False
+MemOS inclusion,Generative Agents | MemGPT | MemoryBank | SCMemory,4,1,1,1,6,0,4,1,False
+MemOS inclusion,MEM1 | MemAgent,2,2,1,1,1,0,2,1,False
+Minimum benchmarks,A-Mem | EverMemOS | LangMem | LightMem | MRAgent | Mem0 | MemGuard | MemOS | MemTree | MemoryOS | T-Mem | TACITREE,12,7,4,4,34,0,5,8,False
+Minimum benchmarks,Generative Agents | MemGPT | MemoryBank | SCMemory,4,1,1,1,6,0,4,1,False
+Minimum benchmarks,MEM1 | MemAgent,2,2,1,1,1,0,2,1,False
+Maximum architecture overlap,A-Mem | EverMemOS | LangMem | LightMem | MRAgent | Mem0 | MemGuard | MemOS | MemTree | MemoryOS | T-Mem | TACITREE,12,6,4,4,34,0,6,7,False
+Maximum architecture overlap,Generative Agents | MemGPT | MemoryBank | SCMemory,4,2,1,1,6,0,2,3,False
+Maximum architecture overlap,MEM1 | MemAgent,2,2,1,1,1,0,2,1,False

@@ -1,0 +1,154 @@
+strategy,type,panel,paper,property_a,property_b,systems_a,systems_b,pairs,wins_a,exact_ties,losses_a,descriptive_share_a
+Citation-based,E02,RQ3-003,halumem,Explicit temporal organization,Memory consolidation,Zep,Mem0,1,0,0,1,0.0
+Citation-based,E02,RQ3-003,halumem,Explicit temporal organization,Staged processing or retrieval,Zep,Mem0,1,0,0,1,0.0
+Citation-based,E02,RQ3-003,halumem,Graph or linked-note memory,Memory consolidation,Zep,Mem0,1,0,0,1,0.0
+Citation-based,E02,RQ3-003,halumem,Graph or linked-note memory,Staged processing or retrieval,Zep,Mem0,1,0,0,1,0.0
+Citation-based,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,MemOS | MemTree,2,1,0,1,0.5
+Citation-based,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Citation-based,E03,RQ3-021,agent_native_memory,Hierarchical or tiered organization,Staged processing or retrieval,MemOS | MemTree,LightMem,2,1,0,1,0.5
+Citation-based,L01,RQ3-046,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Citation-based,L01,RQ3-046,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Citation-based,L02,RQ3-059,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Citation-based,L02,RQ3-059,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,2,0,0,1.0
+Citation-based,L03,RQ3-075,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Citation-based,L03,RQ3-075,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Maximum architecture overlap,E02,RQ3-005,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,0,1,0,0.5
+Maximum architecture overlap,E02,RQ3-005,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem | Mem0,2,2,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem,1,1,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,0,0,1,0.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem | Mem0,2,0,1,1,0.25
+Maximum architecture overlap,E02,RQ3-005,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,EverMemOS + RootMem | MemOS + RootMem,2,0,0,2,0.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem | Mem0,2,2,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem,1,1,0,0,1.0
+Maximum architecture overlap,E02,RQ3-005,root_memory,Memory consolidation,Rule-augmented retrieval,LightMem | Mem0,EverMemOS + RootMem | MemOS + RootMem,4,0,2,2,0.25
+Maximum architecture overlap,E02,RQ3-005,root_memory,Rule-augmented retrieval,Staged processing or retrieval,EverMemOS + RootMem | MemOS + RootMem,LightMem,2,0,2,0,0.5
+Maximum architecture overlap,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,MemOS | MemTree,2,1,0,1,0.5
+Maximum architecture overlap,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Maximum architecture overlap,E03,RQ3-021,agent_native_memory,Hierarchical or tiered organization,Staged processing or retrieval,MemOS | MemTree,LightMem,2,1,0,1,0.5
+Maximum architecture overlap,L01,RQ3-046,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Maximum architecture overlap,L01,RQ3-046,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Maximum architecture overlap,L03,RQ3-075,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Maximum architecture overlap,L03,RQ3-075,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Maximum architecture overlap,L05,RQ3-088,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,1,0,0,1.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem + RootMem | Mem0,2,1,0,1,0.5
+Maximum architecture overlap,L05,RQ3-088,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,1,0,0,1.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem + RootMem | Mem0,2,0,0,2,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem + RootMem | Mem0,2,0,0,2,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+Maximum architecture overlap,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+Maximum architectures,E02,RQ3-005,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,0,1,0,0.5
+Maximum architectures,E02,RQ3-005,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem | Mem0,2,2,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem,1,1,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,0,0,1,0.0
+Maximum architectures,E02,RQ3-005,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem | Mem0,2,0,1,1,0.25
+Maximum architectures,E02,RQ3-005,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,EverMemOS + RootMem | MemOS + RootMem,2,0,0,2,0.0
+Maximum architectures,E02,RQ3-005,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Maximum architectures,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem | Mem0,2,2,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem,1,1,0,0,1.0
+Maximum architectures,E02,RQ3-005,root_memory,Memory consolidation,Rule-augmented retrieval,LightMem | Mem0,EverMemOS + RootMem | MemOS + RootMem,4,0,2,2,0.25
+Maximum architectures,E02,RQ3-005,root_memory,Rule-augmented retrieval,Staged processing or retrieval,EverMemOS + RootMem | MemOS + RootMem,LightMem,2,0,2,0,0.5
+Maximum architectures,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,MemOS | MemTree,2,1,0,1,0.5
+Maximum architectures,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Maximum architectures,E03,RQ3-021,agent_native_memory,Hierarchical or tiered organization,Staged processing or retrieval,MemOS | MemTree,LightMem,2,1,0,1,0.5
+Maximum architectures,L01,RQ3-046,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Maximum architectures,L01,RQ3-046,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Maximum architectures,L02,RQ3-059,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Maximum architectures,L02,RQ3-059,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,2,0,0,1.0
+Maximum architectures,L03,RQ3-075,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Maximum architectures,L03,RQ3-075,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Maximum architectures,L05,RQ3-088,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+Maximum architectures,L05,RQ3-088,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,1,0,0,1.0
+Maximum architectures,L05,RQ3-088,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem + RootMem | Mem0,2,1,0,1,0.5
+Maximum architectures,L05,RQ3-088,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,1,0,0,1.0
+Maximum architectures,L05,RQ3-088,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem + RootMem | Mem0,2,0,0,2,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem + RootMem | Mem0,2,0,0,2,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+Maximum architectures,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+MemOS inclusion,E02,RQ3-005,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,0,1,0,0.5
+MemOS inclusion,E02,RQ3-005,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem | Mem0,2,2,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem,1,1,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,0,0,1,0.0
+MemOS inclusion,E02,RQ3-005,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem | Mem0,2,0,1,1,0.25
+MemOS inclusion,E02,RQ3-005,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,EverMemOS + RootMem | MemOS + RootMem,2,0,0,2,0.0
+MemOS inclusion,E02,RQ3-005,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+MemOS inclusion,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem | Mem0,2,2,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem,1,1,0,0,1.0
+MemOS inclusion,E02,RQ3-005,root_memory,Memory consolidation,Rule-augmented retrieval,LightMem | Mem0,EverMemOS + RootMem | MemOS + RootMem,4,0,2,2,0.25
+MemOS inclusion,E02,RQ3-005,root_memory,Rule-augmented retrieval,Staged processing or retrieval,EverMemOS + RootMem | MemOS + RootMem,LightMem,2,0,2,0,0.5
+MemOS inclusion,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,MemOS | MemTree,2,1,0,1,0.5
+MemOS inclusion,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+MemOS inclusion,E03,RQ3-021,agent_native_memory,Hierarchical or tiered organization,Staged processing or retrieval,MemOS | MemTree,LightMem,2,1,0,1,0.5
+MemOS inclusion,L01,RQ3-040,halumem,Explicit temporal organization,Memory consolidation,Zep,Mem0,1,1,0,0,1.0
+MemOS inclusion,L01,RQ3-040,halumem,Explicit temporal organization,Staged processing or retrieval,Zep,Mem0,1,1,0,0,1.0
+MemOS inclusion,L01,RQ3-040,halumem,Graph or linked-note memory,Memory consolidation,Zep,Mem0,1,1,0,0,1.0
+MemOS inclusion,L01,RQ3-040,halumem,Graph or linked-note memory,Staged processing or retrieval,Zep,Mem0,1,1,0,0,1.0
+MemOS inclusion,L02,RQ3-059,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+MemOS inclusion,L02,RQ3-059,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,2,0,0,1.0
+MemOS inclusion,L03,RQ3-075,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+MemOS inclusion,L03,RQ3-075,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+MemOS inclusion,L05,RQ3-088,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+MemOS inclusion,L05,RQ3-088,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,1,0,0,1.0
+MemOS inclusion,L05,RQ3-088,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem + RootMem | Mem0,2,1,0,1,0.5
+MemOS inclusion,L05,RQ3-088,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,1,0,0,1.0
+MemOS inclusion,L05,RQ3-088,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem + RootMem | Mem0,2,0,0,2,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem + RootMem | Mem0,2,0,0,2,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+MemOS inclusion,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,0,1,0,0.5
+Minimum benchmarks,E02,RQ3-005,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem | Mem0,2,2,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem,1,1,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,0,0,1,0.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem | Mem0,2,0,1,1,0.25
+Minimum benchmarks,E02,RQ3-005,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,EverMemOS + RootMem | MemOS + RootMem,2,0,0,2,0.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem | Mem0,2,2,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,EverMemOS + RootMem | MemOS + RootMem,2,2,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem,1,1,0,0,1.0
+Minimum benchmarks,E02,RQ3-005,root_memory,Memory consolidation,Rule-augmented retrieval,LightMem | Mem0,EverMemOS + RootMem | MemOS + RootMem,4,0,2,2,0.25
+Minimum benchmarks,E02,RQ3-005,root_memory,Rule-augmented retrieval,Staged processing or retrieval,EverMemOS + RootMem | MemOS + RootMem,LightMem,2,0,2,0,0.5
+Minimum benchmarks,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,MemOS | MemTree,2,1,0,1,0.5
+Minimum benchmarks,E03,RQ3-021,agent_native_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem,1,0,0,1,0.0
+Minimum benchmarks,E03,RQ3-021,agent_native_memory,Hierarchical or tiered organization,Staged processing or retrieval,MemOS | MemTree,LightMem,2,1,0,1,0.5
+Minimum benchmarks,L01,RQ3-046,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Minimum benchmarks,L01,RQ3-046,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Minimum benchmarks,L02,RQ3-059,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Minimum benchmarks,L02,RQ3-059,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,2,0,0,1.0
+Minimum benchmarks,L03,RQ3-075,mragent,Agent-directed memory access,Staged processing or retrieval,MRAgent,LangMem,1,1,0,0,1.0
+Minimum benchmarks,L03,RQ3-075,mragent,Graph or linked-note memory,Staged processing or retrieval,MRAgent | A-Mem,LangMem,2,1,0,1,0.5
+Minimum benchmarks,L05,RQ3-088,root_memory,Explicit temporal organization,Graph or linked-note memory,T-Mem,A-Mem,1,1,0,0,1.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Explicit temporal organization,Hierarchical or tiered organization,T-Mem,TACITREE,1,1,0,0,1.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Explicit temporal organization,Memory consolidation,T-Mem,LightMem + RootMem | Mem0,2,1,0,1,0.5
+Minimum benchmarks,L05,RQ3-088,root_memory,Explicit temporal organization,Rule-augmented retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Explicit temporal organization,Staged processing or retrieval,T-Mem,LightMem + RootMem,1,0,0,1,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Graph or linked-note memory,Hierarchical or tiered organization,A-Mem,TACITREE,1,1,0,0,1.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Graph or linked-note memory,Memory consolidation,A-Mem,LightMem + RootMem | Mem0,2,0,0,2,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Graph or linked-note memory,Rule-augmented retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Graph or linked-note memory,Staged processing or retrieval,A-Mem,LightMem + RootMem,1,0,0,1,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Memory consolidation,TACITREE,LightMem + RootMem | Mem0,2,0,0,2,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Rule-augmented retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0
+Minimum benchmarks,L05,RQ3-088,root_memory,Hierarchical or tiered organization,Staged processing or retrieval,TACITREE,LightMem + RootMem,1,0,0,1,0.0

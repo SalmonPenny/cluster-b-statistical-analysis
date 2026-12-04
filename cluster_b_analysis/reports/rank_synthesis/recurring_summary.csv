@@ -1,0 +1,8 @@
+type,a,b,sources,unique_observation_pairs,unanimous_winner,outcomes_by_source
+E02,Mem0,MemOS,2,8,,"halumem: MemOS | root_memory: MemOS, tie"
+L01,A-Mem,Mem0,2,3,,"mragent: A-Mem, Mem0 | telemem: Mem0"
+L01,Mem0,Memobase,2,3,Mem0,halumem: Mem0 | telemem: Mem0
+L02,A-Mem,Mem0,2,4,,mragent: Mem0 | telemem: A-Mem
+L03,A-Mem,Mem0,2,4,,"mragent: A-Mem, Mem0, tie | telemem: Mem0"
+L05,A-Mem,LightMem,2,9,,"biomem: A-Mem, LightMem | root_memory: A-Mem, LightMem"
+L05,A-Mem,Mem0,2,7,,"locomo_plus: A-Mem | root_memory: A-Mem, Mem0"

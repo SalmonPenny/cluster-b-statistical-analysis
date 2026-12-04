@@ -1,0 +1,37 @@
+paper,configuration_id,system,lineage,source_rq2_categories,source_mechanisms,properties
+agent_native_memory,agent_native_memory-locomo-fig9-deepseek-chat-a-mem,A-Mem,A-Mem,[],Linked memory notes with hybrid retrieval,Graph or linked-note memory
+agent_native_memory,agent_native_memory-locomo-fig9-deepseek-chat-lightmem,LightMem,LightMem,[],Segmented memory with update and retrieval layers,Staged processing or retrieval
+agent_native_memory,agent_native_memory-locomo-fig9-deepseek-chat-memos,MemOS,MemOS,[],Multi-tier memory orchestration,Hierarchical or tiered organization
+agent_native_memory,agent_native_memory-locomo-fig9-deepseek-chat-memtree,MemTree,MemTree,[],Hierarchical tree memory,Hierarchical or tiered organization
+halumem,halumem-halu-medium-mem0,Mem0,Mem0,[],"Selective memory extraction, consolidation and retrieval",Memory consolidation | Staged processing or retrieval
+halumem,halumem-halu-medium-memobase,Memobase,Memobase,[],Structured user profiles and event memory,
+halumem,halumem-halu-medium-memos,MemOS,MemOS,[],Memory operating system with organized memory stores,
+halumem,halumem-halu-medium-supermemory,Supermemory,Supermemory,[],Persistent structured memory and relevance retrieval,
+halumem,halumem-halu-medium-zep,Zep,Zep,[],Temporal knowledge graph and retrieval,Explicit temporal organization | Graph or linked-note memory
+membench,membench-appendix-table-10-participation-qwen2.5-7b-instruct-generativeagent,Generative Agents,Generative Agents,[],Generative Agents memory stream with relevance and reflection,
+membench,membench-appendix-table-10-participation-qwen2.5-7b-instruct-memgpt,MemGPT,MemGPT,"[""2. Dedicated Memory Architecture""]",Paged memory with agent-controlled read/write,Agent-directed memory access
+membench,membench-appendix-table-10-participation-qwen2.5-7b-instruct-memorybank,MemoryBank,MemoryBank,[],MemoryBank persistence with forgetting,
+membench,membench-appendix-table-10-participation-qwen2.5-7b-instruct-scmemory,SCMemory,SCMemory,[],Self-controlled memory management,
+membench,membench-appendix-table-11-participation-qwen2.5-7b-instruct-generativeagent,Generative Agents,Generative Agents,[],Generative Agents memory stream with relevance and reflection,
+membench,membench-appendix-table-11-participation-qwen2.5-7b-instruct-memgpt,MemGPT,MemGPT,"[""2. Dedicated Memory Architecture""]",Paged memory with agent-controlled read/write,Agent-directed memory access
+membench,membench-appendix-table-11-participation-qwen2.5-7b-instruct-memorybank,MemoryBank,MemoryBank,[],MemoryBank persistence with forgetting,
+membench,membench-appendix-table-11-participation-qwen2.5-7b-instruct-scmemory,SCMemory,SCMemory,[],Self-controlled memory management,
+memguard,memguard-locomo-gpt-4-1-mini-a-mem,A-Mem,A-Mem,[],Dynamically linked agentic memory notes,Graph or linked-note memory
+memguard,memguard-locomo-gpt-4-1-mini-memguard,MemGuard,MemGuard,"[""4. Memory Maintenance & Quality Management""]","Self-verified extraction; functionally segregated semantic, episodic and procedural memory stores; query-adaptive type routing; typed graph composition",Graph or linked-note memory | Verification
+mragent,mragent-locomo-claude-a-mem,A-Mem,A-Mem,[],LLM-structured linked memory notes,Graph or linked-note memory
+mragent,mragent-locomo-claude-claude-memoryos,MemoryOS,MemoryOS,[],,
+mragent,mragent-locomo-claude-langmem,LangMem,LangMem,[],Embedding retrieval from a vector store plus LLM summarization,Staged processing or retrieval
+mragent,mragent-locomo-claude-mem0,Mem0,Mem0,[],Incremental LLM extraction and updating of salient facts with similarity retrieval,
+mragent,mragent-locomo-claude-mragent,MRAgent,MRAgent,"[""2. Dedicated Memory Architecture""]","Cue–Tag–Content associative memory graph with episodic, semantic and topic memory; query-dependent multi-turn LLM-guided tool traversal and pruning",Agent-directed memory access | Graph or linked-note memory
+root_memory,root-memory-imlogic-conversation-level-full-a-mem,A-Mem,A-Mem,[],Dynamic Zettelkasten-inspired graph,Graph or linked-note memory
+root_memory,root-memory-imlogic-conversation-level-full-evermemos,EverMemOS,EverMemOS,[],Engram-inspired memory lifecycle,
+root_memory,root-memory-imlogic-conversation-level-full-evermemos-rootmem,EverMemOS + RootMem,EverMemOS,[],"Engram-inspired memory lifecycle; Query-routed structured decision rules and their supporting evidence, concatenated with semantically relevant memory entries",Rule-augmented retrieval
+root_memory,root-memory-imlogic-conversation-level-full-lightmem,LightMem,LightMem,[],Lightweight staged processing and memory consolidation,Memory consolidation | Staged processing or retrieval
+root_memory,root-memory-imlogic-conversation-level-full-lightmem-rootmem,LightMem + RootMem,LightMem,[],"Lightweight staged processing and memory consolidation; Query-routed structured decision rules and their supporting evidence, concatenated with semantically relevant memory entries",Memory consolidation | Rule-augmented retrieval | Staged processing or retrieval
+root_memory,root-memory-imlogic-conversation-level-full-mem0,Mem0,Mem0,[],Dynamic extraction and consolidation,Memory consolidation
+root_memory,root-memory-imlogic-conversation-level-full-memos,MemOS,MemOS,[],Operating-system-inspired structured memory management,
+root_memory,root-memory-imlogic-conversation-level-full-memos-rootmem,MemOS + RootMem,MemOS,[],"Operating-system-inspired structured memory management; Query-routed structured decision rules and their supporting evidence, concatenated with semantically relevant memory entries",Rule-augmented retrieval
+root_memory,root-memory-imlogic-conversation-level-full-t-mem,T-Mem,T-Mem,[],Future-oriented memory triggers organized in scenes/items,Explicit temporal organization
+root_memory,root-memory-imlogic-conversation-level-full-tacitree,TACITREE,TACITREE,[],Hierarchical summaries and clustering,Hierarchical or tiered organization
+trustmem,trustmem-mem-alpha-transition-errors-mem1,MEM1,MEM1,[],RL-trained compression and memory-based reasoning,RL-trained memory management
+trustmem,trustmem-mem-alpha-transition-errors-memagent,MemAgent,MemAgent,[],RL-trained agentic incremental memory,RL-trained memory management

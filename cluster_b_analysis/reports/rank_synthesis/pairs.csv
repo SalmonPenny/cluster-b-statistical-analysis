@@ -1,0 +1,208 @@
+strategy,component,a,b,wins,losses,ties,types,benchmarks,papers,cohorts,cohort_balanced_share
+Citation-based,A-Mem,A-Mem,LangMem,1,2,0,3,1,1,1,0.3333333333333333
+Citation-based,A-Mem,A-Mem,LightMem,0,1,0,1,1,1,1,0.0
+Citation-based,A-Mem,A-Mem,MRAgent,0,3,0,3,1,1,1,0.0
+Citation-based,A-Mem,A-Mem,Mem0,2,1,0,3,1,1,1,0.6666666666666666
+Citation-based,A-Mem,A-Mem,MemGuard,0,1,0,1,1,1,1,0.0
+Citation-based,A-Mem,A-Mem,MemOS,0,1,0,1,1,1,1,0.0
+Citation-based,A-Mem,A-Mem,MemTree,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,A-Mem,MemoryOS,3,0,0,3,1,1,1,1.0
+Citation-based,Generative Agents,Generative Agents,MemGPT,0,2,0,2,1,1,1,0.0
+Citation-based,Generative Agents,Generative Agents,MemoryBank,1,1,0,2,1,1,1,0.5
+Citation-based,Generative Agents,Generative Agents,SCMemory,2,0,0,2,1,1,1,1.0
+Citation-based,A-Mem,LangMem,MRAgent,0,3,0,3,1,1,1,0.0
+Citation-based,A-Mem,LangMem,Mem0,2,1,0,3,1,1,1,0.6666666666666666
+Citation-based,A-Mem,LangMem,MemoryOS,3,0,0,3,1,1,1,1.0
+Citation-based,A-Mem,LightMem,MemOS,0,1,0,1,1,1,1,0.0
+Citation-based,A-Mem,LightMem,MemTree,1,0,0,1,1,1,1,1.0
+Citation-based,MEM1,MEM1,MemAgent,0,2,0,2,1,1,1,0.0
+Citation-based,A-Mem,MRAgent,Mem0,3,0,0,3,1,1,1,1.0
+Citation-based,A-Mem,MRAgent,MemoryOS,3,0,0,3,1,1,1,1.0
+Citation-based,A-Mem,Mem0,MemOS,0,1,0,1,1,1,1,0.0
+Citation-based,A-Mem,Mem0,Memobase,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,Mem0,MemoryOS,3,0,0,3,1,1,1,1.0
+Citation-based,A-Mem,Mem0,Supermemory,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,Mem0,Zep,1,0,0,1,1,1,1,1.0
+Citation-based,Generative Agents,MemGPT,MemoryBank,2,0,0,2,1,1,1,1.0
+Citation-based,Generative Agents,MemGPT,SCMemory,2,0,0,2,1,1,1,1.0
+Citation-based,A-Mem,MemOS,MemTree,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,MemOS,Memobase,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,MemOS,Supermemory,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,MemOS,Zep,1,0,0,1,1,1,1,1.0
+Citation-based,A-Mem,Memobase,Supermemory,0,1,0,1,1,1,1,0.0
+Citation-based,A-Mem,Memobase,Zep,0,1,0,1,1,1,1,0.0
+Citation-based,Generative Agents,MemoryBank,SCMemory,2,0,0,2,1,1,1,1.0
+Citation-based,A-Mem,Supermemory,Zep,0,1,0,1,1,1,1,0.0
+Maximum architectures,A-Mem,A-Mem,EverMemOS,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,A-Mem,LangMem,1,2,0,3,1,1,1,0.3333333333333333
+Maximum architectures,A-Mem,A-Mem,LightMem,0,3,0,3,2,2,2,0.0
+Maximum architectures,A-Mem,A-Mem,MRAgent,0,3,0,3,1,1,1,0.0
+Maximum architectures,A-Mem,A-Mem,Mem0,2,2,1,5,2,2,2,0.4583333333333333
+Maximum architectures,A-Mem,A-Mem,MemGuard,0,1,0,1,1,1,1,0.0
+Maximum architectures,A-Mem,A-Mem,MemOS,0,3,0,3,2,2,2,0.0
+Maximum architectures,A-Mem,A-Mem,MemTree,1,0,0,1,1,1,1,1.0
+Maximum architectures,A-Mem,A-Mem,MemoryOS,3,0,0,3,1,1,1,1.0
+Maximum architectures,A-Mem,A-Mem,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,A-Mem,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architectures,A-Mem,EverMemOS,LightMem,0,1,1,2,1,1,1,0.25
+Maximum architectures,A-Mem,EverMemOS,Mem0,2,0,0,2,1,1,1,1.0
+Maximum architectures,A-Mem,EverMemOS,MemOS,1,0,1,2,1,1,1,0.75
+Maximum architectures,A-Mem,EverMemOS,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,EverMemOS,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architectures,Generative Agents,Generative Agents,MemGPT,0,1,0,1,1,1,1,0.0
+Maximum architectures,Generative Agents,Generative Agents,MemoryBank,0,1,0,1,1,1,1,0.0
+Maximum architectures,Generative Agents,Generative Agents,SCMemory,1,0,0,1,1,1,1,1.0
+Maximum architectures,A-Mem,LangMem,MRAgent,0,3,0,3,1,1,1,0.0
+Maximum architectures,A-Mem,LangMem,Mem0,2,1,0,3,1,1,1,0.6666666666666666
+Maximum architectures,A-Mem,LangMem,MemoryOS,3,0,0,3,1,1,1,1.0
+Maximum architectures,A-Mem,LightMem,Mem0,2,0,0,2,1,1,1,1.0
+Maximum architectures,A-Mem,LightMem,MemOS,1,1,1,3,2,2,2,0.375
+Maximum architectures,A-Mem,LightMem,MemTree,1,0,0,1,1,1,1,1.0
+Maximum architectures,A-Mem,LightMem,T-Mem,1,1,0,2,1,1,1,0.5
+Maximum architectures,A-Mem,LightMem,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architectures,MEM1,MEM1,MemAgent,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,MRAgent,Mem0,3,0,0,3,1,1,1,1.0
+Maximum architectures,A-Mem,MRAgent,MemoryOS,3,0,0,3,1,1,1,1.0
+Maximum architectures,A-Mem,Mem0,MemOS,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,Mem0,MemoryOS,3,0,0,3,1,1,1,1.0
+Maximum architectures,A-Mem,Mem0,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,Mem0,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architectures,Generative Agents,MemGPT,MemoryBank,1,0,0,1,1,1,1,1.0
+Maximum architectures,Generative Agents,MemGPT,SCMemory,1,0,0,1,1,1,1,1.0
+Maximum architectures,A-Mem,MemOS,MemTree,1,0,0,1,1,1,1,1.0
+Maximum architectures,A-Mem,MemOS,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architectures,A-Mem,MemOS,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architectures,Generative Agents,MemoryBank,SCMemory,1,0,0,1,1,1,1,1.0
+Maximum architectures,A-Mem,T-Mem,TACITREE,1,0,1,2,1,1,1,0.75
+MemOS inclusion,A-Mem,A-Mem,EverMemOS,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,A-Mem,LangMem,1,1,0,2,1,1,1,0.5
+MemOS inclusion,A-Mem,A-Mem,LightMem,0,3,0,3,2,2,2,0.0
+MemOS inclusion,A-Mem,A-Mem,MRAgent,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,A-Mem,Mem0,1,2,1,4,2,2,2,0.375
+MemOS inclusion,A-Mem,A-Mem,MemGuard,0,1,0,1,1,1,1,0.0
+MemOS inclusion,A-Mem,A-Mem,MemOS,0,3,0,3,2,2,2,0.0
+MemOS inclusion,A-Mem,A-Mem,MemTree,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,A-Mem,MemoryOS,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,A-Mem,T-Mem,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,A-Mem,TACITREE,1,1,0,2,1,1,1,0.5
+MemOS inclusion,A-Mem,EverMemOS,LightMem,0,1,1,2,1,1,1,0.25
+MemOS inclusion,A-Mem,EverMemOS,Mem0,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,EverMemOS,MemOS,1,0,1,2,1,1,1,0.75
+MemOS inclusion,A-Mem,EverMemOS,T-Mem,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,EverMemOS,TACITREE,1,1,0,2,1,1,1,0.5
+MemOS inclusion,Generative Agents,Generative Agents,MemGPT,0,1,0,1,1,1,1,0.0
+MemOS inclusion,Generative Agents,Generative Agents,MemoryBank,0,1,0,1,1,1,1,0.0
+MemOS inclusion,Generative Agents,Generative Agents,SCMemory,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,LangMem,MRAgent,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,LangMem,Mem0,1,1,0,2,1,1,1,0.5
+MemOS inclusion,A-Mem,LangMem,MemoryOS,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,LightMem,Mem0,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,LightMem,MemOS,1,1,1,3,2,2,2,0.375
+MemOS inclusion,A-Mem,LightMem,MemTree,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,LightMem,T-Mem,1,1,0,2,1,1,1,0.5
+MemOS inclusion,A-Mem,LightMem,TACITREE,1,1,0,2,1,1,1,0.5
+MemOS inclusion,MEM1,MEM1,MemAgent,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,MRAgent,Mem0,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,MRAgent,MemoryOS,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,Mem0,MemOS,0,3,0,3,2,2,1,0.0
+MemOS inclusion,A-Mem,Mem0,Memobase,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,Mem0,MemoryOS,2,0,0,2,1,1,1,1.0
+MemOS inclusion,A-Mem,Mem0,Supermemory,0,1,0,1,1,1,1,0.0
+MemOS inclusion,A-Mem,Mem0,T-Mem,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,Mem0,TACITREE,1,1,0,2,1,1,1,0.5
+MemOS inclusion,A-Mem,Mem0,Zep,0,1,0,1,1,1,1,0.0
+MemOS inclusion,Generative Agents,MemGPT,MemoryBank,1,0,0,1,1,1,1,1.0
+MemOS inclusion,Generative Agents,MemGPT,SCMemory,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,MemOS,MemTree,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,MemOS,Memobase,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,MemOS,Supermemory,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,MemOS,T-Mem,0,2,0,2,1,1,1,0.0
+MemOS inclusion,A-Mem,MemOS,TACITREE,1,1,0,2,1,1,1,0.5
+MemOS inclusion,A-Mem,MemOS,Zep,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,Memobase,Supermemory,0,1,0,1,1,1,1,0.0
+MemOS inclusion,A-Mem,Memobase,Zep,0,1,0,1,1,1,1,0.0
+MemOS inclusion,Generative Agents,MemoryBank,SCMemory,1,0,0,1,1,1,1,1.0
+MemOS inclusion,A-Mem,Supermemory,Zep,0,1,0,1,1,1,1,0.0
+MemOS inclusion,A-Mem,T-Mem,TACITREE,1,0,1,2,1,1,1,0.75
+Minimum benchmarks,A-Mem,A-Mem,EverMemOS,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,A-Mem,LangMem,1,2,0,3,1,1,1,0.3333333333333333
+Minimum benchmarks,A-Mem,A-Mem,LightMem,0,3,0,3,2,2,2,0.0
+Minimum benchmarks,A-Mem,A-Mem,MRAgent,0,3,0,3,1,1,1,0.0
+Minimum benchmarks,A-Mem,A-Mem,Mem0,2,2,1,5,2,2,2,0.4583333333333333
+Minimum benchmarks,A-Mem,A-Mem,MemGuard,0,1,0,1,1,1,1,0.0
+Minimum benchmarks,A-Mem,A-Mem,MemOS,0,3,0,3,2,2,2,0.0
+Minimum benchmarks,A-Mem,A-Mem,MemTree,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,A-Mem,A-Mem,MemoryOS,3,0,0,3,1,1,1,1.0
+Minimum benchmarks,A-Mem,A-Mem,T-Mem,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,A-Mem,TACITREE,1,1,0,2,1,1,1,0.5
+Minimum benchmarks,A-Mem,EverMemOS,LightMem,0,1,1,2,1,1,1,0.25
+Minimum benchmarks,A-Mem,EverMemOS,Mem0,2,0,0,2,1,1,1,1.0
+Minimum benchmarks,A-Mem,EverMemOS,MemOS,1,0,1,2,1,1,1,0.75
+Minimum benchmarks,A-Mem,EverMemOS,T-Mem,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,EverMemOS,TACITREE,1,1,0,2,1,1,1,0.5
+Minimum benchmarks,Generative Agents,Generative Agents,MemGPT,0,1,0,1,1,1,1,0.0
+Minimum benchmarks,Generative Agents,Generative Agents,MemoryBank,0,1,0,1,1,1,1,0.0
+Minimum benchmarks,Generative Agents,Generative Agents,SCMemory,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,A-Mem,LangMem,MRAgent,0,3,0,3,1,1,1,0.0
+Minimum benchmarks,A-Mem,LangMem,Mem0,2,1,0,3,1,1,1,0.6666666666666666
+Minimum benchmarks,A-Mem,LangMem,MemoryOS,3,0,0,3,1,1,1,1.0
+Minimum benchmarks,A-Mem,LightMem,Mem0,2,0,0,2,1,1,1,1.0
+Minimum benchmarks,A-Mem,LightMem,MemOS,1,1,1,3,2,2,2,0.375
+Minimum benchmarks,A-Mem,LightMem,MemTree,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,A-Mem,LightMem,T-Mem,1,1,0,2,1,1,1,0.5
+Minimum benchmarks,A-Mem,LightMem,TACITREE,1,1,0,2,1,1,1,0.5
+Minimum benchmarks,MEM1,MEM1,MemAgent,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,MRAgent,Mem0,3,0,0,3,1,1,1,1.0
+Minimum benchmarks,A-Mem,MRAgent,MemoryOS,3,0,0,3,1,1,1,1.0
+Minimum benchmarks,A-Mem,Mem0,MemOS,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,Mem0,MemoryOS,3,0,0,3,1,1,1,1.0
+Minimum benchmarks,A-Mem,Mem0,T-Mem,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,Mem0,TACITREE,1,1,0,2,1,1,1,0.5
+Minimum benchmarks,Generative Agents,MemGPT,MemoryBank,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,Generative Agents,MemGPT,SCMemory,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,A-Mem,MemOS,MemTree,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,A-Mem,MemOS,T-Mem,0,2,0,2,1,1,1,0.0
+Minimum benchmarks,A-Mem,MemOS,TACITREE,1,1,0,2,1,1,1,0.5
+Minimum benchmarks,Generative Agents,MemoryBank,SCMemory,1,0,0,1,1,1,1,1.0
+Minimum benchmarks,A-Mem,T-Mem,TACITREE,1,0,1,2,1,1,1,0.75
+Maximum architecture overlap,A-Mem,A-Mem,EverMemOS,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,A-Mem,LangMem,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,A-Mem,LightMem,0,3,0,3,2,2,2,0.0
+Maximum architecture overlap,A-Mem,A-Mem,MRAgent,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,A-Mem,Mem0,2,1,1,4,2,2,2,0.625
+Maximum architecture overlap,A-Mem,A-Mem,MemGuard,0,1,0,1,1,1,1,0.0
+Maximum architecture overlap,A-Mem,A-Mem,MemOS,0,3,0,3,2,2,2,0.0
+Maximum architecture overlap,A-Mem,A-Mem,MemTree,1,0,0,1,1,1,1,1.0
+Maximum architecture overlap,A-Mem,A-Mem,MemoryOS,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,A-Mem,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,A-Mem,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,A-Mem,EverMemOS,LightMem,0,1,1,2,1,1,1,0.25
+Maximum architecture overlap,A-Mem,EverMemOS,Mem0,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,EverMemOS,MemOS,1,0,1,2,1,1,1,0.75
+Maximum architecture overlap,A-Mem,EverMemOS,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,EverMemOS,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,Generative Agents,Generative Agents,MemGPT,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,Generative Agents,Generative Agents,MemoryBank,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,Generative Agents,Generative Agents,SCMemory,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,LangMem,MRAgent,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,LangMem,Mem0,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,LangMem,MemoryOS,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,LightMem,Mem0,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,LightMem,MemOS,1,1,1,3,2,2,2,0.375
+Maximum architecture overlap,A-Mem,LightMem,MemTree,1,0,0,1,1,1,1,1.0
+Maximum architecture overlap,A-Mem,LightMem,T-Mem,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,A-Mem,LightMem,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,MEM1,MEM1,MemAgent,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,MRAgent,Mem0,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,MRAgent,MemoryOS,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,Mem0,MemOS,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,Mem0,MemoryOS,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,Mem0,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,Mem0,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,Generative Agents,MemGPT,MemoryBank,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,Generative Agents,MemGPT,SCMemory,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,MemOS,MemTree,1,0,0,1,1,1,1,1.0
+Maximum architecture overlap,A-Mem,MemOS,T-Mem,0,2,0,2,1,1,1,0.0
+Maximum architecture overlap,A-Mem,MemOS,TACITREE,1,1,0,2,1,1,1,0.5
+Maximum architecture overlap,Generative Agents,MemoryBank,SCMemory,2,0,0,2,1,1,1,1.0
+Maximum architecture overlap,A-Mem,T-Mem,TACITREE,1,0,1,2,1,1,1,0.75

@@ -1,0 +1,94 @@
+strategy,architecture,total_blocks,supporting_blocks,draws,evaluable_draws,fraction_evaluable,conditional_p05,conditional_median,conditional_p95
+Citation-based,MRAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Citation-based,LangMem,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+Citation-based,A-Mem,4,1,256,175,0.683594,0.366667,0.366667,0.366667
+Citation-based,Mem0,4,2,256,240,0.9375,0.416667,0.5,0.75
+Citation-based,MemoryOS,4,1,256,175,0.683594,0.0,0.0,0.0
+Citation-based,MemGPT,4,1,256,175,0.683594,1.0,1.0,1.0
+Citation-based,MemoryBank,4,1,256,175,0.683594,0.5,0.5,0.5
+Citation-based,Generative Agents,4,1,256,175,0.683594,0.5,0.5,0.5
+Citation-based,SCMemory,4,1,256,175,0.683594,0.0,0.0,0.0
+Citation-based,MemGuard,4,1,256,175,0.683594,1.0,1.0,1.0
+Citation-based,MemOS,4,2,256,240,0.9375,1.0,1.0,1.0
+Citation-based,Zep,4,1,256,175,0.683594,0.5,0.5,0.5
+Citation-based,Supermemory,4,1,256,175,0.683594,0.25,0.25,0.25
+Citation-based,Memobase,4,1,256,175,0.683594,0.0,0.0,0.0
+Citation-based,LightMem,4,1,256,175,0.683594,0.666667,0.666667,0.666667
+Citation-based,MemTree,4,1,256,175,0.683594,0.0,0.0,0.0
+Citation-based,MemAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Citation-based,MEM1,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architectures,MRAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architectures,LangMem,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+Maximum architectures,A-Mem,4,2,256,240,0.9375,0.125,0.297619,0.366667
+Maximum architectures,Mem0,4,2,256,240,0.9375,0.208333,0.333333,0.416667
+Maximum architectures,MemoryOS,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architectures,MemGPT,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architectures,MemoryBank,4,1,256,175,0.683594,0.666667,0.666667,0.666667
+Maximum architectures,Generative Agents,4,1,256,175,0.683594,0.333333,0.333333,0.333333
+Maximum architectures,SCMemory,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architectures,LightMem,4,2,256,240,0.9375,0.666667,0.722222,0.75
+Maximum architectures,T-Mem,4,1,256,175,0.683594,0.875,0.875,0.875
+Maximum architectures,EverMemOS,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+Maximum architectures,MemOS,4,2,256,240,0.9375,0.5,0.666667,1.0
+Maximum architectures,TACITREE,4,1,256,175,0.683594,0.458333,0.458333,0.458333
+Maximum architectures,MemGuard,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architectures,MemTree,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architectures,MemAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architectures,MEM1,4,1,256,175,0.683594,0.0,0.0,0.0
+MemOS inclusion,MemOS,4,2,256,240,0.9375,0.666667,0.75,1.0
+MemOS inclusion,Zep,4,1,256,175,0.683594,0.75,0.75,0.75
+MemOS inclusion,Supermemory,4,1,256,175,0.683594,0.5,0.5,0.5
+MemOS inclusion,Mem0,4,2,256,240,0.9375,0.222222,0.333333,0.5
+MemOS inclusion,Memobase,4,1,256,175,0.683594,0.0,0.0,0.0
+MemOS inclusion,MRAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+MemOS inclusion,A-Mem,4,2,256,240,0.9375,0.125,0.263889,0.333333
+MemOS inclusion,LangMem,4,1,256,175,0.683594,0.5,0.5,0.5
+MemOS inclusion,MemoryOS,4,1,256,175,0.683594,0.0,0.0,0.0
+MemOS inclusion,MemGPT,4,1,256,175,0.683594,1.0,1.0,1.0
+MemOS inclusion,MemoryBank,4,1,256,175,0.683594,0.666667,0.666667,0.666667
+MemOS inclusion,Generative Agents,4,1,256,175,0.683594,0.333333,0.333333,0.333333
+MemOS inclusion,SCMemory,4,1,256,175,0.683594,0.0,0.0,0.0
+MemOS inclusion,LightMem,4,2,256,240,0.9375,0.666667,0.722222,0.75
+MemOS inclusion,T-Mem,4,1,256,175,0.683594,0.875,0.875,0.875
+MemOS inclusion,EverMemOS,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+MemOS inclusion,TACITREE,4,1,256,175,0.683594,0.458333,0.458333,0.458333
+MemOS inclusion,MemGuard,4,1,256,175,0.683594,1.0,1.0,1.0
+MemOS inclusion,MemTree,4,1,256,175,0.683594,0.0,0.0,0.0
+MemOS inclusion,MemAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+MemOS inclusion,MEM1,4,1,256,175,0.683594,0.0,0.0,0.0
+Minimum benchmarks,MRAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Minimum benchmarks,LangMem,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+Minimum benchmarks,A-Mem,4,2,256,240,0.9375,0.125,0.297619,0.366667
+Minimum benchmarks,Mem0,4,2,256,240,0.9375,0.208333,0.333333,0.416667
+Minimum benchmarks,MemoryOS,4,1,256,175,0.683594,0.0,0.0,0.0
+Minimum benchmarks,MemGPT,4,1,256,175,0.683594,1.0,1.0,1.0
+Minimum benchmarks,MemoryBank,4,1,256,175,0.683594,0.666667,0.666667,0.666667
+Minimum benchmarks,Generative Agents,4,1,256,175,0.683594,0.333333,0.333333,0.333333
+Minimum benchmarks,SCMemory,4,1,256,175,0.683594,0.0,0.0,0.0
+Minimum benchmarks,LightMem,4,2,256,240,0.9375,0.666667,0.722222,0.75
+Minimum benchmarks,T-Mem,4,1,256,175,0.683594,0.875,0.875,0.875
+Minimum benchmarks,EverMemOS,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+Minimum benchmarks,MemOS,4,2,256,240,0.9375,0.5,0.666667,1.0
+Minimum benchmarks,TACITREE,4,1,256,175,0.683594,0.458333,0.458333,0.458333
+Minimum benchmarks,MemGuard,4,1,256,175,0.683594,1.0,1.0,1.0
+Minimum benchmarks,MemTree,4,1,256,175,0.683594,0.0,0.0,0.0
+Minimum benchmarks,MemAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Minimum benchmarks,MEM1,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architecture overlap,MRAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architecture overlap,LangMem,4,1,256,175,0.683594,0.75,0.75,0.75
+Maximum architecture overlap,A-Mem,4,2,256,240,0.9375,0.125,0.263889,0.333333
+Maximum architecture overlap,Mem0,4,2,256,240,0.9375,0.208333,0.229167,0.25
+Maximum architecture overlap,MemoryOS,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architecture overlap,MemoryBank,4,1,256,175,0.683594,0.833333,0.833333,0.833333
+Maximum architecture overlap,Generative Agents,4,1,256,175,0.683594,0.5,0.5,0.5
+Maximum architecture overlap,MemGPT,4,1,256,175,0.683594,0.666667,0.666667,0.666667
+Maximum architecture overlap,SCMemory,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architecture overlap,LightMem,4,2,256,240,0.9375,0.666667,0.722222,0.75
+Maximum architecture overlap,T-Mem,4,1,256,175,0.683594,0.875,0.875,0.875
+Maximum architecture overlap,EverMemOS,4,1,256,175,0.683594,0.583333,0.583333,0.583333
+Maximum architecture overlap,MemOS,4,2,256,240,0.9375,0.5,0.666667,1.0
+Maximum architecture overlap,TACITREE,4,1,256,175,0.683594,0.458333,0.458333,0.458333
+Maximum architecture overlap,MemGuard,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architecture overlap,MemTree,4,1,256,175,0.683594,0.0,0.0,0.0
+Maximum architecture overlap,MemAgent,4,1,256,175,0.683594,1.0,1.0,1.0
+Maximum architecture overlap,MEM1,4,1,256,175,0.683594,0.0,0.0,0.0

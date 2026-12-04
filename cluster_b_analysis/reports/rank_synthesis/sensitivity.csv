@@ -1,0 +1,2368 @@
+strategy,scenario,architecture,component_anchor,participating_types,papers,domains,score,eligible,eligible_in_component,component_rank
+Citation-based,equal types,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,equal types,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,equal types,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,equal types,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,equal types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,equal types,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,equal types,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,equal types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,equal types,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,equal types,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,equal types,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,equal types,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,equal types,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,equal types,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,equal types,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,equal types,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,equal types,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,equal types,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,equal observed domains,A-Mem,A-Mem,5,3,2,0.354167,True,12,8
+Citation-based,equal observed domains,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,equal observed domains,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,equal observed domains,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,equal observed domains,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,equal observed domains,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,equal observed domains,Mem0,A-Mem,4,2,2,0.583333,True,12,5
+Citation-based,equal observed domains,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,equal observed domains,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,equal observed domains,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,equal observed domains,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,equal observed domains,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,equal observed domains,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,equal observed domains,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,equal observed domains,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,equal observed domains,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,equal observed domains,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,equal observed domains,Zep,A-Mem,1,1,1,0.5,True,12,7
+Citation-based,at least 2 types,A-Mem,A-Mem,5,3,2,0.366667,True,6,5
+Citation-based,at least 2 types,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,at least 2 types,LangMem,A-Mem,3,1,1,0.583333,True,6,3
+Citation-based,at least 2 types,LightMem,A-Mem,1,1,1,0.666667,False,6,
+Citation-based,at least 2 types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,at least 2 types,MRAgent,A-Mem,3,1,1,1.0,True,6,1
+Citation-based,at least 2 types,Mem0,A-Mem,4,2,2,0.5,True,6,4
+Citation-based,at least 2 types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,at least 2 types,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,at least 2 types,MemGuard,A-Mem,1,1,1,1.0,False,6,
+Citation-based,at least 2 types,MemOS,A-Mem,2,2,1,1.0,True,6,1
+Citation-based,at least 2 types,MemTree,A-Mem,1,1,1,0.0,False,6,
+Citation-based,at least 2 types,Memobase,A-Mem,1,1,1,0.0,False,6,
+Citation-based,at least 2 types,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,at least 2 types,MemoryOS,A-Mem,3,1,1,0.0,True,6,6
+Citation-based,at least 2 types,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,at least 2 types,Supermemory,A-Mem,1,1,1,0.25,False,6,
+Citation-based,at least 2 types,Zep,A-Mem,1,1,1,0.5,False,6,
+Citation-based,at least 3 types,A-Mem,A-Mem,5,3,2,0.366667,True,5,4
+Citation-based,at least 3 types,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,at least 3 types,LangMem,A-Mem,3,1,1,0.583333,True,5,2
+Citation-based,at least 3 types,LightMem,A-Mem,1,1,1,0.666667,False,5,
+Citation-based,at least 3 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Citation-based,at least 3 types,MRAgent,A-Mem,3,1,1,1.0,True,5,1
+Citation-based,at least 3 types,Mem0,A-Mem,4,2,2,0.5,True,5,3
+Citation-based,at least 3 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Citation-based,at least 3 types,MemGPT,Generative Agents,2,1,1,1.0,False,0,
+Citation-based,at least 3 types,MemGuard,A-Mem,1,1,1,1.0,False,5,
+Citation-based,at least 3 types,MemOS,A-Mem,2,2,1,1.0,False,5,
+Citation-based,at least 3 types,MemTree,A-Mem,1,1,1,0.0,False,5,
+Citation-based,at least 3 types,Memobase,A-Mem,1,1,1,0.0,False,5,
+Citation-based,at least 3 types,MemoryBank,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,at least 3 types,MemoryOS,A-Mem,3,1,1,0.0,True,5,5
+Citation-based,at least 3 types,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Citation-based,at least 3 types,Supermemory,A-Mem,1,1,1,0.25,False,5,
+Citation-based,at least 3 types,Zep,A-Mem,1,1,1,0.5,False,5,
+Citation-based,at least 4 types,A-Mem,A-Mem,5,3,2,0.366667,True,2,2
+Citation-based,at least 4 types,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,at least 4 types,LangMem,A-Mem,3,1,1,0.583333,False,2,
+Citation-based,at least 4 types,LightMem,A-Mem,1,1,1,0.666667,False,2,
+Citation-based,at least 4 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Citation-based,at least 4 types,MRAgent,A-Mem,3,1,1,1.0,False,2,
+Citation-based,at least 4 types,Mem0,A-Mem,4,2,2,0.5,True,2,1
+Citation-based,at least 4 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Citation-based,at least 4 types,MemGPT,Generative Agents,2,1,1,1.0,False,0,
+Citation-based,at least 4 types,MemGuard,A-Mem,1,1,1,1.0,False,2,
+Citation-based,at least 4 types,MemOS,A-Mem,2,2,1,1.0,False,2,
+Citation-based,at least 4 types,MemTree,A-Mem,1,1,1,0.0,False,2,
+Citation-based,at least 4 types,Memobase,A-Mem,1,1,1,0.0,False,2,
+Citation-based,at least 4 types,MemoryBank,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,at least 4 types,MemoryOS,A-Mem,3,1,1,0.0,False,2,
+Citation-based,at least 4 types,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Citation-based,at least 4 types,Supermemory,A-Mem,1,1,1,0.25,False,2,
+Citation-based,at least 4 types,Zep,A-Mem,1,1,1,0.5,False,2,
+Citation-based,at least 2 types and 2 papers,A-Mem,A-Mem,5,3,2,0.366667,True,3,3
+Citation-based,at least 2 types and 2 papers,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,at least 2 types and 2 papers,LangMem,A-Mem,3,1,1,0.583333,False,3,
+Citation-based,at least 2 types and 2 papers,LightMem,A-Mem,1,1,1,0.666667,False,3,
+Citation-based,at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Citation-based,at least 2 types and 2 papers,MRAgent,A-Mem,3,1,1,1.0,False,3,
+Citation-based,at least 2 types and 2 papers,Mem0,A-Mem,4,2,2,0.5,True,3,2
+Citation-based,at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Citation-based,at least 2 types and 2 papers,MemGPT,Generative Agents,2,1,1,1.0,False,0,
+Citation-based,at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,3,
+Citation-based,at least 2 types and 2 papers,MemOS,A-Mem,2,2,1,1.0,True,3,1
+Citation-based,at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,3,
+Citation-based,at least 2 types and 2 papers,Memobase,A-Mem,1,1,1,0.0,False,3,
+Citation-based,at least 2 types and 2 papers,MemoryBank,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,at least 2 types and 2 papers,MemoryOS,A-Mem,3,1,1,0.0,False,3,
+Citation-based,at least 2 types and 2 papers,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Citation-based,at least 2 types and 2 papers,Supermemory,A-Mem,1,1,1,0.25,False,3,
+Citation-based,at least 2 types and 2 papers,Zep,A-Mem,1,1,1,0.5,False,3,
+Citation-based,direct only,A-Mem,A-Mem,2,2,2,0.166667,True,5,4
+Citation-based,direct only,Generative Agents,,0,0,0,,False,0,
+Citation-based,direct only,LangMem,,0,0,0,,False,0,
+Citation-based,direct only,LightMem,A-Mem,1,1,1,0.666667,True,5,3
+Citation-based,direct only,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,direct only,MRAgent,,0,0,0,,False,0,
+Citation-based,direct only,Mem0,,0,0,0,,False,0,
+Citation-based,direct only,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,direct only,MemGPT,,0,0,0,,False,0,
+Citation-based,direct only,MemGuard,A-Mem,1,1,1,1.0,True,5,1
+Citation-based,direct only,MemOS,A-Mem,1,1,1,1.0,True,5,1
+Citation-based,direct only,MemTree,A-Mem,1,1,1,0.0,True,5,5
+Citation-based,direct only,Memobase,,0,0,0,,False,0,
+Citation-based,direct only,MemoryBank,,0,0,0,,False,0,
+Citation-based,direct only,MemoryOS,,0,0,0,,False,0,
+Citation-based,direct only,SCMemory,,0,0,0,,False,0,
+Citation-based,direct only,Supermemory,,0,0,0,,False,0,
+Citation-based,direct only,Zep,,0,0,0,,False,0,
+Citation-based,exclude RootMem additions,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,exclude RootMem additions,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,exclude RootMem additions,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,exclude RootMem additions,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,exclude RootMem additions,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,exclude RootMem additions,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,exclude RootMem additions,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,exclude RootMem additions,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,exclude RootMem additions,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,exclude RootMem additions,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,exclude RootMem additions,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,exclude RootMem additions,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,exclude RootMem additions,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,exclude RootMem additions,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,exclude RootMem additions,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,exclude RootMem additions,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,exclude RootMem additions,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,exclude RootMem additions,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,A-Mem,A-Mem,5,3,2,0.366667,True,3,3
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,LangMem,A-Mem,3,1,1,0.583333,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,LightMem,A-Mem,1,1,1,0.666667,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MRAgent,A-Mem,3,1,1,1.0,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,Mem0,A-Mem,4,2,2,0.5,True,3,2
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemGPT,Generative Agents,2,1,1,1.0,False,0,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemOS,A-Mem,2,2,1,1.0,True,3,1
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,Memobase,A-Mem,1,1,1,0.0,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemoryBank,Generative Agents,2,1,1,0.5,False,0,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,MemoryOS,A-Mem,3,1,1,0.0,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,Supermemory,A-Mem,1,1,1,0.25,False,3,
+Citation-based,exclude RootMem additions; at least 2 types and 2 papers,Zep,A-Mem,1,1,1,0.5,False,3,
+Citation-based,ties within 1 pp,A-Mem,A-Mem,5,3,2,0.316667,True,12,9
+Citation-based,ties within 1 pp,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,ties within 1 pp,LangMem,A-Mem,3,1,1,0.625,True,12,5
+Citation-based,ties within 1 pp,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,ties within 1 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Citation-based,ties within 1 pp,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,ties within 1 pp,Mem0,A-Mem,4,2,2,0.53125,True,12,6
+Citation-based,ties within 1 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Citation-based,ties within 1 pp,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,ties within 1 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,ties within 1 pp,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,ties within 1 pp,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,ties within 1 pp,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,ties within 1 pp,MemoryBank,Generative Agents,2,1,1,0.416667,True,4,3
+Citation-based,ties within 1 pp,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,ties within 1 pp,SCMemory,Generative Agents,2,1,1,0.083333,True,4,4
+Citation-based,ties within 1 pp,Supermemory,A-Mem,1,1,1,0.375,True,12,7
+Citation-based,ties within 1 pp,Zep,A-Mem,1,1,1,0.375,True,12,7
+Citation-based,ties within 3 pp,A-Mem,A-Mem,5,3,2,0.291667,True,12,9
+Citation-based,ties within 3 pp,Generative Agents,Generative Agents,2,1,1,0.583333,True,4,2
+Citation-based,ties within 3 pp,LangMem,A-Mem,3,1,1,0.625,True,12,5
+Citation-based,ties within 3 pp,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,ties within 3 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Citation-based,ties within 3 pp,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,ties within 3 pp,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,ties within 3 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Citation-based,ties within 3 pp,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,ties within 3 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,ties within 3 pp,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,ties within 3 pp,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Citation-based,ties within 3 pp,Memobase,A-Mem,1,1,1,0.0,True,12,11
+Citation-based,ties within 3 pp,MemoryBank,Generative Agents,2,1,1,0.333333,True,4,3
+Citation-based,ties within 3 pp,MemoryOS,A-Mem,3,1,1,0.041667,True,12,10
+Citation-based,ties within 3 pp,SCMemory,Generative Agents,2,1,1,0.083333,True,4,4
+Citation-based,ties within 3 pp,Supermemory,A-Mem,1,1,1,0.375,True,12,8
+Citation-based,ties within 3 pp,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,omit benchmark: HaluMem,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Citation-based,omit benchmark: HaluMem,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit benchmark: HaluMem,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Citation-based,omit benchmark: HaluMem,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Citation-based,omit benchmark: HaluMem,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit benchmark: HaluMem,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Citation-based,omit benchmark: HaluMem,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Citation-based,omit benchmark: HaluMem,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit benchmark: HaluMem,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit benchmark: HaluMem,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit benchmark: HaluMem,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit benchmark: HaluMem,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Citation-based,omit benchmark: HaluMem,Memobase,,0,0,0,,False,0,
+Citation-based,omit benchmark: HaluMem,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit benchmark: HaluMem,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Citation-based,omit benchmark: HaluMem,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit benchmark: HaluMem,Supermemory,,0,0,0,,False,0,
+Citation-based,omit benchmark: HaluMem,Zep,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,A-Mem,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit benchmark: LoCoMo,LangMem,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,LightMem,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit benchmark: LoCoMo,MRAgent,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,Mem0,Mem0,1,1,1,0.75,True,5,2
+Citation-based,omit benchmark: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit benchmark: LoCoMo,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit benchmark: LoCoMo,MemGuard,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,MemOS,Mem0,1,1,1,1.0,True,5,1
+Citation-based,omit benchmark: LoCoMo,MemTree,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,Memobase,Mem0,1,1,1,0.0,True,5,5
+Citation-based,omit benchmark: LoCoMo,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit benchmark: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Citation-based,omit benchmark: LoCoMo,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit benchmark: LoCoMo,Supermemory,Mem0,1,1,1,0.25,True,5,4
+Citation-based,omit benchmark: LoCoMo,Zep,Mem0,1,1,1,0.5,True,5,3
+Citation-based,omit benchmark: Mem-α validation set,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,omit benchmark: Mem-α validation set,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit benchmark: Mem-α validation set,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,omit benchmark: Mem-α validation set,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,omit benchmark: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Citation-based,omit benchmark: Mem-α validation set,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,omit benchmark: Mem-α validation set,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,omit benchmark: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Citation-based,omit benchmark: Mem-α validation set,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit benchmark: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,omit benchmark: Mem-α validation set,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,omit benchmark: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit benchmark: Mem-α validation set,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit benchmark: Mem-α validation set,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit benchmark: Mem-α validation set,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,omit benchmark: Mem-α validation set,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit benchmark: Mem-α validation set,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,omit benchmark: Mem-α validation set,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,omit benchmark: MemBench,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,omit benchmark: MemBench,Generative Agents,,0,0,0,,False,0,
+Citation-based,omit benchmark: MemBench,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,omit benchmark: MemBench,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,omit benchmark: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit benchmark: MemBench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,omit benchmark: MemBench,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,omit benchmark: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit benchmark: MemBench,MemGPT,,0,0,0,,False,0,
+Citation-based,omit benchmark: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,omit benchmark: MemBench,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,omit benchmark: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit benchmark: MemBench,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit benchmark: MemBench,MemoryBank,,0,0,0,,False,0,
+Citation-based,omit benchmark: MemBench,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,omit benchmark: MemBench,SCMemory,,0,0,0,,False,0,
+Citation-based,omit benchmark: MemBench,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,omit benchmark: MemBench,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,omit paper: agent_native_memory,A-Mem,A-Mem,4,2,1,0.375,True,10,7
+Citation-based,omit paper: agent_native_memory,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: agent_native_memory,LangMem,A-Mem,3,1,1,0.583333,True,10,4
+Citation-based,omit paper: agent_native_memory,LightMem,,0,0,0,,False,0,
+Citation-based,omit paper: agent_native_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit paper: agent_native_memory,MRAgent,A-Mem,3,1,1,1.0,True,10,1
+Citation-based,omit paper: agent_native_memory,Mem0,A-Mem,4,2,2,0.5,True,10,5
+Citation-based,omit paper: agent_native_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit paper: agent_native_memory,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit paper: agent_native_memory,MemGuard,A-Mem,1,1,1,1.0,True,10,1
+Citation-based,omit paper: agent_native_memory,MemOS,A-Mem,1,1,1,1.0,True,10,1
+Citation-based,omit paper: agent_native_memory,MemTree,,0,0,0,,False,0,
+Citation-based,omit paper: agent_native_memory,Memobase,A-Mem,1,1,1,0.0,True,10,9
+Citation-based,omit paper: agent_native_memory,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: agent_native_memory,MemoryOS,A-Mem,3,1,1,0.0,True,10,9
+Citation-based,omit paper: agent_native_memory,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit paper: agent_native_memory,Supermemory,A-Mem,1,1,1,0.25,True,10,8
+Citation-based,omit paper: agent_native_memory,Zep,A-Mem,1,1,1,0.5,True,10,5
+Citation-based,omit paper: halumem,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Citation-based,omit paper: halumem,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: halumem,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Citation-based,omit paper: halumem,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Citation-based,omit paper: halumem,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit paper: halumem,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Citation-based,omit paper: halumem,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Citation-based,omit paper: halumem,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit paper: halumem,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit paper: halumem,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit paper: halumem,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit paper: halumem,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Citation-based,omit paper: halumem,Memobase,,0,0,0,,False,0,
+Citation-based,omit paper: halumem,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: halumem,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Citation-based,omit paper: halumem,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit paper: halumem,Supermemory,,0,0,0,,False,0,
+Citation-based,omit paper: halumem,Zep,,0,0,0,,False,0,
+Citation-based,omit paper: membench,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,omit paper: membench,Generative Agents,,0,0,0,,False,0,
+Citation-based,omit paper: membench,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,omit paper: membench,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,omit paper: membench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit paper: membench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,omit paper: membench,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,omit paper: membench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit paper: membench,MemGPT,,0,0,0,,False,0,
+Citation-based,omit paper: membench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,omit paper: membench,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,omit paper: membench,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit paper: membench,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit paper: membench,MemoryBank,,0,0,0,,False,0,
+Citation-based,omit paper: membench,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,omit paper: membench,SCMemory,,0,0,0,,False,0,
+Citation-based,omit paper: membench,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,omit paper: membench,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,omit paper: memguard,A-Mem,A-Mem,4,2,2,0.458333,True,11,7
+Citation-based,omit paper: memguard,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: memguard,LangMem,A-Mem,3,1,1,0.583333,True,11,4
+Citation-based,omit paper: memguard,LightMem,A-Mem,1,1,1,0.666667,True,11,3
+Citation-based,omit paper: memguard,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit paper: memguard,MRAgent,A-Mem,3,1,1,1.0,True,11,1
+Citation-based,omit paper: memguard,Mem0,A-Mem,4,2,2,0.5,True,11,5
+Citation-based,omit paper: memguard,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit paper: memguard,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit paper: memguard,MemGuard,,0,0,0,,False,0,
+Citation-based,omit paper: memguard,MemOS,A-Mem,2,2,1,1.0,True,11,1
+Citation-based,omit paper: memguard,MemTree,A-Mem,1,1,1,0.0,True,11,9
+Citation-based,omit paper: memguard,Memobase,A-Mem,1,1,1,0.0,True,11,9
+Citation-based,omit paper: memguard,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: memguard,MemoryOS,A-Mem,3,1,1,0.0,True,11,9
+Citation-based,omit paper: memguard,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit paper: memguard,Supermemory,A-Mem,1,1,1,0.25,True,11,8
+Citation-based,omit paper: memguard,Zep,A-Mem,1,1,1,0.5,True,11,5
+Citation-based,omit paper: mragent,A-Mem,A-Mem,2,2,2,0.166667,True,9,7
+Citation-based,omit paper: mragent,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: mragent,LangMem,,0,0,0,,False,0,
+Citation-based,omit paper: mragent,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Citation-based,omit paper: mragent,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit paper: mragent,MRAgent,,0,0,0,,False,0,
+Citation-based,omit paper: mragent,Mem0,A-Mem,1,1,1,0.75,True,9,3
+Citation-based,omit paper: mragent,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit paper: mragent,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit paper: mragent,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit paper: mragent,MemOS,A-Mem,2,2,1,1.0,True,9,1
+Citation-based,omit paper: mragent,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Citation-based,omit paper: mragent,Memobase,A-Mem,1,1,1,0.0,True,9,8
+Citation-based,omit paper: mragent,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: mragent,MemoryOS,,0,0,0,,False,0,
+Citation-based,omit paper: mragent,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit paper: mragent,Supermemory,A-Mem,1,1,1,0.25,True,9,6
+Citation-based,omit paper: mragent,Zep,A-Mem,1,1,1,0.5,True,9,5
+Citation-based,omit paper: trustmem,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,omit paper: trustmem,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: trustmem,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,omit paper: trustmem,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,omit paper: trustmem,MEM1,,0,0,0,,False,0,
+Citation-based,omit paper: trustmem,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,omit paper: trustmem,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,omit paper: trustmem,MemAgent,,0,0,0,,False,0,
+Citation-based,omit paper: trustmem,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit paper: trustmem,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,omit paper: trustmem,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,omit paper: trustmem,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit paper: trustmem,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit paper: trustmem,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit paper: trustmem,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,omit paper: trustmem,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit paper: trustmem,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,omit paper: trustmem,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,omit cohort: HaluMem / IMLogic,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Citation-based,omit cohort: HaluMem / IMLogic,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit cohort: HaluMem / IMLogic,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Citation-based,omit cohort: HaluMem / IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Citation-based,omit cohort: HaluMem / IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit cohort: HaluMem / IMLogic,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Citation-based,omit cohort: HaluMem / IMLogic,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Citation-based,omit cohort: HaluMem / IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit cohort: HaluMem / IMLogic,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit cohort: HaluMem / IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit cohort: HaluMem / IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Citation-based,omit cohort: HaluMem / IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Citation-based,omit cohort: HaluMem / IMLogic,Memobase,,0,0,0,,False,0,
+Citation-based,omit cohort: HaluMem / IMLogic,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit cohort: HaluMem / IMLogic,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Citation-based,omit cohort: HaluMem / IMLogic,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit cohort: HaluMem / IMLogic,Supermemory,,0,0,0,,False,0,
+Citation-based,omit cohort: HaluMem / IMLogic,Zep,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,A-Mem,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit cohort: LoCoMo,LangMem,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,LightMem,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit cohort: LoCoMo,MRAgent,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,Mem0,Mem0,1,1,1,0.75,True,5,2
+Citation-based,omit cohort: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit cohort: LoCoMo,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit cohort: LoCoMo,MemGuard,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,MemOS,Mem0,1,1,1,1.0,True,5,1
+Citation-based,omit cohort: LoCoMo,MemTree,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,Memobase,Mem0,1,1,1,0.0,True,5,5
+Citation-based,omit cohort: LoCoMo,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit cohort: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Citation-based,omit cohort: LoCoMo,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit cohort: LoCoMo,Supermemory,Mem0,1,1,1,0.25,True,5,4
+Citation-based,omit cohort: LoCoMo,Zep,Mem0,1,1,1,0.5,True,5,3
+Citation-based,omit cohort: Mem-α validation set,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,omit cohort: Mem-α validation set,Generative Agents,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit cohort: Mem-α validation set,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,omit cohort: Mem-α validation set,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,omit cohort: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Citation-based,omit cohort: Mem-α validation set,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,omit cohort: Mem-α validation set,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,omit cohort: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Citation-based,omit cohort: Mem-α validation set,MemGPT,Generative Agents,2,1,1,1.0,True,4,1
+Citation-based,omit cohort: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,omit cohort: Mem-α validation set,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,omit cohort: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit cohort: Mem-α validation set,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit cohort: Mem-α validation set,MemoryBank,Generative Agents,2,1,1,0.5,True,4,2
+Citation-based,omit cohort: Mem-α validation set,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,omit cohort: Mem-α validation set,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Citation-based,omit cohort: Mem-α validation set,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,omit cohort: Mem-α validation set,Zep,A-Mem,1,1,1,0.5,True,12,6
+Citation-based,omit cohort: MemBench,A-Mem,A-Mem,5,3,2,0.366667,True,12,8
+Citation-based,omit cohort: MemBench,Generative Agents,,0,0,0,,False,0,
+Citation-based,omit cohort: MemBench,LangMem,A-Mem,3,1,1,0.583333,True,12,5
+Citation-based,omit cohort: MemBench,LightMem,A-Mem,1,1,1,0.666667,True,12,4
+Citation-based,omit cohort: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Citation-based,omit cohort: MemBench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Citation-based,omit cohort: MemBench,Mem0,A-Mem,4,2,2,0.5,True,12,6
+Citation-based,omit cohort: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Citation-based,omit cohort: MemBench,MemGPT,,0,0,0,,False,0,
+Citation-based,omit cohort: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Citation-based,omit cohort: MemBench,MemOS,A-Mem,2,2,1,1.0,True,12,1
+Citation-based,omit cohort: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit cohort: MemBench,Memobase,A-Mem,1,1,1,0.0,True,12,10
+Citation-based,omit cohort: MemBench,MemoryBank,,0,0,0,,False,0,
+Citation-based,omit cohort: MemBench,MemoryOS,A-Mem,3,1,1,0.0,True,12,10
+Citation-based,omit cohort: MemBench,SCMemory,,0,0,0,,False,0,
+Citation-based,omit cohort: MemBench,Supermemory,A-Mem,1,1,1,0.25,True,12,9
+Citation-based,omit cohort: MemBench,Zep,A-Mem,1,1,1,0.5,True,12,6
+Maximum architectures,equal types,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,equal types,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,equal types,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,equal types,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,equal types,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,equal types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,equal types,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,equal types,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,equal types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,equal types,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,equal types,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,equal types,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,equal types,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,equal types,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,equal types,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,equal types,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,equal types,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,equal types,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,equal observed domains,A-Mem,A-Mem,7,4,2,0.270833,True,12,9
+Maximum architectures,equal observed domains,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,equal observed domains,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,equal observed domains,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,equal observed domains,LightMem,A-Mem,3,2,2,0.791667,True,12,4
+Maximum architectures,equal observed domains,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,equal observed domains,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,equal observed domains,Mem0,A-Mem,5,2,2,0.239583,True,12,10
+Maximum architectures,equal observed domains,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,equal observed domains,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,equal observed domains,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,equal observed domains,MemOS,A-Mem,3,2,2,0.625,True,12,5
+Maximum architectures,equal observed domains,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,equal observed domains,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,equal observed domains,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,equal observed domains,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,equal observed domains,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,equal observed domains,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,at least 2 types,A-Mem,A-Mem,7,4,2,0.297619,True,10,9
+Maximum architectures,at least 2 types,EverMemOS,A-Mem,2,1,2,0.583333,True,10,5
+Maximum architectures,at least 2 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Maximum architectures,at least 2 types,LangMem,A-Mem,3,1,1,0.583333,True,10,5
+Maximum architectures,at least 2 types,LightMem,A-Mem,3,2,2,0.722222,True,10,3
+Maximum architectures,at least 2 types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,at least 2 types,MRAgent,A-Mem,3,1,1,1.0,True,10,1
+Maximum architectures,at least 2 types,Mem0,A-Mem,5,2,2,0.333333,True,10,8
+Maximum architectures,at least 2 types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,at least 2 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Maximum architectures,at least 2 types,MemGuard,A-Mem,1,1,1,1.0,False,10,
+Maximum architectures,at least 2 types,MemOS,A-Mem,3,2,2,0.666667,True,10,4
+Maximum architectures,at least 2 types,MemTree,A-Mem,1,1,1,0.0,False,10,
+Maximum architectures,at least 2 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Maximum architectures,at least 2 types,MemoryOS,A-Mem,3,1,1,0.0,True,10,10
+Maximum architectures,at least 2 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Maximum architectures,at least 2 types,T-Mem,A-Mem,2,1,2,0.875,True,10,2
+Maximum architectures,at least 2 types,TACITREE,A-Mem,2,1,2,0.458333,True,10,7
+Maximum architectures,at least 3 types,A-Mem,A-Mem,7,4,2,0.297619,True,7,6
+Maximum architectures,at least 3 types,EverMemOS,A-Mem,2,1,2,0.583333,False,7,
+Maximum architectures,at least 3 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Maximum architectures,at least 3 types,LangMem,A-Mem,3,1,1,0.583333,True,7,4
+Maximum architectures,at least 3 types,LightMem,A-Mem,3,2,2,0.722222,True,7,2
+Maximum architectures,at least 3 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architectures,at least 3 types,MRAgent,A-Mem,3,1,1,1.0,True,7,1
+Maximum architectures,at least 3 types,Mem0,A-Mem,5,2,2,0.333333,True,7,5
+Maximum architectures,at least 3 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architectures,at least 3 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Maximum architectures,at least 3 types,MemGuard,A-Mem,1,1,1,1.0,False,7,
+Maximum architectures,at least 3 types,MemOS,A-Mem,3,2,2,0.666667,True,7,3
+Maximum architectures,at least 3 types,MemTree,A-Mem,1,1,1,0.0,False,7,
+Maximum architectures,at least 3 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Maximum architectures,at least 3 types,MemoryOS,A-Mem,3,1,1,0.0,True,7,7
+Maximum architectures,at least 3 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Maximum architectures,at least 3 types,T-Mem,A-Mem,2,1,2,0.875,False,7,
+Maximum architectures,at least 3 types,TACITREE,A-Mem,2,1,2,0.458333,False,7,
+Maximum architectures,at least 4 types,A-Mem,A-Mem,7,4,2,0.297619,True,2,2
+Maximum architectures,at least 4 types,EverMemOS,A-Mem,2,1,2,0.583333,False,2,
+Maximum architectures,at least 4 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Maximum architectures,at least 4 types,LangMem,A-Mem,3,1,1,0.583333,False,2,
+Maximum architectures,at least 4 types,LightMem,A-Mem,3,2,2,0.722222,False,2,
+Maximum architectures,at least 4 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architectures,at least 4 types,MRAgent,A-Mem,3,1,1,1.0,False,2,
+Maximum architectures,at least 4 types,Mem0,A-Mem,5,2,2,0.333333,True,2,1
+Maximum architectures,at least 4 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architectures,at least 4 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Maximum architectures,at least 4 types,MemGuard,A-Mem,1,1,1,1.0,False,2,
+Maximum architectures,at least 4 types,MemOS,A-Mem,3,2,2,0.666667,False,2,
+Maximum architectures,at least 4 types,MemTree,A-Mem,1,1,1,0.0,False,2,
+Maximum architectures,at least 4 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Maximum architectures,at least 4 types,MemoryOS,A-Mem,3,1,1,0.0,False,2,
+Maximum architectures,at least 4 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Maximum architectures,at least 4 types,T-Mem,A-Mem,2,1,2,0.875,False,2,
+Maximum architectures,at least 4 types,TACITREE,A-Mem,2,1,2,0.458333,False,2,
+Maximum architectures,at least 2 types and 2 papers,A-Mem,A-Mem,7,4,2,0.297619,True,4,4
+Maximum architectures,at least 2 types and 2 papers,EverMemOS,A-Mem,2,1,2,0.583333,False,4,
+Maximum architectures,at least 2 types and 2 papers,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Maximum architectures,at least 2 types and 2 papers,LangMem,A-Mem,3,1,1,0.583333,False,4,
+Maximum architectures,at least 2 types and 2 papers,LightMem,A-Mem,3,2,2,0.722222,True,4,1
+Maximum architectures,at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architectures,at least 2 types and 2 papers,MRAgent,A-Mem,3,1,1,1.0,False,4,
+Maximum architectures,at least 2 types and 2 papers,Mem0,A-Mem,5,2,2,0.333333,True,4,3
+Maximum architectures,at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architectures,at least 2 types and 2 papers,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Maximum architectures,at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Maximum architectures,at least 2 types and 2 papers,MemOS,A-Mem,3,2,2,0.666667,True,4,2
+Maximum architectures,at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+Maximum architectures,at least 2 types and 2 papers,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Maximum architectures,at least 2 types and 2 papers,MemoryOS,A-Mem,3,1,1,0.0,False,4,
+Maximum architectures,at least 2 types and 2 papers,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Maximum architectures,at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.875,False,4,
+Maximum architectures,at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.458333,False,4,
+Maximum architectures,direct only,A-Mem,A-Mem,3,3,2,0.138889,True,9,7
+Maximum architectures,direct only,EverMemOS,A-Mem,1,1,1,0.5,True,9,6
+Maximum architectures,direct only,Generative Agents,,0,0,0,,False,0,
+Maximum architectures,direct only,LangMem,,0,0,0,,False,0,
+Maximum architectures,direct only,LightMem,A-Mem,2,2,1,0.583333,True,9,5
+Maximum architectures,direct only,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,direct only,MRAgent,,0,0,0,,False,0,
+Maximum architectures,direct only,Mem0,A-Mem,1,1,1,0.083333,True,9,8
+Maximum architectures,direct only,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,direct only,MemGPT,,0,0,0,,False,0,
+Maximum architectures,direct only,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,direct only,MemOS,A-Mem,2,2,1,0.75,True,9,4
+Maximum architectures,direct only,MemTree,A-Mem,1,1,1,0.0,True,9,9
+Maximum architectures,direct only,MemoryBank,,0,0,0,,False,0,
+Maximum architectures,direct only,MemoryOS,,0,0,0,,False,0,
+Maximum architectures,direct only,SCMemory,,0,0,0,,False,0,
+Maximum architectures,direct only,T-Mem,A-Mem,1,1,1,0.916667,True,9,2
+Maximum architectures,direct only,TACITREE,A-Mem,1,1,1,0.916667,True,9,2
+Maximum architectures,exclude RootMem additions,A-Mem,A-Mem,7,4,2,0.308333,True,12,10
+Maximum architectures,exclude RootMem additions,EverMemOS,A-Mem,1,1,1,0.8,True,12,4
+Maximum architectures,exclude RootMem additions,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,exclude RootMem additions,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,exclude RootMem additions,LightMem,A-Mem,2,2,1,0.583333,True,12,6
+Maximum architectures,exclude RootMem additions,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,exclude RootMem additions,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,exclude RootMem additions,Mem0,A-Mem,5,2,2,0.355,True,12,9
+Maximum architectures,exclude RootMem additions,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,exclude RootMem additions,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,exclude RootMem additions,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,exclude RootMem additions,MemOS,A-Mem,2,2,2,0.8,True,12,4
+Maximum architectures,exclude RootMem additions,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,exclude RootMem additions,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,exclude RootMem additions,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,exclude RootMem additions,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,exclude RootMem additions,T-Mem,A-Mem,2,1,2,0.9375,True,12,3
+Maximum architectures,exclude RootMem additions,TACITREE,A-Mem,2,1,2,0.4375,True,12,8
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,A-Mem,A-Mem,7,4,2,0.308333,True,4,4
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,EverMemOS,A-Mem,1,1,1,0.8,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,LangMem,A-Mem,3,1,1,0.583333,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,LightMem,A-Mem,2,2,1,0.583333,True,4,2
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MRAgent,A-Mem,3,1,1,1.0,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,Mem0,A-Mem,5,2,2,0.355,True,4,3
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemOS,A-Mem,2,2,2,0.8,True,4,1
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,MemoryOS,A-Mem,3,1,1,0.0,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.9375,False,4,
+Maximum architectures,exclude RootMem additions; at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.4375,False,4,
+Maximum architectures,ties within 1 pp,A-Mem,A-Mem,7,4,2,0.333333,True,12,9
+Maximum architectures,ties within 1 pp,EverMemOS,A-Mem,2,1,2,0.625,True,12,5
+Maximum architectures,ties within 1 pp,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,ties within 1 pp,LangMem,A-Mem,3,1,1,0.625,True,12,5
+Maximum architectures,ties within 1 pp,LightMem,A-Mem,3,2,2,0.722222,True,12,3
+Maximum architectures,ties within 1 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Maximum architectures,ties within 1 pp,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,ties within 1 pp,Mem0,A-Mem,5,2,2,0.425,True,12,8
+Maximum architectures,ties within 1 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Maximum architectures,ties within 1 pp,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,ties within 1 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,ties within 1 pp,MemOS,A-Mem,3,2,2,0.666667,True,12,4
+Maximum architectures,ties within 1 pp,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,ties within 1 pp,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,ties within 1 pp,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,ties within 1 pp,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,ties within 1 pp,T-Mem,A-Mem,2,1,2,0.625,True,12,5
+Maximum architectures,ties within 1 pp,TACITREE,A-Mem,2,1,2,0.25,True,12,10
+Maximum architectures,ties within 3 pp,A-Mem,A-Mem,7,4,2,0.327381,True,12,9
+Maximum architectures,ties within 3 pp,EverMemOS,A-Mem,2,1,2,0.625,True,12,4
+Maximum architectures,ties within 3 pp,Generative Agents,Generative Agents,1,1,1,0.5,True,4,2
+Maximum architectures,ties within 3 pp,LangMem,A-Mem,3,1,1,0.625,True,12,4
+Maximum architectures,ties within 3 pp,LightMem,A-Mem,3,2,2,0.722222,True,12,3
+Maximum architectures,ties within 3 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Maximum architectures,ties within 3 pp,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,ties within 3 pp,Mem0,A-Mem,5,2,2,0.441667,True,12,8
+Maximum architectures,ties within 3 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Maximum architectures,ties within 3 pp,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,ties within 3 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,ties within 3 pp,MemOS,A-Mem,3,2,2,0.611111,True,12,7
+Maximum architectures,ties within 3 pp,MemTree,A-Mem,1,1,1,0.0,True,12,12
+Maximum architectures,ties within 3 pp,MemoryBank,Generative Agents,1,1,1,0.5,True,4,2
+Maximum architectures,ties within 3 pp,MemoryOS,A-Mem,3,1,1,0.041667,True,12,11
+Maximum architectures,ties within 3 pp,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,ties within 3 pp,T-Mem,A-Mem,2,1,2,0.625,True,12,4
+Maximum architectures,ties within 3 pp,TACITREE,A-Mem,2,1,2,0.25,True,12,10
+Maximum architectures,omit benchmark: IMLogic,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Maximum architectures,omit benchmark: IMLogic,EverMemOS,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: IMLogic,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit benchmark: IMLogic,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Maximum architectures,omit benchmark: IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Maximum architectures,omit benchmark: IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit benchmark: IMLogic,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Maximum architectures,omit benchmark: IMLogic,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Maximum architectures,omit benchmark: IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit benchmark: IMLogic,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit benchmark: IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit benchmark: IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit benchmark: IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Maximum architectures,omit benchmark: IMLogic,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit benchmark: IMLogic,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Maximum architectures,omit benchmark: IMLogic,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit benchmark: IMLogic,T-Mem,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: IMLogic,TACITREE,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,7,7
+Maximum architectures,omit benchmark: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,7,3
+Maximum architectures,omit benchmark: LoCoMo,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit benchmark: LoCoMo,LangMem,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,7,2
+Maximum architectures,omit benchmark: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit benchmark: LoCoMo,MRAgent,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: LoCoMo,Mem0,A-Mem,2,1,2,0.208333,True,7,6
+Maximum architectures,omit benchmark: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit benchmark: LoCoMo,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit benchmark: LoCoMo,MemGuard,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: LoCoMo,MemOS,A-Mem,2,1,2,0.5,True,7,4
+Maximum architectures,omit benchmark: LoCoMo,MemTree,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: LoCoMo,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit benchmark: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: LoCoMo,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit benchmark: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,7,1
+Maximum architectures,omit benchmark: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,7,5
+Maximum architectures,omit benchmark: Mem-α validation set,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,omit benchmark: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,omit benchmark: Mem-α validation set,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit benchmark: Mem-α validation set,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,omit benchmark: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,omit benchmark: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: Mem-α validation set,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,omit benchmark: Mem-α validation set,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,omit benchmark: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: Mem-α validation set,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit benchmark: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,omit benchmark: Mem-α validation set,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,omit benchmark: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,omit benchmark: Mem-α validation set,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit benchmark: Mem-α validation set,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,omit benchmark: Mem-α validation set,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit benchmark: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,omit benchmark: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,omit benchmark: MemBench,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,omit benchmark: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,omit benchmark: MemBench,Generative Agents,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: MemBench,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,omit benchmark: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,omit benchmark: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit benchmark: MemBench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,omit benchmark: MemBench,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,omit benchmark: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit benchmark: MemBench,MemGPT,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,omit benchmark: MemBench,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,omit benchmark: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,omit benchmark: MemBench,MemoryBank,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: MemBench,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,omit benchmark: MemBench,SCMemory,,0,0,0,,False,0,
+Maximum architectures,omit benchmark: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,omit benchmark: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,omit paper: agent_native_memory,A-Mem,A-Mem,6,3,2,0.291667,True,11,10
+Maximum architectures,omit paper: agent_native_memory,EverMemOS,A-Mem,2,1,2,0.583333,True,11,5
+Maximum architectures,omit paper: agent_native_memory,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit paper: agent_native_memory,LangMem,A-Mem,3,1,1,0.583333,True,11,5
+Maximum architectures,omit paper: agent_native_memory,LightMem,A-Mem,2,1,2,0.75,True,11,4
+Maximum architectures,omit paper: agent_native_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit paper: agent_native_memory,MRAgent,A-Mem,3,1,1,1.0,True,11,1
+Maximum architectures,omit paper: agent_native_memory,Mem0,A-Mem,5,2,2,0.333333,True,11,9
+Maximum architectures,omit paper: agent_native_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit paper: agent_native_memory,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit paper: agent_native_memory,MemGuard,A-Mem,1,1,1,1.0,True,11,1
+Maximum architectures,omit paper: agent_native_memory,MemOS,A-Mem,2,1,2,0.5,True,11,7
+Maximum architectures,omit paper: agent_native_memory,MemTree,,0,0,0,,False,0,
+Maximum architectures,omit paper: agent_native_memory,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit paper: agent_native_memory,MemoryOS,A-Mem,3,1,1,0.0,True,11,11
+Maximum architectures,omit paper: agent_native_memory,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit paper: agent_native_memory,T-Mem,A-Mem,2,1,2,0.875,True,11,3
+Maximum architectures,omit paper: agent_native_memory,TACITREE,A-Mem,2,1,2,0.458333,True,11,8
+Maximum architectures,omit paper: membench,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,omit paper: membench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,omit paper: membench,Generative Agents,,0,0,0,,False,0,
+Maximum architectures,omit paper: membench,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,omit paper: membench,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,omit paper: membench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit paper: membench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,omit paper: membench,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,omit paper: membench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit paper: membench,MemGPT,,0,0,0,,False,0,
+Maximum architectures,omit paper: membench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,omit paper: membench,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,omit paper: membench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,omit paper: membench,MemoryBank,,0,0,0,,False,0,
+Maximum architectures,omit paper: membench,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,omit paper: membench,SCMemory,,0,0,0,,False,0,
+Maximum architectures,omit paper: membench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,omit paper: membench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,omit paper: memguard,A-Mem,A-Mem,6,3,2,0.347222,True,11,8
+Maximum architectures,omit paper: memguard,EverMemOS,A-Mem,2,1,2,0.583333,True,11,5
+Maximum architectures,omit paper: memguard,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit paper: memguard,LangMem,A-Mem,3,1,1,0.583333,True,11,5
+Maximum architectures,omit paper: memguard,LightMem,A-Mem,3,2,2,0.722222,True,11,3
+Maximum architectures,omit paper: memguard,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit paper: memguard,MRAgent,A-Mem,3,1,1,1.0,True,11,1
+Maximum architectures,omit paper: memguard,Mem0,A-Mem,5,2,2,0.333333,True,11,9
+Maximum architectures,omit paper: memguard,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit paper: memguard,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit paper: memguard,MemGuard,,0,0,0,,False,0,
+Maximum architectures,omit paper: memguard,MemOS,A-Mem,3,2,2,0.666667,True,11,4
+Maximum architectures,omit paper: memguard,MemTree,A-Mem,1,1,1,0.0,True,11,10
+Maximum architectures,omit paper: memguard,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit paper: memguard,MemoryOS,A-Mem,3,1,1,0.0,True,11,10
+Maximum architectures,omit paper: memguard,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit paper: memguard,T-Mem,A-Mem,2,1,2,0.875,True,11,2
+Maximum architectures,omit paper: memguard,TACITREE,A-Mem,2,1,2,0.458333,True,11,7
+Maximum architectures,omit paper: mragent,A-Mem,A-Mem,4,3,2,0.145833,True,9,8
+Maximum architectures,omit paper: mragent,EverMemOS,A-Mem,2,1,2,0.583333,True,9,5
+Maximum architectures,omit paper: mragent,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit paper: mragent,LangMem,,0,0,0,,False,0,
+Maximum architectures,omit paper: mragent,LightMem,A-Mem,3,2,2,0.722222,True,9,3
+Maximum architectures,omit paper: mragent,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit paper: mragent,MRAgent,,0,0,0,,False,0,
+Maximum architectures,omit paper: mragent,Mem0,A-Mem,2,1,2,0.208333,True,9,7
+Maximum architectures,omit paper: mragent,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit paper: mragent,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit paper: mragent,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit paper: mragent,MemOS,A-Mem,3,2,2,0.666667,True,9,4
+Maximum architectures,omit paper: mragent,MemTree,A-Mem,1,1,1,0.0,True,9,9
+Maximum architectures,omit paper: mragent,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit paper: mragent,MemoryOS,,0,0,0,,False,0,
+Maximum architectures,omit paper: mragent,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit paper: mragent,T-Mem,A-Mem,2,1,2,0.875,True,9,2
+Maximum architectures,omit paper: mragent,TACITREE,A-Mem,2,1,2,0.458333,True,9,6
+Maximum architectures,omit paper: root_memory,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Maximum architectures,omit paper: root_memory,EverMemOS,,0,0,0,,False,0,
+Maximum architectures,omit paper: root_memory,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit paper: root_memory,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Maximum architectures,omit paper: root_memory,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Maximum architectures,omit paper: root_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit paper: root_memory,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Maximum architectures,omit paper: root_memory,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Maximum architectures,omit paper: root_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit paper: root_memory,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit paper: root_memory,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit paper: root_memory,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit paper: root_memory,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Maximum architectures,omit paper: root_memory,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit paper: root_memory,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Maximum architectures,omit paper: root_memory,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit paper: root_memory,T-Mem,,0,0,0,,False,0,
+Maximum architectures,omit paper: root_memory,TACITREE,,0,0,0,,False,0,
+Maximum architectures,omit paper: trustmem,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,omit paper: trustmem,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,omit paper: trustmem,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit paper: trustmem,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,omit paper: trustmem,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,omit paper: trustmem,MEM1,,0,0,0,,False,0,
+Maximum architectures,omit paper: trustmem,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,omit paper: trustmem,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,omit paper: trustmem,MemAgent,,0,0,0,,False,0,
+Maximum architectures,omit paper: trustmem,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit paper: trustmem,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,omit paper: trustmem,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,omit paper: trustmem,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,omit paper: trustmem,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit paper: trustmem,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,omit paper: trustmem,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit paper: trustmem,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,omit paper: trustmem,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,omit cohort: HaluMem / IMLogic,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Maximum architectures,omit cohort: HaluMem / IMLogic,EverMemOS,,0,0,0,,False,0,
+Maximum architectures,omit cohort: HaluMem / IMLogic,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit cohort: HaluMem / IMLogic,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Maximum architectures,omit cohort: HaluMem / IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Maximum architectures,omit cohort: HaluMem / IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit cohort: HaluMem / IMLogic,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Maximum architectures,omit cohort: HaluMem / IMLogic,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit cohort: HaluMem / IMLogic,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Maximum architectures,omit cohort: HaluMem / IMLogic,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit cohort: HaluMem / IMLogic,T-Mem,,0,0,0,,False,0,
+Maximum architectures,omit cohort: HaluMem / IMLogic,TACITREE,,0,0,0,,False,0,
+Maximum architectures,omit cohort: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,7,7
+Maximum architectures,omit cohort: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,7,3
+Maximum architectures,omit cohort: LoCoMo,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit cohort: LoCoMo,LangMem,,0,0,0,,False,0,
+Maximum architectures,omit cohort: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,7,2
+Maximum architectures,omit cohort: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit cohort: LoCoMo,MRAgent,,0,0,0,,False,0,
+Maximum architectures,omit cohort: LoCoMo,Mem0,A-Mem,2,1,2,0.208333,True,7,6
+Maximum architectures,omit cohort: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit cohort: LoCoMo,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit cohort: LoCoMo,MemGuard,,0,0,0,,False,0,
+Maximum architectures,omit cohort: LoCoMo,MemOS,A-Mem,2,1,2,0.5,True,7,4
+Maximum architectures,omit cohort: LoCoMo,MemTree,,0,0,0,,False,0,
+Maximum architectures,omit cohort: LoCoMo,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit cohort: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Maximum architectures,omit cohort: LoCoMo,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit cohort: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,7,1
+Maximum architectures,omit cohort: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,7,5
+Maximum architectures,omit cohort: Mem-α validation set,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,omit cohort: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,omit cohort: Mem-α validation set,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Maximum architectures,omit cohort: Mem-α validation set,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,omit cohort: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,omit cohort: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Maximum architectures,omit cohort: Mem-α validation set,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,omit cohort: Mem-α validation set,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,omit cohort: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Maximum architectures,omit cohort: Mem-α validation set,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Maximum architectures,omit cohort: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,omit cohort: Mem-α validation set,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,omit cohort: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,omit cohort: Mem-α validation set,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Maximum architectures,omit cohort: Mem-α validation set,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,omit cohort: Mem-α validation set,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Maximum architectures,omit cohort: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,omit cohort: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architectures,omit cohort: MemBench,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Maximum architectures,omit cohort: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Maximum architectures,omit cohort: MemBench,Generative Agents,,0,0,0,,False,0,
+Maximum architectures,omit cohort: MemBench,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Maximum architectures,omit cohort: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architectures,omit cohort: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architectures,omit cohort: MemBench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Maximum architectures,omit cohort: MemBench,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Maximum architectures,omit cohort: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architectures,omit cohort: MemBench,MemGPT,,0,0,0,,False,0,
+Maximum architectures,omit cohort: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architectures,omit cohort: MemBench,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architectures,omit cohort: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architectures,omit cohort: MemBench,MemoryBank,,0,0,0,,False,0,
+Maximum architectures,omit cohort: MemBench,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Maximum architectures,omit cohort: MemBench,SCMemory,,0,0,0,,False,0,
+Maximum architectures,omit cohort: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architectures,omit cohort: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+MemOS inclusion,equal types,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,equal types,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,equal types,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,equal types,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,equal types,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,equal types,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,equal types,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,equal types,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,equal types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,equal types,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,equal types,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,equal types,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,equal types,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,equal types,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,equal types,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,equal types,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,equal types,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,equal types,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,equal types,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,equal types,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,equal types,Zep,A-Mem,1,1,1,0.75,True,15,4
+MemOS inclusion,equal observed domains,A-Mem,A-Mem,6,4,2,0.25,True,15,11
+MemOS inclusion,equal observed domains,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,equal observed domains,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,equal observed domains,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,equal observed domains,LightMem,A-Mem,3,2,2,0.791667,True,15,4
+MemOS inclusion,equal observed domains,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,equal observed domains,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,equal observed domains,Mem0,A-Mem,5,3,2,0.239583,True,15,12
+MemOS inclusion,equal observed domains,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,equal observed domains,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,equal observed domains,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,equal observed domains,MemOS,A-Mem,4,3,2,0.75,True,15,5
+MemOS inclusion,equal observed domains,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,equal observed domains,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,equal observed domains,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,equal observed domains,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,equal observed domains,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,equal observed domains,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,equal observed domains,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,equal observed domains,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,equal observed domains,Zep,A-Mem,1,1,1,0.75,True,15,5
+MemOS inclusion,at least 2 types,A-Mem,A-Mem,6,4,2,0.263889,True,10,9
+MemOS inclusion,at least 2 types,EverMemOS,A-Mem,2,1,2,0.583333,True,10,5
+MemOS inclusion,at least 2 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+MemOS inclusion,at least 2 types,LangMem,A-Mem,2,1,1,0.5,True,10,6
+MemOS inclusion,at least 2 types,LightMem,A-Mem,3,2,2,0.722222,True,10,4
+MemOS inclusion,at least 2 types,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,at least 2 types,MRAgent,A-Mem,2,1,1,1.0,True,10,1
+MemOS inclusion,at least 2 types,Mem0,A-Mem,5,3,2,0.333333,True,10,8
+MemOS inclusion,at least 2 types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,at least 2 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+MemOS inclusion,at least 2 types,MemGuard,A-Mem,1,1,1,1.0,False,10,
+MemOS inclusion,at least 2 types,MemOS,A-Mem,4,3,2,0.75,True,10,3
+MemOS inclusion,at least 2 types,MemTree,A-Mem,1,1,1,0.0,False,10,
+MemOS inclusion,at least 2 types,Memobase,A-Mem,1,1,1,0.0,False,10,
+MemOS inclusion,at least 2 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+MemOS inclusion,at least 2 types,MemoryOS,A-Mem,2,1,1,0.0,True,10,10
+MemOS inclusion,at least 2 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+MemOS inclusion,at least 2 types,Supermemory,A-Mem,1,1,1,0.5,False,10,
+MemOS inclusion,at least 2 types,T-Mem,A-Mem,2,1,2,0.875,True,10,2
+MemOS inclusion,at least 2 types,TACITREE,A-Mem,2,1,2,0.458333,True,10,7
+MemOS inclusion,at least 2 types,Zep,A-Mem,1,1,1,0.75,False,10,
+MemOS inclusion,at least 3 types,A-Mem,A-Mem,6,4,2,0.263889,True,4,4
+MemOS inclusion,at least 3 types,EverMemOS,A-Mem,2,1,2,0.583333,False,4,
+MemOS inclusion,at least 3 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+MemOS inclusion,at least 3 types,LangMem,A-Mem,2,1,1,0.5,False,4,
+MemOS inclusion,at least 3 types,LightMem,A-Mem,3,2,2,0.722222,True,4,2
+MemOS inclusion,at least 3 types,MEM1,MEM1,2,1,1,0.0,False,0,
+MemOS inclusion,at least 3 types,MRAgent,A-Mem,2,1,1,1.0,False,4,
+MemOS inclusion,at least 3 types,Mem0,A-Mem,5,3,2,0.333333,True,4,3
+MemOS inclusion,at least 3 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+MemOS inclusion,at least 3 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+MemOS inclusion,at least 3 types,MemGuard,A-Mem,1,1,1,1.0,False,4,
+MemOS inclusion,at least 3 types,MemOS,A-Mem,4,3,2,0.75,True,4,1
+MemOS inclusion,at least 3 types,MemTree,A-Mem,1,1,1,0.0,False,4,
+MemOS inclusion,at least 3 types,Memobase,A-Mem,1,1,1,0.0,False,4,
+MemOS inclusion,at least 3 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+MemOS inclusion,at least 3 types,MemoryOS,A-Mem,2,1,1,0.0,False,4,
+MemOS inclusion,at least 3 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+MemOS inclusion,at least 3 types,Supermemory,A-Mem,1,1,1,0.5,False,4,
+MemOS inclusion,at least 3 types,T-Mem,A-Mem,2,1,2,0.875,False,4,
+MemOS inclusion,at least 3 types,TACITREE,A-Mem,2,1,2,0.458333,False,4,
+MemOS inclusion,at least 3 types,Zep,A-Mem,1,1,1,0.75,False,4,
+MemOS inclusion,at least 4 types,A-Mem,A-Mem,6,4,2,0.263889,True,3,3
+MemOS inclusion,at least 4 types,EverMemOS,A-Mem,2,1,2,0.583333,False,3,
+MemOS inclusion,at least 4 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+MemOS inclusion,at least 4 types,LangMem,A-Mem,2,1,1,0.5,False,3,
+MemOS inclusion,at least 4 types,LightMem,A-Mem,3,2,2,0.722222,False,3,
+MemOS inclusion,at least 4 types,MEM1,MEM1,2,1,1,0.0,False,0,
+MemOS inclusion,at least 4 types,MRAgent,A-Mem,2,1,1,1.0,False,3,
+MemOS inclusion,at least 4 types,Mem0,A-Mem,5,3,2,0.333333,True,3,2
+MemOS inclusion,at least 4 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+MemOS inclusion,at least 4 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+MemOS inclusion,at least 4 types,MemGuard,A-Mem,1,1,1,1.0,False,3,
+MemOS inclusion,at least 4 types,MemOS,A-Mem,4,3,2,0.75,True,3,1
+MemOS inclusion,at least 4 types,MemTree,A-Mem,1,1,1,0.0,False,3,
+MemOS inclusion,at least 4 types,Memobase,A-Mem,1,1,1,0.0,False,3,
+MemOS inclusion,at least 4 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+MemOS inclusion,at least 4 types,MemoryOS,A-Mem,2,1,1,0.0,False,3,
+MemOS inclusion,at least 4 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+MemOS inclusion,at least 4 types,Supermemory,A-Mem,1,1,1,0.5,False,3,
+MemOS inclusion,at least 4 types,T-Mem,A-Mem,2,1,2,0.875,False,3,
+MemOS inclusion,at least 4 types,TACITREE,A-Mem,2,1,2,0.458333,False,3,
+MemOS inclusion,at least 4 types,Zep,A-Mem,1,1,1,0.75,False,3,
+MemOS inclusion,at least 2 types and 2 papers,A-Mem,A-Mem,6,4,2,0.263889,True,4,4
+MemOS inclusion,at least 2 types and 2 papers,EverMemOS,A-Mem,2,1,2,0.583333,False,4,
+MemOS inclusion,at least 2 types and 2 papers,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+MemOS inclusion,at least 2 types and 2 papers,LangMem,A-Mem,2,1,1,0.5,False,4,
+MemOS inclusion,at least 2 types and 2 papers,LightMem,A-Mem,3,2,2,0.722222,True,4,2
+MemOS inclusion,at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+MemOS inclusion,at least 2 types and 2 papers,MRAgent,A-Mem,2,1,1,1.0,False,4,
+MemOS inclusion,at least 2 types and 2 papers,Mem0,A-Mem,5,3,2,0.333333,True,4,3
+MemOS inclusion,at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+MemOS inclusion,at least 2 types and 2 papers,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+MemOS inclusion,at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+MemOS inclusion,at least 2 types and 2 papers,MemOS,A-Mem,4,3,2,0.75,True,4,1
+MemOS inclusion,at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+MemOS inclusion,at least 2 types and 2 papers,Memobase,A-Mem,1,1,1,0.0,False,4,
+MemOS inclusion,at least 2 types and 2 papers,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+MemOS inclusion,at least 2 types and 2 papers,MemoryOS,A-Mem,2,1,1,0.0,False,4,
+MemOS inclusion,at least 2 types and 2 papers,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+MemOS inclusion,at least 2 types and 2 papers,Supermemory,A-Mem,1,1,1,0.5,False,4,
+MemOS inclusion,at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.875,False,4,
+MemOS inclusion,at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.458333,False,4,
+MemOS inclusion,at least 2 types and 2 papers,Zep,A-Mem,1,1,1,0.75,False,4,
+MemOS inclusion,direct only,A-Mem,A-Mem,3,3,2,0.138889,True,9,7
+MemOS inclusion,direct only,EverMemOS,A-Mem,1,1,1,0.5,True,9,6
+MemOS inclusion,direct only,Generative Agents,,0,0,0,,False,0,
+MemOS inclusion,direct only,LangMem,,0,0,0,,False,0,
+MemOS inclusion,direct only,LightMem,A-Mem,2,2,1,0.583333,True,9,5
+MemOS inclusion,direct only,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,direct only,MRAgent,,0,0,0,,False,0,
+MemOS inclusion,direct only,Mem0,A-Mem,1,1,1,0.083333,True,9,8
+MemOS inclusion,direct only,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,direct only,MemGPT,,0,0,0,,False,0,
+MemOS inclusion,direct only,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+MemOS inclusion,direct only,MemOS,A-Mem,2,2,1,0.75,True,9,4
+MemOS inclusion,direct only,MemTree,A-Mem,1,1,1,0.0,True,9,9
+MemOS inclusion,direct only,Memobase,,0,0,0,,False,0,
+MemOS inclusion,direct only,MemoryBank,,0,0,0,,False,0,
+MemOS inclusion,direct only,MemoryOS,,0,0,0,,False,0,
+MemOS inclusion,direct only,SCMemory,,0,0,0,,False,0,
+MemOS inclusion,direct only,Supermemory,,0,0,0,,False,0,
+MemOS inclusion,direct only,T-Mem,A-Mem,1,1,1,0.916667,True,9,2
+MemOS inclusion,direct only,TACITREE,A-Mem,1,1,1,0.916667,True,9,2
+MemOS inclusion,direct only,Zep,,0,0,0,,False,0,
+MemOS inclusion,exclude RootMem additions,A-Mem,A-Mem,6,4,2,0.276389,True,15,12
+MemOS inclusion,exclude RootMem additions,EverMemOS,A-Mem,1,1,1,0.8,True,15,5
+MemOS inclusion,exclude RootMem additions,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,exclude RootMem additions,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,exclude RootMem additions,LightMem,A-Mem,2,2,1,0.583333,True,15,7
+MemOS inclusion,exclude RootMem additions,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,exclude RootMem additions,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,exclude RootMem additions,Mem0,A-Mem,5,3,2,0.355,True,15,11
+MemOS inclusion,exclude RootMem additions,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,exclude RootMem additions,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,exclude RootMem additions,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,exclude RootMem additions,MemOS,A-Mem,3,3,2,0.866667,True,15,4
+MemOS inclusion,exclude RootMem additions,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,exclude RootMem additions,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,exclude RootMem additions,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,exclude RootMem additions,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,exclude RootMem additions,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,exclude RootMem additions,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,exclude RootMem additions,T-Mem,A-Mem,2,1,2,0.9375,True,15,3
+MemOS inclusion,exclude RootMem additions,TACITREE,A-Mem,2,1,2,0.4375,True,15,10
+MemOS inclusion,exclude RootMem additions,Zep,A-Mem,1,1,1,0.75,True,15,6
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,A-Mem,A-Mem,6,4,2,0.276389,True,4,4
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,EverMemOS,A-Mem,1,1,1,0.8,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,LangMem,A-Mem,2,1,1,0.5,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,LightMem,A-Mem,2,2,1,0.583333,True,4,2
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MRAgent,A-Mem,2,1,1,1.0,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,Mem0,A-Mem,5,3,2,0.355,True,4,3
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemOS,A-Mem,3,3,2,0.866667,True,4,1
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,Memobase,A-Mem,1,1,1,0.0,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,MemoryOS,A-Mem,2,1,1,0.0,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,Supermemory,A-Mem,1,1,1,0.5,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.9375,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.4375,False,4,
+MemOS inclusion,exclude RootMem additions; at least 2 types and 2 papers,Zep,A-Mem,1,1,1,0.75,False,4,
+MemOS inclusion,ties within 1 pp,A-Mem,A-Mem,6,4,2,0.326389,True,15,11
+MemOS inclusion,ties within 1 pp,EverMemOS,A-Mem,2,1,2,0.625,True,15,6
+MemOS inclusion,ties within 1 pp,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,ties within 1 pp,LangMem,A-Mem,2,1,1,0.5625,True,15,8
+MemOS inclusion,ties within 1 pp,LightMem,A-Mem,3,2,2,0.722222,True,15,5
+MemOS inclusion,ties within 1 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+MemOS inclusion,ties within 1 pp,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,ties within 1 pp,Mem0,A-Mem,5,3,2,0.4,True,15,10
+MemOS inclusion,ties within 1 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+MemOS inclusion,ties within 1 pp,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,ties within 1 pp,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,ties within 1 pp,MemOS,A-Mem,4,3,2,0.75,True,15,3
+MemOS inclusion,ties within 1 pp,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,ties within 1 pp,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,ties within 1 pp,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,ties within 1 pp,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,ties within 1 pp,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,ties within 1 pp,Supermemory,A-Mem,1,1,1,0.5,True,15,9
+MemOS inclusion,ties within 1 pp,T-Mem,A-Mem,2,1,2,0.625,True,15,6
+MemOS inclusion,ties within 1 pp,TACITREE,A-Mem,2,1,2,0.25,True,15,12
+MemOS inclusion,ties within 1 pp,Zep,A-Mem,1,1,1,0.75,True,15,3
+MemOS inclusion,ties within 3 pp,A-Mem,A-Mem,6,4,2,0.319444,True,15,11
+MemOS inclusion,ties within 3 pp,EverMemOS,A-Mem,2,1,2,0.625,True,15,5
+MemOS inclusion,ties within 3 pp,Generative Agents,Generative Agents,1,1,1,0.5,True,4,2
+MemOS inclusion,ties within 3 pp,LangMem,A-Mem,2,1,1,0.5625,True,15,9
+MemOS inclusion,ties within 3 pp,LightMem,A-Mem,3,2,2,0.722222,True,15,3
+MemOS inclusion,ties within 3 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+MemOS inclusion,ties within 3 pp,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,ties within 3 pp,Mem0,A-Mem,5,3,2,0.416667,True,15,10
+MemOS inclusion,ties within 3 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+MemOS inclusion,ties within 3 pp,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,ties within 3 pp,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,ties within 3 pp,MemOS,A-Mem,4,3,2,0.708333,True,15,4
+MemOS inclusion,ties within 3 pp,MemTree,A-Mem,1,1,1,0.0,True,15,14
+MemOS inclusion,ties within 3 pp,Memobase,A-Mem,1,1,1,0.0,True,15,14
+MemOS inclusion,ties within 3 pp,MemoryBank,Generative Agents,1,1,1,0.5,True,4,2
+MemOS inclusion,ties within 3 pp,MemoryOS,A-Mem,2,1,1,0.0625,True,15,13
+MemOS inclusion,ties within 3 pp,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,ties within 3 pp,Supermemory,A-Mem,1,1,1,0.625,True,15,5
+MemOS inclusion,ties within 3 pp,T-Mem,A-Mem,2,1,2,0.625,True,15,5
+MemOS inclusion,ties within 3 pp,TACITREE,A-Mem,2,1,2,0.25,True,15,12
+MemOS inclusion,ties within 3 pp,Zep,A-Mem,1,1,1,0.625,True,15,5
+MemOS inclusion,omit benchmark: HaluMem,A-Mem,A-Mem,6,4,2,0.263889,True,12,10
+MemOS inclusion,omit benchmark: HaluMem,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+MemOS inclusion,omit benchmark: HaluMem,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit benchmark: HaluMem,LangMem,A-Mem,2,1,1,0.5,True,12,7
+MemOS inclusion,omit benchmark: HaluMem,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+MemOS inclusion,omit benchmark: HaluMem,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit benchmark: HaluMem,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+MemOS inclusion,omit benchmark: HaluMem,Mem0,A-Mem,4,2,2,0.354167,True,12,9
+MemOS inclusion,omit benchmark: HaluMem,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit benchmark: HaluMem,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit benchmark: HaluMem,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+MemOS inclusion,omit benchmark: HaluMem,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+MemOS inclusion,omit benchmark: HaluMem,MemTree,A-Mem,1,1,1,0.0,True,12,11
+MemOS inclusion,omit benchmark: HaluMem,Memobase,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: HaluMem,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit benchmark: HaluMem,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+MemOS inclusion,omit benchmark: HaluMem,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit benchmark: HaluMem,Supermemory,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: HaluMem,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+MemOS inclusion,omit benchmark: HaluMem,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+MemOS inclusion,omit benchmark: HaluMem,Zep,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: IMLogic,A-Mem,A-Mem,4,3,2,0.333333,True,12,9
+MemOS inclusion,omit benchmark: IMLogic,EverMemOS,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: IMLogic,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit benchmark: IMLogic,LangMem,A-Mem,2,1,1,0.5,True,12,6
+MemOS inclusion,omit benchmark: IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,12,5
+MemOS inclusion,omit benchmark: IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit benchmark: IMLogic,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+MemOS inclusion,omit benchmark: IMLogic,Mem0,A-Mem,3,2,1,0.416667,True,12,8
+MemOS inclusion,omit benchmark: IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit benchmark: IMLogic,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit benchmark: IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+MemOS inclusion,omit benchmark: IMLogic,MemOS,A-Mem,2,2,2,1.0,True,12,1
+MemOS inclusion,omit benchmark: IMLogic,MemTree,A-Mem,1,1,1,0.0,True,12,10
+MemOS inclusion,omit benchmark: IMLogic,Memobase,A-Mem,1,1,1,0.0,True,12,10
+MemOS inclusion,omit benchmark: IMLogic,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit benchmark: IMLogic,MemoryOS,A-Mem,2,1,1,0.0,True,12,10
+MemOS inclusion,omit benchmark: IMLogic,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit benchmark: IMLogic,Supermemory,A-Mem,1,1,1,0.5,True,12,6
+MemOS inclusion,omit benchmark: IMLogic,T-Mem,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: IMLogic,TACITREE,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: IMLogic,Zep,A-Mem,1,1,1,0.75,True,12,4
+MemOS inclusion,omit benchmark: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,10,9
+MemOS inclusion,omit benchmark: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,10,5
+MemOS inclusion,omit benchmark: LoCoMo,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit benchmark: LoCoMo,LangMem,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,10,2
+MemOS inclusion,omit benchmark: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit benchmark: LoCoMo,MRAgent,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: LoCoMo,Mem0,A-Mem,3,2,2,0.222222,True,10,8
+MemOS inclusion,omit benchmark: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit benchmark: LoCoMo,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit benchmark: LoCoMo,MemGuard,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: LoCoMo,MemOS,A-Mem,3,2,2,0.666667,True,10,4
+MemOS inclusion,omit benchmark: LoCoMo,MemTree,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: LoCoMo,Memobase,A-Mem,1,1,1,0.0,True,10,10
+MemOS inclusion,omit benchmark: LoCoMo,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit benchmark: LoCoMo,MemoryOS,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: LoCoMo,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit benchmark: LoCoMo,Supermemory,A-Mem,1,1,1,0.5,True,10,6
+MemOS inclusion,omit benchmark: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,10,1
+MemOS inclusion,omit benchmark: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,10,7
+MemOS inclusion,omit benchmark: LoCoMo,Zep,A-Mem,1,1,1,0.75,True,10,2
+MemOS inclusion,omit benchmark: Mem-α validation set,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,omit benchmark: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,omit benchmark: Mem-α validation set,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit benchmark: Mem-α validation set,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,omit benchmark: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,omit benchmark: Mem-α validation set,MEM1,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: Mem-α validation set,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,omit benchmark: Mem-α validation set,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,omit benchmark: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: Mem-α validation set,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit benchmark: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,omit benchmark: Mem-α validation set,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,omit benchmark: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit benchmark: Mem-α validation set,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit benchmark: Mem-α validation set,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit benchmark: Mem-α validation set,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,omit benchmark: Mem-α validation set,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit benchmark: Mem-α validation set,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,omit benchmark: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,omit benchmark: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,omit benchmark: Mem-α validation set,Zep,A-Mem,1,1,1,0.75,True,15,4
+MemOS inclusion,omit benchmark: MemBench,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,omit benchmark: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,omit benchmark: MemBench,Generative Agents,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: MemBench,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,omit benchmark: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,omit benchmark: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit benchmark: MemBench,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,omit benchmark: MemBench,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,omit benchmark: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit benchmark: MemBench,MemGPT,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,omit benchmark: MemBench,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,omit benchmark: MemBench,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit benchmark: MemBench,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit benchmark: MemBench,MemoryBank,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: MemBench,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,omit benchmark: MemBench,SCMemory,,0,0,0,,False,0,
+MemOS inclusion,omit benchmark: MemBench,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,omit benchmark: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,omit benchmark: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,omit benchmark: MemBench,Zep,A-Mem,1,1,1,0.75,True,15,4
+MemOS inclusion,omit paper: agent_native_memory,A-Mem,A-Mem,5,3,2,0.25,True,14,12
+MemOS inclusion,omit paper: agent_native_memory,EverMemOS,A-Mem,2,1,2,0.583333,True,14,7
+MemOS inclusion,omit paper: agent_native_memory,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit paper: agent_native_memory,LangMem,A-Mem,2,1,1,0.5,True,14,8
+MemOS inclusion,omit paper: agent_native_memory,LightMem,A-Mem,2,1,2,0.75,True,14,4
+MemOS inclusion,omit paper: agent_native_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit paper: agent_native_memory,MRAgent,A-Mem,2,1,1,1.0,True,14,1
+MemOS inclusion,omit paper: agent_native_memory,Mem0,A-Mem,5,3,2,0.333333,True,14,11
+MemOS inclusion,omit paper: agent_native_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit paper: agent_native_memory,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit paper: agent_native_memory,MemGuard,A-Mem,1,1,1,1.0,True,14,1
+MemOS inclusion,omit paper: agent_native_memory,MemOS,A-Mem,3,2,2,0.666667,True,14,6
+MemOS inclusion,omit paper: agent_native_memory,MemTree,,0,0,0,,False,0,
+MemOS inclusion,omit paper: agent_native_memory,Memobase,A-Mem,1,1,1,0.0,True,14,13
+MemOS inclusion,omit paper: agent_native_memory,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit paper: agent_native_memory,MemoryOS,A-Mem,2,1,1,0.0,True,14,13
+MemOS inclusion,omit paper: agent_native_memory,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit paper: agent_native_memory,Supermemory,A-Mem,1,1,1,0.5,True,14,8
+MemOS inclusion,omit paper: agent_native_memory,T-Mem,A-Mem,2,1,2,0.875,True,14,3
+MemOS inclusion,omit paper: agent_native_memory,TACITREE,A-Mem,2,1,2,0.458333,True,14,10
+MemOS inclusion,omit paper: agent_native_memory,Zep,A-Mem,1,1,1,0.75,True,14,4
+MemOS inclusion,omit paper: halumem,A-Mem,A-Mem,6,4,2,0.263889,True,12,10
+MemOS inclusion,omit paper: halumem,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+MemOS inclusion,omit paper: halumem,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit paper: halumem,LangMem,A-Mem,2,1,1,0.5,True,12,7
+MemOS inclusion,omit paper: halumem,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+MemOS inclusion,omit paper: halumem,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit paper: halumem,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+MemOS inclusion,omit paper: halumem,Mem0,A-Mem,4,2,2,0.354167,True,12,9
+MemOS inclusion,omit paper: halumem,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit paper: halumem,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit paper: halumem,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+MemOS inclusion,omit paper: halumem,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+MemOS inclusion,omit paper: halumem,MemTree,A-Mem,1,1,1,0.0,True,12,11
+MemOS inclusion,omit paper: halumem,Memobase,,0,0,0,,False,0,
+MemOS inclusion,omit paper: halumem,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit paper: halumem,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+MemOS inclusion,omit paper: halumem,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit paper: halumem,Supermemory,,0,0,0,,False,0,
+MemOS inclusion,omit paper: halumem,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+MemOS inclusion,omit paper: halumem,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+MemOS inclusion,omit paper: halumem,Zep,,0,0,0,,False,0,
+MemOS inclusion,omit paper: membench,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,omit paper: membench,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,omit paper: membench,Generative Agents,,0,0,0,,False,0,
+MemOS inclusion,omit paper: membench,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,omit paper: membench,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,omit paper: membench,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit paper: membench,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,omit paper: membench,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,omit paper: membench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit paper: membench,MemGPT,,0,0,0,,False,0,
+MemOS inclusion,omit paper: membench,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,omit paper: membench,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,omit paper: membench,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit paper: membench,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit paper: membench,MemoryBank,,0,0,0,,False,0,
+MemOS inclusion,omit paper: membench,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,omit paper: membench,SCMemory,,0,0,0,,False,0,
+MemOS inclusion,omit paper: membench,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,omit paper: membench,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,omit paper: membench,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,omit paper: membench,Zep,A-Mem,1,1,1,0.75,True,15,4
+MemOS inclusion,omit paper: memguard,A-Mem,A-Mem,5,3,2,0.316667,True,14,11
+MemOS inclusion,omit paper: memguard,EverMemOS,A-Mem,2,1,2,0.583333,True,14,6
+MemOS inclusion,omit paper: memguard,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit paper: memguard,LangMem,A-Mem,2,1,1,0.5,True,14,7
+MemOS inclusion,omit paper: memguard,LightMem,A-Mem,3,2,2,0.722222,True,14,5
+MemOS inclusion,omit paper: memguard,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit paper: memguard,MRAgent,A-Mem,2,1,1,1.0,True,14,1
+MemOS inclusion,omit paper: memguard,Mem0,A-Mem,5,3,2,0.333333,True,14,10
+MemOS inclusion,omit paper: memguard,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit paper: memguard,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit paper: memguard,MemGuard,,0,0,0,,False,0,
+MemOS inclusion,omit paper: memguard,MemOS,A-Mem,4,3,2,0.75,True,14,3
+MemOS inclusion,omit paper: memguard,MemTree,A-Mem,1,1,1,0.0,True,14,12
+MemOS inclusion,omit paper: memguard,Memobase,A-Mem,1,1,1,0.0,True,14,12
+MemOS inclusion,omit paper: memguard,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit paper: memguard,MemoryOS,A-Mem,2,1,1,0.0,True,14,12
+MemOS inclusion,omit paper: memguard,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit paper: memguard,Supermemory,A-Mem,1,1,1,0.5,True,14,7
+MemOS inclusion,omit paper: memguard,T-Mem,A-Mem,2,1,2,0.875,True,14,2
+MemOS inclusion,omit paper: memguard,TACITREE,A-Mem,2,1,2,0.458333,True,14,9
+MemOS inclusion,omit paper: memguard,Zep,A-Mem,1,1,1,0.75,True,14,3
+MemOS inclusion,omit paper: mragent,A-Mem,A-Mem,4,3,2,0.145833,True,12,10
+MemOS inclusion,omit paper: mragent,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+MemOS inclusion,omit paper: mragent,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit paper: mragent,LangMem,,0,0,0,,False,0,
+MemOS inclusion,omit paper: mragent,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+MemOS inclusion,omit paper: mragent,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit paper: mragent,MRAgent,,0,0,0,,False,0,
+MemOS inclusion,omit paper: mragent,Mem0,A-Mem,3,2,2,0.222222,True,12,9
+MemOS inclusion,omit paper: mragent,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit paper: mragent,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit paper: mragent,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+MemOS inclusion,omit paper: mragent,MemOS,A-Mem,4,3,2,0.75,True,12,3
+MemOS inclusion,omit paper: mragent,MemTree,A-Mem,1,1,1,0.0,True,12,11
+MemOS inclusion,omit paper: mragent,Memobase,A-Mem,1,1,1,0.0,True,12,11
+MemOS inclusion,omit paper: mragent,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit paper: mragent,MemoryOS,,0,0,0,,False,0,
+MemOS inclusion,omit paper: mragent,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit paper: mragent,Supermemory,A-Mem,1,1,1,0.5,True,12,7
+MemOS inclusion,omit paper: mragent,T-Mem,A-Mem,2,1,2,0.875,True,12,2
+MemOS inclusion,omit paper: mragent,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+MemOS inclusion,omit paper: mragent,Zep,A-Mem,1,1,1,0.75,True,12,3
+MemOS inclusion,omit paper: root_memory,A-Mem,A-Mem,4,3,2,0.333333,True,12,9
+MemOS inclusion,omit paper: root_memory,EverMemOS,,0,0,0,,False,0,
+MemOS inclusion,omit paper: root_memory,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit paper: root_memory,LangMem,A-Mem,2,1,1,0.5,True,12,6
+MemOS inclusion,omit paper: root_memory,LightMem,A-Mem,1,1,1,0.666667,True,12,5
+MemOS inclusion,omit paper: root_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit paper: root_memory,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+MemOS inclusion,omit paper: root_memory,Mem0,A-Mem,3,2,1,0.416667,True,12,8
+MemOS inclusion,omit paper: root_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit paper: root_memory,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit paper: root_memory,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+MemOS inclusion,omit paper: root_memory,MemOS,A-Mem,2,2,2,1.0,True,12,1
+MemOS inclusion,omit paper: root_memory,MemTree,A-Mem,1,1,1,0.0,True,12,10
+MemOS inclusion,omit paper: root_memory,Memobase,A-Mem,1,1,1,0.0,True,12,10
+MemOS inclusion,omit paper: root_memory,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit paper: root_memory,MemoryOS,A-Mem,2,1,1,0.0,True,12,10
+MemOS inclusion,omit paper: root_memory,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit paper: root_memory,Supermemory,A-Mem,1,1,1,0.5,True,12,6
+MemOS inclusion,omit paper: root_memory,T-Mem,,0,0,0,,False,0,
+MemOS inclusion,omit paper: root_memory,TACITREE,,0,0,0,,False,0,
+MemOS inclusion,omit paper: root_memory,Zep,A-Mem,1,1,1,0.75,True,12,4
+MemOS inclusion,omit paper: trustmem,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,omit paper: trustmem,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,omit paper: trustmem,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit paper: trustmem,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,omit paper: trustmem,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,omit paper: trustmem,MEM1,,0,0,0,,False,0,
+MemOS inclusion,omit paper: trustmem,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,omit paper: trustmem,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,omit paper: trustmem,MemAgent,,0,0,0,,False,0,
+MemOS inclusion,omit paper: trustmem,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit paper: trustmem,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,omit paper: trustmem,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,omit paper: trustmem,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit paper: trustmem,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit paper: trustmem,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit paper: trustmem,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,omit paper: trustmem,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit paper: trustmem,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,omit paper: trustmem,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,omit paper: trustmem,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,omit paper: trustmem,Zep,A-Mem,1,1,1,0.75,True,15,4
+MemOS inclusion,omit cohort: HaluMem / IMLogic,A-Mem,A-Mem,4,3,2,0.333333,True,9,7
+MemOS inclusion,omit cohort: HaluMem / IMLogic,EverMemOS,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: HaluMem / IMLogic,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit cohort: HaluMem / IMLogic,LangMem,A-Mem,2,1,1,0.5,True,9,5
+MemOS inclusion,omit cohort: HaluMem / IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MRAgent,A-Mem,2,1,1,1.0,True,9,1
+MemOS inclusion,omit cohort: HaluMem / IMLogic,Mem0,A-Mem,2,1,1,0.5,True,9,5
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+MemOS inclusion,omit cohort: HaluMem / IMLogic,Memobase,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit cohort: HaluMem / IMLogic,MemoryOS,A-Mem,2,1,1,0.0,True,9,8
+MemOS inclusion,omit cohort: HaluMem / IMLogic,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit cohort: HaluMem / IMLogic,Supermemory,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: HaluMem / IMLogic,T-Mem,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: HaluMem / IMLogic,TACITREE,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: HaluMem / IMLogic,Zep,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,10,9
+MemOS inclusion,omit cohort: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,10,5
+MemOS inclusion,omit cohort: LoCoMo,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit cohort: LoCoMo,LangMem,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,10,2
+MemOS inclusion,omit cohort: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit cohort: LoCoMo,MRAgent,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: LoCoMo,Mem0,A-Mem,3,2,2,0.222222,True,10,8
+MemOS inclusion,omit cohort: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit cohort: LoCoMo,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit cohort: LoCoMo,MemGuard,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: LoCoMo,MemOS,A-Mem,3,2,2,0.666667,True,10,4
+MemOS inclusion,omit cohort: LoCoMo,MemTree,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: LoCoMo,Memobase,A-Mem,1,1,1,0.0,True,10,10
+MemOS inclusion,omit cohort: LoCoMo,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit cohort: LoCoMo,MemoryOS,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: LoCoMo,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit cohort: LoCoMo,Supermemory,A-Mem,1,1,1,0.5,True,10,6
+MemOS inclusion,omit cohort: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,10,1
+MemOS inclusion,omit cohort: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,10,7
+MemOS inclusion,omit cohort: LoCoMo,Zep,A-Mem,1,1,1,0.75,True,10,2
+MemOS inclusion,omit cohort: Mem-α validation set,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,omit cohort: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,omit cohort: Mem-α validation set,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+MemOS inclusion,omit cohort: Mem-α validation set,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,omit cohort: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,omit cohort: Mem-α validation set,MEM1,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: Mem-α validation set,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,omit cohort: Mem-α validation set,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,omit cohort: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: Mem-α validation set,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+MemOS inclusion,omit cohort: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,omit cohort: Mem-α validation set,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,omit cohort: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit cohort: Mem-α validation set,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit cohort: Mem-α validation set,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+MemOS inclusion,omit cohort: Mem-α validation set,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,omit cohort: Mem-α validation set,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+MemOS inclusion,omit cohort: Mem-α validation set,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,omit cohort: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,omit cohort: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,omit cohort: Mem-α validation set,Zep,A-Mem,1,1,1,0.75,True,15,4
+MemOS inclusion,omit cohort: MemBench,A-Mem,A-Mem,6,4,2,0.263889,True,15,12
+MemOS inclusion,omit cohort: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,15,7
+MemOS inclusion,omit cohort: MemBench,Generative Agents,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: MemBench,LangMem,A-Mem,2,1,1,0.5,True,15,8
+MemOS inclusion,omit cohort: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,15,6
+MemOS inclusion,omit cohort: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+MemOS inclusion,omit cohort: MemBench,MRAgent,A-Mem,2,1,1,1.0,True,15,1
+MemOS inclusion,omit cohort: MemBench,Mem0,A-Mem,5,3,2,0.333333,True,15,11
+MemOS inclusion,omit cohort: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+MemOS inclusion,omit cohort: MemBench,MemGPT,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,15,1
+MemOS inclusion,omit cohort: MemBench,MemOS,A-Mem,4,3,2,0.75,True,15,4
+MemOS inclusion,omit cohort: MemBench,MemTree,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit cohort: MemBench,Memobase,A-Mem,1,1,1,0.0,True,15,13
+MemOS inclusion,omit cohort: MemBench,MemoryBank,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: MemBench,MemoryOS,A-Mem,2,1,1,0.0,True,15,13
+MemOS inclusion,omit cohort: MemBench,SCMemory,,0,0,0,,False,0,
+MemOS inclusion,omit cohort: MemBench,Supermemory,A-Mem,1,1,1,0.5,True,15,8
+MemOS inclusion,omit cohort: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,15,3
+MemOS inclusion,omit cohort: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,15,10
+MemOS inclusion,omit cohort: MemBench,Zep,A-Mem,1,1,1,0.75,True,15,4
+Minimum benchmarks,equal types,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,equal types,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,equal types,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,equal types,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,equal types,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,equal types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,equal types,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,equal types,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,equal types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,equal types,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,equal types,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,equal types,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,equal types,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,equal types,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,equal types,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,equal types,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,equal types,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,equal types,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,equal observed domains,A-Mem,A-Mem,7,4,2,0.270833,True,12,9
+Minimum benchmarks,equal observed domains,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,equal observed domains,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,equal observed domains,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,equal observed domains,LightMem,A-Mem,3,2,2,0.791667,True,12,4
+Minimum benchmarks,equal observed domains,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,equal observed domains,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,equal observed domains,Mem0,A-Mem,5,2,2,0.239583,True,12,10
+Minimum benchmarks,equal observed domains,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,equal observed domains,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,equal observed domains,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,equal observed domains,MemOS,A-Mem,3,2,2,0.625,True,12,5
+Minimum benchmarks,equal observed domains,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,equal observed domains,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,equal observed domains,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,equal observed domains,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,equal observed domains,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,equal observed domains,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,at least 2 types,A-Mem,A-Mem,7,4,2,0.297619,True,10,9
+Minimum benchmarks,at least 2 types,EverMemOS,A-Mem,2,1,2,0.583333,True,10,5
+Minimum benchmarks,at least 2 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Minimum benchmarks,at least 2 types,LangMem,A-Mem,3,1,1,0.583333,True,10,5
+Minimum benchmarks,at least 2 types,LightMem,A-Mem,3,2,2,0.722222,True,10,3
+Minimum benchmarks,at least 2 types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,at least 2 types,MRAgent,A-Mem,3,1,1,1.0,True,10,1
+Minimum benchmarks,at least 2 types,Mem0,A-Mem,5,2,2,0.333333,True,10,8
+Minimum benchmarks,at least 2 types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,at least 2 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Minimum benchmarks,at least 2 types,MemGuard,A-Mem,1,1,1,1.0,False,10,
+Minimum benchmarks,at least 2 types,MemOS,A-Mem,3,2,2,0.666667,True,10,4
+Minimum benchmarks,at least 2 types,MemTree,A-Mem,1,1,1,0.0,False,10,
+Minimum benchmarks,at least 2 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Minimum benchmarks,at least 2 types,MemoryOS,A-Mem,3,1,1,0.0,True,10,10
+Minimum benchmarks,at least 2 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Minimum benchmarks,at least 2 types,T-Mem,A-Mem,2,1,2,0.875,True,10,2
+Minimum benchmarks,at least 2 types,TACITREE,A-Mem,2,1,2,0.458333,True,10,7
+Minimum benchmarks,at least 3 types,A-Mem,A-Mem,7,4,2,0.297619,True,7,6
+Minimum benchmarks,at least 3 types,EverMemOS,A-Mem,2,1,2,0.583333,False,7,
+Minimum benchmarks,at least 3 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Minimum benchmarks,at least 3 types,LangMem,A-Mem,3,1,1,0.583333,True,7,4
+Minimum benchmarks,at least 3 types,LightMem,A-Mem,3,2,2,0.722222,True,7,2
+Minimum benchmarks,at least 3 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Minimum benchmarks,at least 3 types,MRAgent,A-Mem,3,1,1,1.0,True,7,1
+Minimum benchmarks,at least 3 types,Mem0,A-Mem,5,2,2,0.333333,True,7,5
+Minimum benchmarks,at least 3 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Minimum benchmarks,at least 3 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Minimum benchmarks,at least 3 types,MemGuard,A-Mem,1,1,1,1.0,False,7,
+Minimum benchmarks,at least 3 types,MemOS,A-Mem,3,2,2,0.666667,True,7,3
+Minimum benchmarks,at least 3 types,MemTree,A-Mem,1,1,1,0.0,False,7,
+Minimum benchmarks,at least 3 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Minimum benchmarks,at least 3 types,MemoryOS,A-Mem,3,1,1,0.0,True,7,7
+Minimum benchmarks,at least 3 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Minimum benchmarks,at least 3 types,T-Mem,A-Mem,2,1,2,0.875,False,7,
+Minimum benchmarks,at least 3 types,TACITREE,A-Mem,2,1,2,0.458333,False,7,
+Minimum benchmarks,at least 4 types,A-Mem,A-Mem,7,4,2,0.297619,True,2,2
+Minimum benchmarks,at least 4 types,EverMemOS,A-Mem,2,1,2,0.583333,False,2,
+Minimum benchmarks,at least 4 types,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Minimum benchmarks,at least 4 types,LangMem,A-Mem,3,1,1,0.583333,False,2,
+Minimum benchmarks,at least 4 types,LightMem,A-Mem,3,2,2,0.722222,False,2,
+Minimum benchmarks,at least 4 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Minimum benchmarks,at least 4 types,MRAgent,A-Mem,3,1,1,1.0,False,2,
+Minimum benchmarks,at least 4 types,Mem0,A-Mem,5,2,2,0.333333,True,2,1
+Minimum benchmarks,at least 4 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Minimum benchmarks,at least 4 types,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Minimum benchmarks,at least 4 types,MemGuard,A-Mem,1,1,1,1.0,False,2,
+Minimum benchmarks,at least 4 types,MemOS,A-Mem,3,2,2,0.666667,False,2,
+Minimum benchmarks,at least 4 types,MemTree,A-Mem,1,1,1,0.0,False,2,
+Minimum benchmarks,at least 4 types,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Minimum benchmarks,at least 4 types,MemoryOS,A-Mem,3,1,1,0.0,False,2,
+Minimum benchmarks,at least 4 types,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Minimum benchmarks,at least 4 types,T-Mem,A-Mem,2,1,2,0.875,False,2,
+Minimum benchmarks,at least 4 types,TACITREE,A-Mem,2,1,2,0.458333,False,2,
+Minimum benchmarks,at least 2 types and 2 papers,A-Mem,A-Mem,7,4,2,0.297619,True,4,4
+Minimum benchmarks,at least 2 types and 2 papers,EverMemOS,A-Mem,2,1,2,0.583333,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Minimum benchmarks,at least 2 types and 2 papers,LangMem,A-Mem,3,1,1,0.583333,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,LightMem,A-Mem,3,2,2,0.722222,True,4,1
+Minimum benchmarks,at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Minimum benchmarks,at least 2 types and 2 papers,MRAgent,A-Mem,3,1,1,1.0,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,Mem0,A-Mem,5,2,2,0.333333,True,4,3
+Minimum benchmarks,at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Minimum benchmarks,at least 2 types and 2 papers,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Minimum benchmarks,at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,MemOS,A-Mem,3,2,2,0.666667,True,4,2
+Minimum benchmarks,at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Minimum benchmarks,at least 2 types and 2 papers,MemoryOS,A-Mem,3,1,1,0.0,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Minimum benchmarks,at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.875,False,4,
+Minimum benchmarks,at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.458333,False,4,
+Minimum benchmarks,direct only,A-Mem,A-Mem,3,3,2,0.138889,True,9,7
+Minimum benchmarks,direct only,EverMemOS,A-Mem,1,1,1,0.5,True,9,6
+Minimum benchmarks,direct only,Generative Agents,,0,0,0,,False,0,
+Minimum benchmarks,direct only,LangMem,,0,0,0,,False,0,
+Minimum benchmarks,direct only,LightMem,A-Mem,2,2,1,0.583333,True,9,5
+Minimum benchmarks,direct only,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,direct only,MRAgent,,0,0,0,,False,0,
+Minimum benchmarks,direct only,Mem0,A-Mem,1,1,1,0.083333,True,9,8
+Minimum benchmarks,direct only,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,direct only,MemGPT,,0,0,0,,False,0,
+Minimum benchmarks,direct only,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,direct only,MemOS,A-Mem,2,2,1,0.75,True,9,4
+Minimum benchmarks,direct only,MemTree,A-Mem,1,1,1,0.0,True,9,9
+Minimum benchmarks,direct only,MemoryBank,,0,0,0,,False,0,
+Minimum benchmarks,direct only,MemoryOS,,0,0,0,,False,0,
+Minimum benchmarks,direct only,SCMemory,,0,0,0,,False,0,
+Minimum benchmarks,direct only,T-Mem,A-Mem,1,1,1,0.916667,True,9,2
+Minimum benchmarks,direct only,TACITREE,A-Mem,1,1,1,0.916667,True,9,2
+Minimum benchmarks,exclude RootMem additions,A-Mem,A-Mem,7,4,2,0.308333,True,12,10
+Minimum benchmarks,exclude RootMem additions,EverMemOS,A-Mem,1,1,1,0.8,True,12,4
+Minimum benchmarks,exclude RootMem additions,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,exclude RootMem additions,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,exclude RootMem additions,LightMem,A-Mem,2,2,1,0.583333,True,12,6
+Minimum benchmarks,exclude RootMem additions,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,exclude RootMem additions,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,exclude RootMem additions,Mem0,A-Mem,5,2,2,0.355,True,12,9
+Minimum benchmarks,exclude RootMem additions,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,exclude RootMem additions,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,exclude RootMem additions,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,exclude RootMem additions,MemOS,A-Mem,2,2,2,0.8,True,12,4
+Minimum benchmarks,exclude RootMem additions,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,exclude RootMem additions,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,exclude RootMem additions,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,exclude RootMem additions,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,exclude RootMem additions,T-Mem,A-Mem,2,1,2,0.9375,True,12,3
+Minimum benchmarks,exclude RootMem additions,TACITREE,A-Mem,2,1,2,0.4375,True,12,8
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,A-Mem,A-Mem,7,4,2,0.308333,True,4,4
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,EverMemOS,A-Mem,1,1,1,0.8,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,Generative Agents,Generative Agents,1,1,1,0.333333,False,0,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,LangMem,A-Mem,3,1,1,0.583333,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,LightMem,A-Mem,2,2,1,0.583333,True,4,2
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MRAgent,A-Mem,3,1,1,1.0,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,Mem0,A-Mem,5,2,2,0.355,True,4,3
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemGPT,Generative Agents,1,1,1,1.0,False,0,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemOS,A-Mem,2,2,2,0.8,True,4,1
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemoryBank,Generative Agents,1,1,1,0.666667,False,0,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,MemoryOS,A-Mem,3,1,1,0.0,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,SCMemory,Generative Agents,1,1,1,0.0,False,0,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.9375,False,4,
+Minimum benchmarks,exclude RootMem additions; at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.4375,False,4,
+Minimum benchmarks,ties within 1 pp,A-Mem,A-Mem,7,4,2,0.333333,True,12,9
+Minimum benchmarks,ties within 1 pp,EverMemOS,A-Mem,2,1,2,0.625,True,12,5
+Minimum benchmarks,ties within 1 pp,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,ties within 1 pp,LangMem,A-Mem,3,1,1,0.625,True,12,5
+Minimum benchmarks,ties within 1 pp,LightMem,A-Mem,3,2,2,0.722222,True,12,3
+Minimum benchmarks,ties within 1 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Minimum benchmarks,ties within 1 pp,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,ties within 1 pp,Mem0,A-Mem,5,2,2,0.425,True,12,8
+Minimum benchmarks,ties within 1 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Minimum benchmarks,ties within 1 pp,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,ties within 1 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,ties within 1 pp,MemOS,A-Mem,3,2,2,0.666667,True,12,4
+Minimum benchmarks,ties within 1 pp,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,ties within 1 pp,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,ties within 1 pp,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,ties within 1 pp,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,ties within 1 pp,T-Mem,A-Mem,2,1,2,0.625,True,12,5
+Minimum benchmarks,ties within 1 pp,TACITREE,A-Mem,2,1,2,0.25,True,12,10
+Minimum benchmarks,ties within 3 pp,A-Mem,A-Mem,7,4,2,0.327381,True,12,9
+Minimum benchmarks,ties within 3 pp,EverMemOS,A-Mem,2,1,2,0.625,True,12,4
+Minimum benchmarks,ties within 3 pp,Generative Agents,Generative Agents,1,1,1,0.5,True,4,2
+Minimum benchmarks,ties within 3 pp,LangMem,A-Mem,3,1,1,0.625,True,12,4
+Minimum benchmarks,ties within 3 pp,LightMem,A-Mem,3,2,2,0.722222,True,12,3
+Minimum benchmarks,ties within 3 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Minimum benchmarks,ties within 3 pp,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,ties within 3 pp,Mem0,A-Mem,5,2,2,0.441667,True,12,8
+Minimum benchmarks,ties within 3 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Minimum benchmarks,ties within 3 pp,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,ties within 3 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,ties within 3 pp,MemOS,A-Mem,3,2,2,0.611111,True,12,7
+Minimum benchmarks,ties within 3 pp,MemTree,A-Mem,1,1,1,0.0,True,12,12
+Minimum benchmarks,ties within 3 pp,MemoryBank,Generative Agents,1,1,1,0.5,True,4,2
+Minimum benchmarks,ties within 3 pp,MemoryOS,A-Mem,3,1,1,0.041667,True,12,11
+Minimum benchmarks,ties within 3 pp,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,ties within 3 pp,T-Mem,A-Mem,2,1,2,0.625,True,12,4
+Minimum benchmarks,ties within 3 pp,TACITREE,A-Mem,2,1,2,0.25,True,12,10
+Minimum benchmarks,omit benchmark: IMLogic,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Minimum benchmarks,omit benchmark: IMLogic,EverMemOS,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: IMLogic,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit benchmark: IMLogic,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Minimum benchmarks,omit benchmark: IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Minimum benchmarks,omit benchmark: IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit benchmark: IMLogic,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Minimum benchmarks,omit benchmark: IMLogic,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Minimum benchmarks,omit benchmark: IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit benchmark: IMLogic,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit benchmark: IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit benchmark: IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit benchmark: IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Minimum benchmarks,omit benchmark: IMLogic,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit benchmark: IMLogic,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Minimum benchmarks,omit benchmark: IMLogic,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit benchmark: IMLogic,T-Mem,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: IMLogic,TACITREE,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,7,7
+Minimum benchmarks,omit benchmark: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,7,3
+Minimum benchmarks,omit benchmark: LoCoMo,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit benchmark: LoCoMo,LangMem,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,7,2
+Minimum benchmarks,omit benchmark: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit benchmark: LoCoMo,MRAgent,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: LoCoMo,Mem0,A-Mem,2,1,2,0.208333,True,7,6
+Minimum benchmarks,omit benchmark: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit benchmark: LoCoMo,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit benchmark: LoCoMo,MemGuard,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: LoCoMo,MemOS,A-Mem,2,1,2,0.5,True,7,4
+Minimum benchmarks,omit benchmark: LoCoMo,MemTree,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: LoCoMo,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit benchmark: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: LoCoMo,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit benchmark: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,7,1
+Minimum benchmarks,omit benchmark: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,7,5
+Minimum benchmarks,omit benchmark: Mem-α validation set,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,omit benchmark: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,omit benchmark: Mem-α validation set,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit benchmark: Mem-α validation set,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,omit benchmark: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,omit benchmark: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: Mem-α validation set,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,omit benchmark: Mem-α validation set,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit benchmark: Mem-α validation set,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,omit benchmark: Mem-α validation set,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit benchmark: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,omit benchmark: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,omit benchmark: MemBench,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,omit benchmark: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,omit benchmark: MemBench,Generative Agents,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: MemBench,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,omit benchmark: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,omit benchmark: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit benchmark: MemBench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,omit benchmark: MemBench,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,omit benchmark: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit benchmark: MemBench,MemGPT,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,omit benchmark: MemBench,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,omit benchmark: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,omit benchmark: MemBench,MemoryBank,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: MemBench,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,omit benchmark: MemBench,SCMemory,,0,0,0,,False,0,
+Minimum benchmarks,omit benchmark: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,omit benchmark: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,omit paper: agent_native_memory,A-Mem,A-Mem,6,3,2,0.291667,True,11,10
+Minimum benchmarks,omit paper: agent_native_memory,EverMemOS,A-Mem,2,1,2,0.583333,True,11,5
+Minimum benchmarks,omit paper: agent_native_memory,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit paper: agent_native_memory,LangMem,A-Mem,3,1,1,0.583333,True,11,5
+Minimum benchmarks,omit paper: agent_native_memory,LightMem,A-Mem,2,1,2,0.75,True,11,4
+Minimum benchmarks,omit paper: agent_native_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit paper: agent_native_memory,MRAgent,A-Mem,3,1,1,1.0,True,11,1
+Minimum benchmarks,omit paper: agent_native_memory,Mem0,A-Mem,5,2,2,0.333333,True,11,9
+Minimum benchmarks,omit paper: agent_native_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit paper: agent_native_memory,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit paper: agent_native_memory,MemGuard,A-Mem,1,1,1,1.0,True,11,1
+Minimum benchmarks,omit paper: agent_native_memory,MemOS,A-Mem,2,1,2,0.5,True,11,7
+Minimum benchmarks,omit paper: agent_native_memory,MemTree,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: agent_native_memory,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit paper: agent_native_memory,MemoryOS,A-Mem,3,1,1,0.0,True,11,11
+Minimum benchmarks,omit paper: agent_native_memory,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit paper: agent_native_memory,T-Mem,A-Mem,2,1,2,0.875,True,11,3
+Minimum benchmarks,omit paper: agent_native_memory,TACITREE,A-Mem,2,1,2,0.458333,True,11,8
+Minimum benchmarks,omit paper: membench,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,omit paper: membench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,omit paper: membench,Generative Agents,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: membench,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,omit paper: membench,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,omit paper: membench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit paper: membench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,omit paper: membench,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,omit paper: membench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit paper: membench,MemGPT,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: membench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,omit paper: membench,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,omit paper: membench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,omit paper: membench,MemoryBank,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: membench,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,omit paper: membench,SCMemory,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: membench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,omit paper: membench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,omit paper: memguard,A-Mem,A-Mem,6,3,2,0.347222,True,11,8
+Minimum benchmarks,omit paper: memguard,EverMemOS,A-Mem,2,1,2,0.583333,True,11,5
+Minimum benchmarks,omit paper: memguard,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit paper: memguard,LangMem,A-Mem,3,1,1,0.583333,True,11,5
+Minimum benchmarks,omit paper: memguard,LightMem,A-Mem,3,2,2,0.722222,True,11,3
+Minimum benchmarks,omit paper: memguard,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit paper: memguard,MRAgent,A-Mem,3,1,1,1.0,True,11,1
+Minimum benchmarks,omit paper: memguard,Mem0,A-Mem,5,2,2,0.333333,True,11,9
+Minimum benchmarks,omit paper: memguard,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit paper: memguard,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit paper: memguard,MemGuard,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: memguard,MemOS,A-Mem,3,2,2,0.666667,True,11,4
+Minimum benchmarks,omit paper: memguard,MemTree,A-Mem,1,1,1,0.0,True,11,10
+Minimum benchmarks,omit paper: memguard,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit paper: memguard,MemoryOS,A-Mem,3,1,1,0.0,True,11,10
+Minimum benchmarks,omit paper: memguard,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit paper: memguard,T-Mem,A-Mem,2,1,2,0.875,True,11,2
+Minimum benchmarks,omit paper: memguard,TACITREE,A-Mem,2,1,2,0.458333,True,11,7
+Minimum benchmarks,omit paper: mragent,A-Mem,A-Mem,4,3,2,0.145833,True,9,8
+Minimum benchmarks,omit paper: mragent,EverMemOS,A-Mem,2,1,2,0.583333,True,9,5
+Minimum benchmarks,omit paper: mragent,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit paper: mragent,LangMem,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: mragent,LightMem,A-Mem,3,2,2,0.722222,True,9,3
+Minimum benchmarks,omit paper: mragent,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit paper: mragent,MRAgent,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: mragent,Mem0,A-Mem,2,1,2,0.208333,True,9,7
+Minimum benchmarks,omit paper: mragent,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit paper: mragent,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit paper: mragent,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit paper: mragent,MemOS,A-Mem,3,2,2,0.666667,True,9,4
+Minimum benchmarks,omit paper: mragent,MemTree,A-Mem,1,1,1,0.0,True,9,9
+Minimum benchmarks,omit paper: mragent,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit paper: mragent,MemoryOS,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: mragent,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit paper: mragent,T-Mem,A-Mem,2,1,2,0.875,True,9,2
+Minimum benchmarks,omit paper: mragent,TACITREE,A-Mem,2,1,2,0.458333,True,9,6
+Minimum benchmarks,omit paper: root_memory,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Minimum benchmarks,omit paper: root_memory,EverMemOS,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: root_memory,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit paper: root_memory,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Minimum benchmarks,omit paper: root_memory,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Minimum benchmarks,omit paper: root_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit paper: root_memory,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Minimum benchmarks,omit paper: root_memory,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Minimum benchmarks,omit paper: root_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit paper: root_memory,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit paper: root_memory,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit paper: root_memory,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit paper: root_memory,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Minimum benchmarks,omit paper: root_memory,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit paper: root_memory,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Minimum benchmarks,omit paper: root_memory,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit paper: root_memory,T-Mem,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: root_memory,TACITREE,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: trustmem,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,omit paper: trustmem,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,omit paper: trustmem,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit paper: trustmem,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,omit paper: trustmem,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,omit paper: trustmem,MEM1,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: trustmem,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,omit paper: trustmem,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,omit paper: trustmem,MemAgent,,0,0,0,,False,0,
+Minimum benchmarks,omit paper: trustmem,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit paper: trustmem,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,omit paper: trustmem,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,omit paper: trustmem,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,omit paper: trustmem,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit paper: trustmem,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,omit paper: trustmem,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit paper: trustmem,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,omit paper: trustmem,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,A-Mem,A-Mem,5,3,2,0.366667,True,9,7
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,EverMemOS,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,LangMem,A-Mem,3,1,1,0.583333,True,9,5
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,4
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MRAgent,A-Mem,3,1,1,1.0,True,9,1
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,Mem0,A-Mem,3,1,1,0.416667,True,9,6
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,MemoryOS,A-Mem,3,1,1,0.0,True,9,8
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,T-Mem,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: HaluMem / IMLogic,TACITREE,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,7,7
+Minimum benchmarks,omit cohort: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,7,3
+Minimum benchmarks,omit cohort: LoCoMo,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit cohort: LoCoMo,LangMem,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,7,2
+Minimum benchmarks,omit cohort: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit cohort: LoCoMo,MRAgent,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: LoCoMo,Mem0,A-Mem,2,1,2,0.208333,True,7,6
+Minimum benchmarks,omit cohort: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit cohort: LoCoMo,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit cohort: LoCoMo,MemGuard,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: LoCoMo,MemOS,A-Mem,2,1,2,0.5,True,7,4
+Minimum benchmarks,omit cohort: LoCoMo,MemTree,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: LoCoMo,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit cohort: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: LoCoMo,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit cohort: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,7,1
+Minimum benchmarks,omit cohort: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,7,5
+Minimum benchmarks,omit cohort: Mem-α validation set,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,omit cohort: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,omit cohort: Mem-α validation set,Generative Agents,Generative Agents,1,1,1,0.333333,True,4,3
+Minimum benchmarks,omit cohort: Mem-α validation set,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,omit cohort: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,omit cohort: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: Mem-α validation set,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,omit cohort: Mem-α validation set,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,omit cohort: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: Mem-α validation set,MemGPT,Generative Agents,1,1,1,1.0,True,4,1
+Minimum benchmarks,omit cohort: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,omit cohort: Mem-α validation set,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,omit cohort: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,omit cohort: Mem-α validation set,MemoryBank,Generative Agents,1,1,1,0.666667,True,4,2
+Minimum benchmarks,omit cohort: Mem-α validation set,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,omit cohort: Mem-α validation set,SCMemory,Generative Agents,1,1,1,0.0,True,4,4
+Minimum benchmarks,omit cohort: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,omit cohort: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Minimum benchmarks,omit cohort: MemBench,A-Mem,A-Mem,7,4,2,0.297619,True,12,10
+Minimum benchmarks,omit cohort: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,6
+Minimum benchmarks,omit cohort: MemBench,Generative Agents,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: MemBench,LangMem,A-Mem,3,1,1,0.583333,True,12,6
+Minimum benchmarks,omit cohort: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Minimum benchmarks,omit cohort: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Minimum benchmarks,omit cohort: MemBench,MRAgent,A-Mem,3,1,1,1.0,True,12,1
+Minimum benchmarks,omit cohort: MemBench,Mem0,A-Mem,5,2,2,0.333333,True,12,9
+Minimum benchmarks,omit cohort: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Minimum benchmarks,omit cohort: MemBench,MemGPT,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Minimum benchmarks,omit cohort: MemBench,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Minimum benchmarks,omit cohort: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Minimum benchmarks,omit cohort: MemBench,MemoryBank,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: MemBench,MemoryOS,A-Mem,3,1,1,0.0,True,12,11
+Minimum benchmarks,omit cohort: MemBench,SCMemory,,0,0,0,,False,0,
+Minimum benchmarks,omit cohort: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Minimum benchmarks,omit cohort: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,equal types,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,equal types,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,equal types,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,equal types,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,equal types,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,equal types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,equal types,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,equal types,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,equal types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,equal types,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,equal types,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,equal types,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,equal types,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,equal types,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,equal types,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,equal types,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,equal types,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,equal types,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,equal observed domains,A-Mem,A-Mem,6,4,2,0.25,True,12,9
+Maximum architecture overlap,equal observed domains,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,equal observed domains,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,equal observed domains,LangMem,A-Mem,2,1,1,0.75,True,12,5
+Maximum architecture overlap,equal observed domains,LightMem,A-Mem,3,2,2,0.791667,True,12,4
+Maximum architecture overlap,equal observed domains,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,equal observed domains,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,equal observed domains,Mem0,A-Mem,4,2,2,0.180556,True,12,10
+Maximum architecture overlap,equal observed domains,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,equal observed domains,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,equal observed domains,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,equal observed domains,MemOS,A-Mem,3,2,2,0.625,True,12,6
+Maximum architecture overlap,equal observed domains,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,equal observed domains,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,equal observed domains,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,equal observed domains,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,equal observed domains,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,equal observed domains,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,at least 2 types,A-Mem,A-Mem,6,4,2,0.263889,True,10,8
+Maximum architecture overlap,at least 2 types,EverMemOS,A-Mem,2,1,2,0.583333,True,10,6
+Maximum architecture overlap,at least 2 types,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,at least 2 types,LangMem,A-Mem,2,1,1,0.75,True,10,3
+Maximum architecture overlap,at least 2 types,LightMem,A-Mem,3,2,2,0.722222,True,10,4
+Maximum architecture overlap,at least 2 types,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,at least 2 types,MRAgent,A-Mem,2,1,1,1.0,True,10,1
+Maximum architecture overlap,at least 2 types,Mem0,A-Mem,4,2,2,0.229167,True,10,9
+Maximum architecture overlap,at least 2 types,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,at least 2 types,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,at least 2 types,MemGuard,A-Mem,1,1,1,1.0,False,10,
+Maximum architecture overlap,at least 2 types,MemOS,A-Mem,3,2,2,0.666667,True,10,5
+Maximum architecture overlap,at least 2 types,MemTree,A-Mem,1,1,1,0.0,False,10,
+Maximum architecture overlap,at least 2 types,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,at least 2 types,MemoryOS,A-Mem,2,1,1,0.0,True,10,10
+Maximum architecture overlap,at least 2 types,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,at least 2 types,T-Mem,A-Mem,2,1,2,0.875,True,10,2
+Maximum architecture overlap,at least 2 types,TACITREE,A-Mem,2,1,2,0.458333,True,10,7
+Maximum architecture overlap,at least 3 types,A-Mem,A-Mem,6,4,2,0.263889,True,4,3
+Maximum architecture overlap,at least 3 types,EverMemOS,A-Mem,2,1,2,0.583333,False,4,
+Maximum architecture overlap,at least 3 types,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Maximum architecture overlap,at least 3 types,LangMem,A-Mem,2,1,1,0.75,False,4,
+Maximum architecture overlap,at least 3 types,LightMem,A-Mem,3,2,2,0.722222,True,4,1
+Maximum architecture overlap,at least 3 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architecture overlap,at least 3 types,MRAgent,A-Mem,2,1,1,1.0,False,4,
+Maximum architecture overlap,at least 3 types,Mem0,A-Mem,4,2,2,0.229167,True,4,4
+Maximum architecture overlap,at least 3 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architecture overlap,at least 3 types,MemGPT,Generative Agents,2,1,1,0.666667,False,0,
+Maximum architecture overlap,at least 3 types,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Maximum architecture overlap,at least 3 types,MemOS,A-Mem,3,2,2,0.666667,True,4,2
+Maximum architecture overlap,at least 3 types,MemTree,A-Mem,1,1,1,0.0,False,4,
+Maximum architecture overlap,at least 3 types,MemoryBank,Generative Agents,2,1,1,0.833333,False,0,
+Maximum architecture overlap,at least 3 types,MemoryOS,A-Mem,2,1,1,0.0,False,4,
+Maximum architecture overlap,at least 3 types,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Maximum architecture overlap,at least 3 types,T-Mem,A-Mem,2,1,2,0.875,False,4,
+Maximum architecture overlap,at least 3 types,TACITREE,A-Mem,2,1,2,0.458333,False,4,
+Maximum architecture overlap,at least 4 types,A-Mem,A-Mem,6,4,2,0.263889,True,2,1
+Maximum architecture overlap,at least 4 types,EverMemOS,A-Mem,2,1,2,0.583333,False,2,
+Maximum architecture overlap,at least 4 types,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Maximum architecture overlap,at least 4 types,LangMem,A-Mem,2,1,1,0.75,False,2,
+Maximum architecture overlap,at least 4 types,LightMem,A-Mem,3,2,2,0.722222,False,2,
+Maximum architecture overlap,at least 4 types,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architecture overlap,at least 4 types,MRAgent,A-Mem,2,1,1,1.0,False,2,
+Maximum architecture overlap,at least 4 types,Mem0,A-Mem,4,2,2,0.229167,True,2,2
+Maximum architecture overlap,at least 4 types,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architecture overlap,at least 4 types,MemGPT,Generative Agents,2,1,1,0.666667,False,0,
+Maximum architecture overlap,at least 4 types,MemGuard,A-Mem,1,1,1,1.0,False,2,
+Maximum architecture overlap,at least 4 types,MemOS,A-Mem,3,2,2,0.666667,False,2,
+Maximum architecture overlap,at least 4 types,MemTree,A-Mem,1,1,1,0.0,False,2,
+Maximum architecture overlap,at least 4 types,MemoryBank,Generative Agents,2,1,1,0.833333,False,0,
+Maximum architecture overlap,at least 4 types,MemoryOS,A-Mem,2,1,1,0.0,False,2,
+Maximum architecture overlap,at least 4 types,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Maximum architecture overlap,at least 4 types,T-Mem,A-Mem,2,1,2,0.875,False,2,
+Maximum architecture overlap,at least 4 types,TACITREE,A-Mem,2,1,2,0.458333,False,2,
+Maximum architecture overlap,at least 2 types and 2 papers,A-Mem,A-Mem,6,4,2,0.263889,True,4,3
+Maximum architecture overlap,at least 2 types and 2 papers,EverMemOS,A-Mem,2,1,2,0.583333,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Maximum architecture overlap,at least 2 types and 2 papers,LangMem,A-Mem,2,1,1,0.75,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,LightMem,A-Mem,3,2,2,0.722222,True,4,1
+Maximum architecture overlap,at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architecture overlap,at least 2 types and 2 papers,MRAgent,A-Mem,2,1,1,1.0,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,Mem0,A-Mem,4,2,2,0.229167,True,4,4
+Maximum architecture overlap,at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architecture overlap,at least 2 types and 2 papers,MemGPT,Generative Agents,2,1,1,0.666667,False,0,
+Maximum architecture overlap,at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,MemOS,A-Mem,3,2,2,0.666667,True,4,2
+Maximum architecture overlap,at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,MemoryBank,Generative Agents,2,1,1,0.833333,False,0,
+Maximum architecture overlap,at least 2 types and 2 papers,MemoryOS,A-Mem,2,1,1,0.0,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Maximum architecture overlap,at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.875,False,4,
+Maximum architecture overlap,at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.458333,False,4,
+Maximum architecture overlap,direct only,A-Mem,A-Mem,3,3,2,0.138889,True,9,7
+Maximum architecture overlap,direct only,EverMemOS,A-Mem,1,1,1,0.5,True,9,6
+Maximum architecture overlap,direct only,Generative Agents,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,LangMem,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,LightMem,A-Mem,2,2,1,0.583333,True,9,5
+Maximum architecture overlap,direct only,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,direct only,MRAgent,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,Mem0,A-Mem,1,1,1,0.083333,True,9,8
+Maximum architecture overlap,direct only,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,direct only,MemGPT,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,direct only,MemOS,A-Mem,2,2,1,0.75,True,9,4
+Maximum architecture overlap,direct only,MemTree,A-Mem,1,1,1,0.0,True,9,9
+Maximum architecture overlap,direct only,MemoryBank,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,MemoryOS,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,SCMemory,,0,0,0,,False,0,
+Maximum architecture overlap,direct only,T-Mem,A-Mem,1,1,1,0.916667,True,9,2
+Maximum architecture overlap,direct only,TACITREE,A-Mem,1,1,1,0.916667,True,9,2
+Maximum architecture overlap,exclude RootMem additions,A-Mem,A-Mem,6,4,2,0.276389,True,12,9
+Maximum architecture overlap,exclude RootMem additions,EverMemOS,A-Mem,1,1,1,0.8,True,12,4
+Maximum architecture overlap,exclude RootMem additions,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,exclude RootMem additions,LangMem,A-Mem,2,1,1,0.75,True,12,6
+Maximum architecture overlap,exclude RootMem additions,LightMem,A-Mem,2,2,1,0.583333,True,12,7
+Maximum architecture overlap,exclude RootMem additions,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,exclude RootMem additions,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,exclude RootMem additions,Mem0,A-Mem,4,2,2,0.25625,True,12,10
+Maximum architecture overlap,exclude RootMem additions,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,exclude RootMem additions,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,exclude RootMem additions,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,exclude RootMem additions,MemOS,A-Mem,2,2,2,0.8,True,12,4
+Maximum architecture overlap,exclude RootMem additions,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,exclude RootMem additions,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,exclude RootMem additions,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,exclude RootMem additions,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,exclude RootMem additions,T-Mem,A-Mem,2,1,2,0.9375,True,12,3
+Maximum architecture overlap,exclude RootMem additions,TACITREE,A-Mem,2,1,2,0.4375,True,12,8
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,A-Mem,A-Mem,6,4,2,0.276389,True,4,3
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,EverMemOS,A-Mem,1,1,1,0.8,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,Generative Agents,Generative Agents,2,1,1,0.5,False,0,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,LangMem,A-Mem,2,1,1,0.75,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,LightMem,A-Mem,2,2,1,0.583333,True,4,2
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MEM1,MEM1,2,1,1,0.0,False,0,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MRAgent,A-Mem,2,1,1,1.0,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,Mem0,A-Mem,4,2,2,0.25625,True,4,4
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemAgent,MEM1,2,1,1,1.0,False,0,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemGPT,Generative Agents,2,1,1,0.666667,False,0,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemGuard,A-Mem,1,1,1,1.0,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemOS,A-Mem,2,2,2,0.8,True,4,1
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemTree,A-Mem,1,1,1,0.0,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemoryBank,Generative Agents,2,1,1,0.833333,False,0,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,MemoryOS,A-Mem,2,1,1,0.0,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,SCMemory,Generative Agents,2,1,1,0.0,False,0,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,T-Mem,A-Mem,2,1,2,0.9375,False,4,
+Maximum architecture overlap,exclude RootMem additions; at least 2 types and 2 papers,TACITREE,A-Mem,2,1,2,0.4375,False,4,
+Maximum architecture overlap,ties within 1 pp,A-Mem,A-Mem,6,4,2,0.326389,True,12,9
+Maximum architecture overlap,ties within 1 pp,EverMemOS,A-Mem,2,1,2,0.625,True,12,6
+Maximum architecture overlap,ties within 1 pp,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,ties within 1 pp,LangMem,A-Mem,2,1,1,0.75,True,12,3
+Maximum architecture overlap,ties within 1 pp,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architecture overlap,ties within 1 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Maximum architecture overlap,ties within 1 pp,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,ties within 1 pp,Mem0,A-Mem,4,2,2,0.34375,True,12,8
+Maximum architecture overlap,ties within 1 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Maximum architecture overlap,ties within 1 pp,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,ties within 1 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,ties within 1 pp,MemOS,A-Mem,3,2,2,0.666667,True,12,5
+Maximum architecture overlap,ties within 1 pp,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,ties within 1 pp,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,ties within 1 pp,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,ties within 1 pp,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,ties within 1 pp,T-Mem,A-Mem,2,1,2,0.625,True,12,6
+Maximum architecture overlap,ties within 1 pp,TACITREE,A-Mem,2,1,2,0.25,True,12,10
+Maximum architecture overlap,ties within 3 pp,A-Mem,A-Mem,6,4,2,0.319444,True,12,9
+Maximum architecture overlap,ties within 3 pp,EverMemOS,A-Mem,2,1,2,0.625,True,12,5
+Maximum architecture overlap,ties within 3 pp,Generative Agents,Generative Agents,2,1,1,0.666667,True,4,1
+Maximum architecture overlap,ties within 3 pp,LangMem,A-Mem,2,1,1,0.75,True,12,3
+Maximum architecture overlap,ties within 3 pp,LightMem,A-Mem,3,2,2,0.722222,True,12,4
+Maximum architecture overlap,ties within 3 pp,MEM1,MEM1,2,1,1,0.25,True,2,2
+Maximum architecture overlap,ties within 3 pp,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,ties within 3 pp,Mem0,A-Mem,4,2,2,0.364583,True,12,8
+Maximum architecture overlap,ties within 3 pp,MemAgent,MEM1,2,1,1,0.75,True,2,1
+Maximum architecture overlap,ties within 3 pp,MemGPT,Generative Agents,2,1,1,0.666667,True,4,1
+Maximum architecture overlap,ties within 3 pp,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,ties within 3 pp,MemOS,A-Mem,3,2,2,0.611111,True,12,7
+Maximum architecture overlap,ties within 3 pp,MemTree,A-Mem,1,1,1,0.0,True,12,12
+Maximum architecture overlap,ties within 3 pp,MemoryBank,Generative Agents,2,1,1,0.666667,True,4,1
+Maximum architecture overlap,ties within 3 pp,MemoryOS,A-Mem,2,1,1,0.0625,True,12,11
+Maximum architecture overlap,ties within 3 pp,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,ties within 3 pp,T-Mem,A-Mem,2,1,2,0.625,True,12,5
+Maximum architecture overlap,ties within 3 pp,TACITREE,A-Mem,2,1,2,0.25,True,12,10
+Maximum architecture overlap,omit benchmark: IMLogic,A-Mem,A-Mem,4,3,2,0.333333,True,9,6
+Maximum architecture overlap,omit benchmark: IMLogic,EverMemOS,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: IMLogic,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit benchmark: IMLogic,LangMem,A-Mem,2,1,1,0.75,True,9,4
+Maximum architecture overlap,omit benchmark: IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,5
+Maximum architecture overlap,omit benchmark: IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit benchmark: IMLogic,MRAgent,A-Mem,2,1,1,1.0,True,9,1
+Maximum architecture overlap,omit benchmark: IMLogic,Mem0,A-Mem,2,1,1,0.25,True,9,7
+Maximum architecture overlap,omit benchmark: IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit benchmark: IMLogic,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit benchmark: IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit benchmark: IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit benchmark: IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Maximum architecture overlap,omit benchmark: IMLogic,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit benchmark: IMLogic,MemoryOS,A-Mem,2,1,1,0.0,True,9,8
+Maximum architecture overlap,omit benchmark: IMLogic,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit benchmark: IMLogic,T-Mem,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: IMLogic,TACITREE,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,7,7
+Maximum architecture overlap,omit benchmark: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,7,3
+Maximum architecture overlap,omit benchmark: LoCoMo,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit benchmark: LoCoMo,LangMem,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,7,2
+Maximum architecture overlap,omit benchmark: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit benchmark: LoCoMo,MRAgent,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: LoCoMo,Mem0,A-Mem,2,1,2,0.208333,True,7,6
+Maximum architecture overlap,omit benchmark: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit benchmark: LoCoMo,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit benchmark: LoCoMo,MemGuard,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: LoCoMo,MemOS,A-Mem,2,1,2,0.5,True,7,4
+Maximum architecture overlap,omit benchmark: LoCoMo,MemTree,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: LoCoMo,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit benchmark: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: LoCoMo,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit benchmark: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,7,1
+Maximum architecture overlap,omit benchmark: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,7,5
+Maximum architecture overlap,omit benchmark: Mem-α validation set,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,omit benchmark: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,omit benchmark: Mem-α validation set,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit benchmark: Mem-α validation set,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,omit benchmark: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,omit benchmark: Mem-α validation set,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit benchmark: Mem-α validation set,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,omit benchmark: Mem-α validation set,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit benchmark: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,omit benchmark: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,omit benchmark: MemBench,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,omit benchmark: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,omit benchmark: MemBench,Generative Agents,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: MemBench,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,omit benchmark: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,omit benchmark: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit benchmark: MemBench,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,omit benchmark: MemBench,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,omit benchmark: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit benchmark: MemBench,MemGPT,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,omit benchmark: MemBench,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,omit benchmark: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,omit benchmark: MemBench,MemoryBank,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: MemBench,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,omit benchmark: MemBench,SCMemory,,0,0,0,,False,0,
+Maximum architecture overlap,omit benchmark: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,omit benchmark: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,omit paper: agent_native_memory,A-Mem,A-Mem,5,3,2,0.25,True,11,9
+Maximum architecture overlap,omit paper: agent_native_memory,EverMemOS,A-Mem,2,1,2,0.583333,True,11,6
+Maximum architecture overlap,omit paper: agent_native_memory,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit paper: agent_native_memory,LangMem,A-Mem,2,1,1,0.75,True,11,4
+Maximum architecture overlap,omit paper: agent_native_memory,LightMem,A-Mem,2,1,2,0.75,True,11,4
+Maximum architecture overlap,omit paper: agent_native_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit paper: agent_native_memory,MRAgent,A-Mem,2,1,1,1.0,True,11,1
+Maximum architecture overlap,omit paper: agent_native_memory,Mem0,A-Mem,4,2,2,0.229167,True,11,10
+Maximum architecture overlap,omit paper: agent_native_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit paper: agent_native_memory,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit paper: agent_native_memory,MemGuard,A-Mem,1,1,1,1.0,True,11,1
+Maximum architecture overlap,omit paper: agent_native_memory,MemOS,A-Mem,2,1,2,0.5,True,11,7
+Maximum architecture overlap,omit paper: agent_native_memory,MemTree,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: agent_native_memory,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit paper: agent_native_memory,MemoryOS,A-Mem,2,1,1,0.0,True,11,11
+Maximum architecture overlap,omit paper: agent_native_memory,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit paper: agent_native_memory,T-Mem,A-Mem,2,1,2,0.875,True,11,3
+Maximum architecture overlap,omit paper: agent_native_memory,TACITREE,A-Mem,2,1,2,0.458333,True,11,8
+Maximum architecture overlap,omit paper: membench,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,omit paper: membench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,omit paper: membench,Generative Agents,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: membench,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,omit paper: membench,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,omit paper: membench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit paper: membench,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,omit paper: membench,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,omit paper: membench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit paper: membench,MemGPT,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: membench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,omit paper: membench,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,omit paper: membench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,omit paper: membench,MemoryBank,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: membench,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,omit paper: membench,SCMemory,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: membench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,omit paper: membench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,omit paper: memguard,A-Mem,A-Mem,5,3,2,0.316667,True,11,8
+Maximum architecture overlap,omit paper: memguard,EverMemOS,A-Mem,2,1,2,0.583333,True,11,6
+Maximum architecture overlap,omit paper: memguard,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit paper: memguard,LangMem,A-Mem,2,1,1,0.75,True,11,3
+Maximum architecture overlap,omit paper: memguard,LightMem,A-Mem,3,2,2,0.722222,True,11,4
+Maximum architecture overlap,omit paper: memguard,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit paper: memguard,MRAgent,A-Mem,2,1,1,1.0,True,11,1
+Maximum architecture overlap,omit paper: memguard,Mem0,A-Mem,4,2,2,0.229167,True,11,9
+Maximum architecture overlap,omit paper: memguard,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit paper: memguard,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit paper: memguard,MemGuard,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: memguard,MemOS,A-Mem,3,2,2,0.666667,True,11,5
+Maximum architecture overlap,omit paper: memguard,MemTree,A-Mem,1,1,1,0.0,True,11,10
+Maximum architecture overlap,omit paper: memguard,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit paper: memguard,MemoryOS,A-Mem,2,1,1,0.0,True,11,10
+Maximum architecture overlap,omit paper: memguard,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit paper: memguard,T-Mem,A-Mem,2,1,2,0.875,True,11,2
+Maximum architecture overlap,omit paper: memguard,TACITREE,A-Mem,2,1,2,0.458333,True,11,7
+Maximum architecture overlap,omit paper: mragent,A-Mem,A-Mem,4,3,2,0.145833,True,9,8
+Maximum architecture overlap,omit paper: mragent,EverMemOS,A-Mem,2,1,2,0.583333,True,9,5
+Maximum architecture overlap,omit paper: mragent,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit paper: mragent,LangMem,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: mragent,LightMem,A-Mem,3,2,2,0.722222,True,9,3
+Maximum architecture overlap,omit paper: mragent,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit paper: mragent,MRAgent,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: mragent,Mem0,A-Mem,2,1,2,0.208333,True,9,7
+Maximum architecture overlap,omit paper: mragent,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit paper: mragent,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit paper: mragent,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit paper: mragent,MemOS,A-Mem,3,2,2,0.666667,True,9,4
+Maximum architecture overlap,omit paper: mragent,MemTree,A-Mem,1,1,1,0.0,True,9,9
+Maximum architecture overlap,omit paper: mragent,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit paper: mragent,MemoryOS,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: mragent,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit paper: mragent,T-Mem,A-Mem,2,1,2,0.875,True,9,2
+Maximum architecture overlap,omit paper: mragent,TACITREE,A-Mem,2,1,2,0.458333,True,9,6
+Maximum architecture overlap,omit paper: root_memory,A-Mem,A-Mem,4,3,2,0.333333,True,9,6
+Maximum architecture overlap,omit paper: root_memory,EverMemOS,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: root_memory,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit paper: root_memory,LangMem,A-Mem,2,1,1,0.75,True,9,4
+Maximum architecture overlap,omit paper: root_memory,LightMem,A-Mem,1,1,1,0.666667,True,9,5
+Maximum architecture overlap,omit paper: root_memory,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit paper: root_memory,MRAgent,A-Mem,2,1,1,1.0,True,9,1
+Maximum architecture overlap,omit paper: root_memory,Mem0,A-Mem,2,1,1,0.25,True,9,7
+Maximum architecture overlap,omit paper: root_memory,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit paper: root_memory,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit paper: root_memory,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit paper: root_memory,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit paper: root_memory,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Maximum architecture overlap,omit paper: root_memory,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit paper: root_memory,MemoryOS,A-Mem,2,1,1,0.0,True,9,8
+Maximum architecture overlap,omit paper: root_memory,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit paper: root_memory,T-Mem,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: root_memory,TACITREE,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: trustmem,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,omit paper: trustmem,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,omit paper: trustmem,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit paper: trustmem,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,omit paper: trustmem,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,omit paper: trustmem,MEM1,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: trustmem,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,omit paper: trustmem,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,omit paper: trustmem,MemAgent,,0,0,0,,False,0,
+Maximum architecture overlap,omit paper: trustmem,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit paper: trustmem,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,omit paper: trustmem,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,omit paper: trustmem,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,omit paper: trustmem,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit paper: trustmem,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,omit paper: trustmem,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit paper: trustmem,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,omit paper: trustmem,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,A-Mem,A-Mem,4,3,2,0.333333,True,9,6
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,EverMemOS,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,LangMem,A-Mem,2,1,1,0.75,True,9,4
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,LightMem,A-Mem,1,1,1,0.666667,True,9,5
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MRAgent,A-Mem,2,1,1,1.0,True,9,1
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,Mem0,A-Mem,2,1,1,0.25,True,9,7
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemGuard,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemOS,A-Mem,1,1,1,1.0,True,9,1
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemTree,A-Mem,1,1,1,0.0,True,9,8
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,MemoryOS,A-Mem,2,1,1,0.0,True,9,8
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,T-Mem,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: HaluMem / IMLogic,TACITREE,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: LoCoMo,A-Mem,A-Mem,2,1,2,0.125,True,7,7
+Maximum architecture overlap,omit cohort: LoCoMo,EverMemOS,A-Mem,2,1,2,0.583333,True,7,3
+Maximum architecture overlap,omit cohort: LoCoMo,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit cohort: LoCoMo,LangMem,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: LoCoMo,LightMem,A-Mem,2,1,2,0.75,True,7,2
+Maximum architecture overlap,omit cohort: LoCoMo,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit cohort: LoCoMo,MRAgent,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: LoCoMo,Mem0,A-Mem,2,1,2,0.208333,True,7,6
+Maximum architecture overlap,omit cohort: LoCoMo,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit cohort: LoCoMo,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit cohort: LoCoMo,MemGuard,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: LoCoMo,MemOS,A-Mem,2,1,2,0.5,True,7,4
+Maximum architecture overlap,omit cohort: LoCoMo,MemTree,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: LoCoMo,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit cohort: LoCoMo,MemoryOS,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: LoCoMo,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit cohort: LoCoMo,T-Mem,A-Mem,2,1,2,0.875,True,7,1
+Maximum architecture overlap,omit cohort: LoCoMo,TACITREE,A-Mem,2,1,2,0.458333,True,7,5
+Maximum architecture overlap,omit cohort: Mem-α validation set,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,omit cohort: Mem-α validation set,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,omit cohort: Mem-α validation set,Generative Agents,Generative Agents,2,1,1,0.5,True,4,3
+Maximum architecture overlap,omit cohort: Mem-α validation set,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,omit cohort: Mem-α validation set,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,omit cohort: Mem-α validation set,MEM1,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: Mem-α validation set,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,omit cohort: Mem-α validation set,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemAgent,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemGPT,Generative Agents,2,1,1,0.666667,True,4,2
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemoryBank,Generative Agents,2,1,1,0.833333,True,4,1
+Maximum architecture overlap,omit cohort: Mem-α validation set,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,omit cohort: Mem-α validation set,SCMemory,Generative Agents,2,1,1,0.0,True,4,4
+Maximum architecture overlap,omit cohort: Mem-α validation set,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,omit cohort: Mem-α validation set,TACITREE,A-Mem,2,1,2,0.458333,True,12,8
+Maximum architecture overlap,omit cohort: MemBench,A-Mem,A-Mem,6,4,2,0.263889,True,12,9
+Maximum architecture overlap,omit cohort: MemBench,EverMemOS,A-Mem,2,1,2,0.583333,True,12,7
+Maximum architecture overlap,omit cohort: MemBench,Generative Agents,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: MemBench,LangMem,A-Mem,2,1,1,0.75,True,12,4
+Maximum architecture overlap,omit cohort: MemBench,LightMem,A-Mem,3,2,2,0.722222,True,12,5
+Maximum architecture overlap,omit cohort: MemBench,MEM1,MEM1,2,1,1,0.0,True,2,2
+Maximum architecture overlap,omit cohort: MemBench,MRAgent,A-Mem,2,1,1,1.0,True,12,1
+Maximum architecture overlap,omit cohort: MemBench,Mem0,A-Mem,4,2,2,0.229167,True,12,10
+Maximum architecture overlap,omit cohort: MemBench,MemAgent,MEM1,2,1,1,1.0,True,2,1
+Maximum architecture overlap,omit cohort: MemBench,MemGPT,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: MemBench,MemGuard,A-Mem,1,1,1,1.0,True,12,1
+Maximum architecture overlap,omit cohort: MemBench,MemOS,A-Mem,3,2,2,0.666667,True,12,6
+Maximum architecture overlap,omit cohort: MemBench,MemTree,A-Mem,1,1,1,0.0,True,12,11
+Maximum architecture overlap,omit cohort: MemBench,MemoryBank,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: MemBench,MemoryOS,A-Mem,2,1,1,0.0,True,12,11
+Maximum architecture overlap,omit cohort: MemBench,SCMemory,,0,0,0,,False,0,
+Maximum architecture overlap,omit cohort: MemBench,T-Mem,A-Mem,2,1,2,0.875,True,12,3
+Maximum architecture overlap,omit cohort: MemBench,TACITREE,A-Mem,2,1,2,0.458333,True,12,8

@@ -1,0 +1,442 @@
+strategy,a,b,threshold_pp,relation,wins_a,wins_b,ties,common_types,gaps_a_minus_b_pp,paper_count,cohort_count,a_configurations,b_configurations
+Citation-based,A-Mem,LangMem,0,trade-off,1,2,0,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Citation-based,A-Mem,LangMem,1,B dominates,0,2,1,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Citation-based,A-Mem,LangMem,3,B dominates,0,2,1,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Citation-based,A-Mem,MRAgent,0,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Citation-based,A-Mem,MRAgent,1,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Citation-based,A-Mem,MRAgent,3,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Citation-based,A-Mem,Mem0,0,trade-off,2,1,0,L01 | L02 | L03,0.64 | -4.21 | 1.90,1,1,A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0
+Citation-based,A-Mem,Mem0,1,trade-off,1,1,1,L01 | L02 | L03,0.64 | -4.21 | 1.90,1,1,A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0
+Citation-based,A-Mem,Mem0,3,B dominates,0,1,2,L01 | L02 | L03,0.64 | -4.21 | 1.90,1,1,A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0
+Citation-based,A-Mem,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Citation-based,A-Mem,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Citation-based,A-Mem,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Citation-based,Generative Agents,MemGPT,0,B dominates,0,2,0,L04 | L05,-10.000 | -5.900,1,1,Generative Agents | Generative Agents,MemGPT | MemGPT
+Citation-based,Generative Agents,MemGPT,1,B dominates,0,2,0,L04 | L05,-10.000 | -5.900,1,1,Generative Agents | Generative Agents,MemGPT | MemGPT
+Citation-based,Generative Agents,MemGPT,3,B dominates,0,2,0,L04 | L05,-10.000 | -5.900,1,1,Generative Agents | Generative Agents,MemGPT | MemGPT
+Citation-based,Generative Agents,MemoryBank,0,trade-off,1,1,0,L04 | L05,-2.500 | 11.600,1,1,Generative Agents | Generative Agents,MemoryBank | MemoryBank
+Citation-based,Generative Agents,MemoryBank,1,trade-off,1,1,0,L04 | L05,-2.500 | 11.600,1,1,Generative Agents | Generative Agents,MemoryBank | MemoryBank
+Citation-based,Generative Agents,MemoryBank,3,A dominates,1,0,1,L04 | L05,-2.500 | 11.600,1,1,Generative Agents | Generative Agents,MemoryBank | MemoryBank
+Citation-based,Generative Agents,SCMemory,0,A dominates,2,0,0,L04 | L05,5.000 | 11.800,1,1,Generative Agents | Generative Agents,SCMemory | SCMemory
+Citation-based,Generative Agents,SCMemory,1,A dominates,2,0,0,L04 | L05,5.000 | 11.800,1,1,Generative Agents | Generative Agents,SCMemory | SCMemory
+Citation-based,Generative Agents,SCMemory,3,A dominates,2,0,0,L04 | L05,5.000 | 11.800,1,1,Generative Agents | Generative Agents,SCMemory | SCMemory
+Citation-based,LangMem,MRAgent,0,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Citation-based,LangMem,MRAgent,1,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Citation-based,LangMem,MRAgent,3,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Citation-based,LangMem,Mem0,0,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Citation-based,LangMem,Mem0,1,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Citation-based,LangMem,Mem0,3,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Citation-based,LangMem,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Citation-based,LangMem,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Citation-based,LangMem,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Citation-based,MEM1,MemAgent,0,B dominates,0,2,0,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Citation-based,MEM1,MemAgent,1,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Citation-based,MEM1,MemAgent,3,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Citation-based,MRAgent,Mem0,0,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Citation-based,MRAgent,Mem0,1,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Citation-based,MRAgent,Mem0,3,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Citation-based,MRAgent,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Citation-based,MRAgent,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Citation-based,MRAgent,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Citation-based,Mem0,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Citation-based,Mem0,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Citation-based,Mem0,MemoryOS,3,A dominates,2,0,1,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Citation-based,MemGPT,MemoryBank,0,A dominates,2,0,0,L04 | L05,7.500 | 17.500,1,1,MemGPT | MemGPT,MemoryBank | MemoryBank
+Citation-based,MemGPT,MemoryBank,1,A dominates,2,0,0,L04 | L05,7.500 | 17.500,1,1,MemGPT | MemGPT,MemoryBank | MemoryBank
+Citation-based,MemGPT,MemoryBank,3,A dominates,2,0,0,L04 | L05,7.500 | 17.500,1,1,MemGPT | MemGPT,MemoryBank | MemoryBank
+Citation-based,MemGPT,SCMemory,0,A dominates,2,0,0,L04 | L05,15.000 | 17.700,1,1,MemGPT | MemGPT,SCMemory | SCMemory
+Citation-based,MemGPT,SCMemory,1,A dominates,2,0,0,L04 | L05,15.000 | 17.700,1,1,MemGPT | MemGPT,SCMemory | SCMemory
+Citation-based,MemGPT,SCMemory,3,A dominates,2,0,0,L04 | L05,15.000 | 17.700,1,1,MemGPT | MemGPT,SCMemory | SCMemory
+Citation-based,MemoryBank,SCMemory,0,A dominates,2,0,0,L04 | L05,7.500 | 0.200,1,1,MemoryBank | MemoryBank,SCMemory | SCMemory
+Citation-based,MemoryBank,SCMemory,1,A dominates,1,0,1,L04 | L05,7.500 | 0.200,1,1,MemoryBank | MemoryBank,SCMemory | SCMemory
+Citation-based,MemoryBank,SCMemory,3,A dominates,1,0,1,L04 | L05,7.500 | 0.200,1,1,MemoryBank | MemoryBank,SCMemory | SCMemory
+Maximum architectures,A-Mem,EverMemOS,0,B dominates,0,2,0,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Maximum architectures,A-Mem,EverMemOS,1,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Maximum architectures,A-Mem,EverMemOS,3,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Maximum architectures,A-Mem,LangMem,0,trade-off,1,2,0,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Maximum architectures,A-Mem,LangMem,1,B dominates,0,2,1,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Maximum architectures,A-Mem,LangMem,3,B dominates,0,2,1,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Maximum architectures,A-Mem,LightMem,0,B dominates,0,3,0,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Maximum architectures,A-Mem,LightMem,1,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Maximum architectures,A-Mem,LightMem,3,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Maximum architectures,A-Mem,MRAgent,0,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Maximum architectures,A-Mem,MRAgent,1,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Maximum architectures,A-Mem,MRAgent,3,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Maximum architectures,A-Mem,Mem0,0,trade-off,2,2,1,L01 | L02 | L03 | L05 | E02,0.64 | -4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0 | Mem0
+Maximum architectures,A-Mem,Mem0,1,trade-off,1,1,3,L01 | L02 | L03 | L05 | E02,0.64 | -4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0 | Mem0
+Maximum architectures,A-Mem,Mem0,3,B dominates,0,1,4,L01 | L02 | L03 | L05 | E02,0.64 | -4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0 | Mem0
+Maximum architectures,A-Mem,MemOS,0,B dominates,0,3,0,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Maximum architectures,A-Mem,MemOS,1,B dominates,0,2,1,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Maximum architectures,A-Mem,MemOS,3,B dominates,0,1,2,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Maximum architectures,A-Mem,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,A-Mem,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,A-Mem,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,A-Mem,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Maximum architectures,A-Mem,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Maximum architectures,A-Mem,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Maximum architectures,A-Mem,TACITREE,0,trade-off,1,1,0,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Maximum architectures,A-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Maximum architectures,A-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Maximum architectures,EverMemOS,LightMem,0,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Maximum architectures,EverMemOS,LightMem,1,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Maximum architectures,EverMemOS,LightMem,3,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Maximum architectures,EverMemOS,Mem0,0,A dominates,2,0,0,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Maximum architectures,EverMemOS,Mem0,1,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Maximum architectures,EverMemOS,Mem0,3,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Maximum architectures,EverMemOS,MemOS,0,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Maximum architectures,EverMemOS,MemOS,1,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Maximum architectures,EverMemOS,MemOS,3,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Maximum architectures,EverMemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Maximum architectures,EverMemOS,T-Mem,1,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Maximum architectures,EverMemOS,T-Mem,3,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Maximum architectures,EverMemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Maximum architectures,EverMemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Maximum architectures,EverMemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Maximum architectures,LangMem,MRAgent,0,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Maximum architectures,LangMem,MRAgent,1,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Maximum architectures,LangMem,MRAgent,3,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Maximum architectures,LangMem,Mem0,0,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Maximum architectures,LangMem,Mem0,1,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Maximum architectures,LangMem,Mem0,3,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Maximum architectures,LangMem,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,LangMem,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,LangMem,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,LightMem,Mem0,0,A dominates,2,0,0,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Maximum architectures,LightMem,Mem0,1,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Maximum architectures,LightMem,Mem0,3,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Maximum architectures,LightMem,MemOS,0,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Maximum architectures,LightMem,MemOS,1,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Maximum architectures,LightMem,MemOS,3,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Maximum architectures,LightMem,T-Mem,0,trade-off,1,1,0,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Maximum architectures,LightMem,T-Mem,1,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Maximum architectures,LightMem,T-Mem,3,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Maximum architectures,LightMem,TACITREE,0,trade-off,1,1,0,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Maximum architectures,LightMem,TACITREE,1,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Maximum architectures,LightMem,TACITREE,3,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Maximum architectures,MEM1,MemAgent,0,B dominates,0,2,0,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Maximum architectures,MEM1,MemAgent,1,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Maximum architectures,MEM1,MemAgent,3,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Maximum architectures,MRAgent,Mem0,0,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Maximum architectures,MRAgent,Mem0,1,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Maximum architectures,MRAgent,Mem0,3,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Maximum architectures,MRAgent,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,MRAgent,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,MRAgent,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,Mem0,MemOS,0,B dominates,0,2,0,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Maximum architectures,Mem0,MemOS,1,B dominates,0,1,1,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Maximum architectures,Mem0,MemOS,3,all within threshold,0,0,2,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Maximum architectures,Mem0,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,Mem0,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,Mem0,MemoryOS,3,A dominates,2,0,1,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Maximum architectures,Mem0,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Maximum architectures,Mem0,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Maximum architectures,Mem0,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Maximum architectures,Mem0,TACITREE,0,trade-off,1,1,0,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Maximum architectures,Mem0,TACITREE,1,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Maximum architectures,Mem0,TACITREE,3,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Maximum architectures,MemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Maximum architectures,MemOS,T-Mem,1,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Maximum architectures,MemOS,T-Mem,3,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Maximum architectures,MemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Maximum architectures,MemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Maximum architectures,MemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Maximum architectures,T-Mem,TACITREE,0,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Maximum architectures,T-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Maximum architectures,T-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+MemOS inclusion,A-Mem,EverMemOS,0,B dominates,0,2,0,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+MemOS inclusion,A-Mem,EverMemOS,1,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+MemOS inclusion,A-Mem,EverMemOS,3,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+MemOS inclusion,A-Mem,LangMem,0,trade-off,1,1,0,L02 | L03,0.75 | -25.20,1,1,A-Mem | A-Mem,LangMem | LangMem
+MemOS inclusion,A-Mem,LangMem,1,B dominates,0,1,1,L02 | L03,0.75 | -25.20,1,1,A-Mem | A-Mem,LangMem | LangMem
+MemOS inclusion,A-Mem,LangMem,3,B dominates,0,1,1,L02 | L03,0.75 | -25.20,1,1,A-Mem | A-Mem,LangMem | LangMem
+MemOS inclusion,A-Mem,LightMem,0,B dominates,0,3,0,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+MemOS inclusion,A-Mem,LightMem,1,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+MemOS inclusion,A-Mem,LightMem,3,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+MemOS inclusion,A-Mem,MRAgent,0,B dominates,0,2,0,L02 | L03,-18.52 | -29.86,1,1,A-Mem | A-Mem,MRAgent | MRAgent
+MemOS inclusion,A-Mem,MRAgent,1,B dominates,0,2,0,L02 | L03,-18.52 | -29.86,1,1,A-Mem | A-Mem,MRAgent | MRAgent
+MemOS inclusion,A-Mem,MRAgent,3,B dominates,0,2,0,L02 | L03,-18.52 | -29.86,1,1,A-Mem | A-Mem,MRAgent | MRAgent
+MemOS inclusion,A-Mem,Mem0,0,trade-off,1,2,1,L02 | L03 | L05 | E02,-4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0
+MemOS inclusion,A-Mem,Mem0,1,trade-off,1,1,2,L02 | L03 | L05 | E02,-4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0
+MemOS inclusion,A-Mem,Mem0,3,B dominates,0,1,3,L02 | L03 | L05 | E02,-4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0
+MemOS inclusion,A-Mem,MemOS,0,B dominates,0,3,0,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+MemOS inclusion,A-Mem,MemOS,1,B dominates,0,2,1,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+MemOS inclusion,A-Mem,MemOS,3,B dominates,0,1,2,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+MemOS inclusion,A-Mem,MemoryOS,0,A dominates,2,0,0,L02 | L03,10.68 | 4.39,1,1,A-Mem | A-Mem,MemoryOS | MemoryOS
+MemOS inclusion,A-Mem,MemoryOS,1,A dominates,2,0,0,L02 | L03,10.68 | 4.39,1,1,A-Mem | A-Mem,MemoryOS | MemoryOS
+MemOS inclusion,A-Mem,MemoryOS,3,A dominates,2,0,0,L02 | L03,10.68 | 4.39,1,1,A-Mem | A-Mem,MemoryOS | MemoryOS
+MemOS inclusion,A-Mem,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+MemOS inclusion,A-Mem,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+MemOS inclusion,A-Mem,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+MemOS inclusion,A-Mem,TACITREE,0,trade-off,1,1,0,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+MemOS inclusion,A-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+MemOS inclusion,A-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+MemOS inclusion,EverMemOS,LightMem,0,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+MemOS inclusion,EverMemOS,LightMem,1,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+MemOS inclusion,EverMemOS,LightMem,3,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+MemOS inclusion,EverMemOS,Mem0,0,A dominates,2,0,0,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+MemOS inclusion,EverMemOS,Mem0,1,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+MemOS inclusion,EverMemOS,Mem0,3,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+MemOS inclusion,EverMemOS,MemOS,0,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+MemOS inclusion,EverMemOS,MemOS,1,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+MemOS inclusion,EverMemOS,MemOS,3,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+MemOS inclusion,EverMemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+MemOS inclusion,EverMemOS,T-Mem,1,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+MemOS inclusion,EverMemOS,T-Mem,3,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+MemOS inclusion,EverMemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+MemOS inclusion,EverMemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+MemOS inclusion,EverMemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+MemOS inclusion,LangMem,MRAgent,0,B dominates,0,2,0,L02 | L03,-19.27 | -4.66,1,1,LangMem | LangMem,MRAgent | MRAgent
+MemOS inclusion,LangMem,MRAgent,1,B dominates,0,2,0,L02 | L03,-19.27 | -4.66,1,1,LangMem | LangMem,MRAgent | MRAgent
+MemOS inclusion,LangMem,MRAgent,3,B dominates,0,2,0,L02 | L03,-19.27 | -4.66,1,1,LangMem | LangMem,MRAgent | MRAgent
+MemOS inclusion,LangMem,Mem0,0,trade-off,1,1,0,L02 | L03,-4.96 | 27.10,1,1,LangMem | LangMem,Mem0 | Mem0
+MemOS inclusion,LangMem,Mem0,1,trade-off,1,1,0,L02 | L03,-4.96 | 27.10,1,1,LangMem | LangMem,Mem0 | Mem0
+MemOS inclusion,LangMem,Mem0,3,trade-off,1,1,0,L02 | L03,-4.96 | 27.10,1,1,LangMem | LangMem,Mem0 | Mem0
+MemOS inclusion,LangMem,MemoryOS,0,A dominates,2,0,0,L02 | L03,9.93 | 29.59,1,1,LangMem | LangMem,MemoryOS | MemoryOS
+MemOS inclusion,LangMem,MemoryOS,1,A dominates,2,0,0,L02 | L03,9.93 | 29.59,1,1,LangMem | LangMem,MemoryOS | MemoryOS
+MemOS inclusion,LangMem,MemoryOS,3,A dominates,2,0,0,L02 | L03,9.93 | 29.59,1,1,LangMem | LangMem,MemoryOS | MemoryOS
+MemOS inclusion,LightMem,Mem0,0,A dominates,2,0,0,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+MemOS inclusion,LightMem,Mem0,1,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+MemOS inclusion,LightMem,Mem0,3,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+MemOS inclusion,LightMem,MemOS,0,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+MemOS inclusion,LightMem,MemOS,1,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+MemOS inclusion,LightMem,MemOS,3,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+MemOS inclusion,LightMem,T-Mem,0,trade-off,1,1,0,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+MemOS inclusion,LightMem,T-Mem,1,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+MemOS inclusion,LightMem,T-Mem,3,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+MemOS inclusion,LightMem,TACITREE,0,trade-off,1,1,0,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+MemOS inclusion,LightMem,TACITREE,1,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+MemOS inclusion,LightMem,TACITREE,3,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+MemOS inclusion,MEM1,MemAgent,0,B dominates,0,2,0,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+MemOS inclusion,MEM1,MemAgent,1,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+MemOS inclusion,MEM1,MemAgent,3,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+MemOS inclusion,MRAgent,Mem0,0,A dominates,2,0,0,L02 | L03,14.31 | 31.76,1,1,MRAgent | MRAgent,Mem0 | Mem0
+MemOS inclusion,MRAgent,Mem0,1,A dominates,2,0,0,L02 | L03,14.31 | 31.76,1,1,MRAgent | MRAgent,Mem0 | Mem0
+MemOS inclusion,MRAgent,Mem0,3,A dominates,2,0,0,L02 | L03,14.31 | 31.76,1,1,MRAgent | MRAgent,Mem0 | Mem0
+MemOS inclusion,MRAgent,MemoryOS,0,A dominates,2,0,0,L02 | L03,29.20 | 34.25,1,1,MRAgent | MRAgent,MemoryOS | MemoryOS
+MemOS inclusion,MRAgent,MemoryOS,1,A dominates,2,0,0,L02 | L03,29.20 | 34.25,1,1,MRAgent | MRAgent,MemoryOS | MemoryOS
+MemOS inclusion,MRAgent,MemoryOS,3,A dominates,2,0,0,L02 | L03,29.20 | 34.25,1,1,MRAgent | MRAgent,MemoryOS | MemoryOS
+MemOS inclusion,Mem0,MemOS,0,B dominates,0,3,0,L01 | L05 | E02,-10.22 | -1.26 | -0.09,2,1,Mem0 | Mem0 | Mem0,MemOS | MemOS | MemOS + RootMem
+MemOS inclusion,Mem0,MemOS,1,B dominates,0,2,1,L01 | L05 | E02,-10.22 | -1.26 | -0.09,2,1,Mem0 | Mem0 | Mem0,MemOS | MemOS | MemOS + RootMem
+MemOS inclusion,Mem0,MemOS,3,B dominates,0,1,2,L01 | L05 | E02,-10.22 | -1.26 | -0.09,2,1,Mem0 | Mem0 | Mem0,MemOS | MemOS | MemOS + RootMem
+MemOS inclusion,Mem0,MemoryOS,0,A dominates,2,0,0,L02 | L03,14.89 | 2.49,1,1,Mem0 | Mem0,MemoryOS | MemoryOS
+MemOS inclusion,Mem0,MemoryOS,1,A dominates,2,0,0,L02 | L03,14.89 | 2.49,1,1,Mem0 | Mem0,MemoryOS | MemoryOS
+MemOS inclusion,Mem0,MemoryOS,3,A dominates,1,0,1,L02 | L03,14.89 | 2.49,1,1,Mem0 | Mem0,MemoryOS | MemoryOS
+MemOS inclusion,Mem0,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+MemOS inclusion,Mem0,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+MemOS inclusion,Mem0,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+MemOS inclusion,Mem0,TACITREE,0,trade-off,1,1,0,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+MemOS inclusion,Mem0,TACITREE,1,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+MemOS inclusion,Mem0,TACITREE,3,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+MemOS inclusion,MemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+MemOS inclusion,MemOS,T-Mem,1,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+MemOS inclusion,MemOS,T-Mem,3,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+MemOS inclusion,MemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+MemOS inclusion,MemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+MemOS inclusion,MemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+MemOS inclusion,T-Mem,TACITREE,0,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+MemOS inclusion,T-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+MemOS inclusion,T-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Minimum benchmarks,A-Mem,EverMemOS,0,B dominates,0,2,0,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Minimum benchmarks,A-Mem,EverMemOS,1,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Minimum benchmarks,A-Mem,EverMemOS,3,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Minimum benchmarks,A-Mem,LangMem,0,trade-off,1,2,0,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Minimum benchmarks,A-Mem,LangMem,1,B dominates,0,2,1,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Minimum benchmarks,A-Mem,LangMem,3,B dominates,0,2,1,L01 | L02 | L03,-8.41 | 0.75 | -25.20,1,1,A-Mem | A-Mem | A-Mem,LangMem | LangMem | LangMem
+Minimum benchmarks,A-Mem,LightMem,0,B dominates,0,3,0,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Minimum benchmarks,A-Mem,LightMem,1,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Minimum benchmarks,A-Mem,LightMem,3,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Minimum benchmarks,A-Mem,MRAgent,0,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Minimum benchmarks,A-Mem,MRAgent,1,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Minimum benchmarks,A-Mem,MRAgent,3,B dominates,0,3,0,L01 | L02 | L03,-16.39 | -18.52 | -29.86,1,1,A-Mem | A-Mem | A-Mem,MRAgent | MRAgent | MRAgent
+Minimum benchmarks,A-Mem,Mem0,0,trade-off,2,2,1,L01 | L02 | L03 | L05 | E02,0.64 | -4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0 | Mem0
+Minimum benchmarks,A-Mem,Mem0,1,trade-off,1,1,3,L01 | L02 | L03 | L05 | E02,0.64 | -4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0 | Mem0
+Minimum benchmarks,A-Mem,Mem0,3,B dominates,0,1,4,L01 | L02 | L03 | L05 | E02,0.64 | -4.21 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0 | Mem0
+Minimum benchmarks,A-Mem,MemOS,0,B dominates,0,3,0,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Minimum benchmarks,A-Mem,MemOS,1,B dominates,0,2,1,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Minimum benchmarks,A-Mem,MemOS,3,B dominates,0,1,2,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Minimum benchmarks,A-Mem,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,A-Mem,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,A-Mem,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,8.22 | 10.68 | 4.39,1,1,A-Mem | A-Mem | A-Mem,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,A-Mem,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Minimum benchmarks,A-Mem,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Minimum benchmarks,A-Mem,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Minimum benchmarks,A-Mem,TACITREE,0,trade-off,1,1,0,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Minimum benchmarks,A-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Minimum benchmarks,A-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Minimum benchmarks,EverMemOS,LightMem,0,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Minimum benchmarks,EverMemOS,LightMem,1,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Minimum benchmarks,EverMemOS,LightMem,3,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Minimum benchmarks,EverMemOS,Mem0,0,A dominates,2,0,0,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Minimum benchmarks,EverMemOS,Mem0,1,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Minimum benchmarks,EverMemOS,Mem0,3,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Minimum benchmarks,EverMemOS,MemOS,0,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Minimum benchmarks,EverMemOS,MemOS,1,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Minimum benchmarks,EverMemOS,MemOS,3,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Minimum benchmarks,EverMemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Minimum benchmarks,EverMemOS,T-Mem,1,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Minimum benchmarks,EverMemOS,T-Mem,3,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Minimum benchmarks,EverMemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Minimum benchmarks,EverMemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Minimum benchmarks,EverMemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Minimum benchmarks,LangMem,MRAgent,0,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Minimum benchmarks,LangMem,MRAgent,1,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Minimum benchmarks,LangMem,MRAgent,3,B dominates,0,3,0,L01 | L02 | L03,-7.98 | -19.27 | -4.66,1,1,LangMem | LangMem | LangMem,MRAgent | MRAgent | MRAgent
+Minimum benchmarks,LangMem,Mem0,0,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Minimum benchmarks,LangMem,Mem0,1,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Minimum benchmarks,LangMem,Mem0,3,trade-off,2,1,0,L01 | L02 | L03,9.05 | -4.96 | 27.10,1,1,LangMem | LangMem | LangMem,Mem0 | Mem0 | Mem0
+Minimum benchmarks,LangMem,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,LangMem,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,LangMem,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,16.63 | 9.93 | 29.59,1,1,LangMem | LangMem | LangMem,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,LightMem,Mem0,0,A dominates,2,0,0,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Minimum benchmarks,LightMem,Mem0,1,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Minimum benchmarks,LightMem,Mem0,3,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Minimum benchmarks,LightMem,MemOS,0,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Minimum benchmarks,LightMem,MemOS,1,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Minimum benchmarks,LightMem,MemOS,3,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Minimum benchmarks,LightMem,T-Mem,0,trade-off,1,1,0,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Minimum benchmarks,LightMem,T-Mem,1,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Minimum benchmarks,LightMem,T-Mem,3,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Minimum benchmarks,LightMem,TACITREE,0,trade-off,1,1,0,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Minimum benchmarks,LightMem,TACITREE,1,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Minimum benchmarks,LightMem,TACITREE,3,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Minimum benchmarks,MEM1,MemAgent,0,B dominates,0,2,0,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Minimum benchmarks,MEM1,MemAgent,1,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Minimum benchmarks,MEM1,MemAgent,3,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Minimum benchmarks,MRAgent,Mem0,0,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Minimum benchmarks,MRAgent,Mem0,1,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Minimum benchmarks,MRAgent,Mem0,3,A dominates,3,0,0,L01 | L02 | L03,17.03 | 14.31 | 31.76,1,1,MRAgent | MRAgent | MRAgent,Mem0 | Mem0 | Mem0
+Minimum benchmarks,MRAgent,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,MRAgent,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,MRAgent,MemoryOS,3,A dominates,3,0,0,L01 | L02 | L03,24.61 | 29.20 | 34.25,1,1,MRAgent | MRAgent | MRAgent,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,Mem0,MemOS,0,B dominates,0,2,0,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Minimum benchmarks,Mem0,MemOS,1,B dominates,0,1,1,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Minimum benchmarks,Mem0,MemOS,3,all within threshold,0,0,2,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Minimum benchmarks,Mem0,MemoryOS,0,A dominates,3,0,0,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,Mem0,MemoryOS,1,A dominates,3,0,0,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,Mem0,MemoryOS,3,A dominates,2,0,1,L01 | L02 | L03,7.58 | 14.89 | 2.49,1,1,Mem0 | Mem0 | Mem0,MemoryOS | MemoryOS | MemoryOS
+Minimum benchmarks,Mem0,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Minimum benchmarks,Mem0,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Minimum benchmarks,Mem0,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Minimum benchmarks,Mem0,TACITREE,0,trade-off,1,1,0,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Minimum benchmarks,Mem0,TACITREE,1,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Minimum benchmarks,Mem0,TACITREE,3,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Minimum benchmarks,MemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Minimum benchmarks,MemOS,T-Mem,1,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Minimum benchmarks,MemOS,T-Mem,3,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Minimum benchmarks,MemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Minimum benchmarks,MemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Minimum benchmarks,MemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Minimum benchmarks,T-Mem,TACITREE,0,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Minimum benchmarks,T-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Minimum benchmarks,T-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Maximum architecture overlap,A-Mem,EverMemOS,0,B dominates,0,2,0,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Maximum architecture overlap,A-Mem,EverMemOS,1,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Maximum architecture overlap,A-Mem,EverMemOS,3,B dominates,0,1,1,L05 | E02,-6.18 | -0.09,1,1,A-Mem | A-Mem,EverMemOS | EverMemOS + RootMem
+Maximum architecture overlap,A-Mem,LangMem,0,B dominates,0,2,0,L01 | L03,-8.41 | -25.20,1,1,A-Mem | A-Mem,LangMem | LangMem
+Maximum architecture overlap,A-Mem,LangMem,1,B dominates,0,2,0,L01 | L03,-8.41 | -25.20,1,1,A-Mem | A-Mem,LangMem | LangMem
+Maximum architecture overlap,A-Mem,LangMem,3,B dominates,0,2,0,L01 | L03,-8.41 | -25.20,1,1,A-Mem | A-Mem,LangMem | LangMem
+Maximum architecture overlap,A-Mem,LightMem,0,B dominates,0,3,0,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Maximum architecture overlap,A-Mem,LightMem,1,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Maximum architecture overlap,A-Mem,LightMem,3,B dominates,0,2,1,L05 | E02 | E03,-12.91 | -0.09 | -7.2,2,2,A-Mem | A-Mem | A-Mem,LightMem + RootMem | LightMem | LightMem
+Maximum architecture overlap,A-Mem,MRAgent,0,B dominates,0,2,0,L01 | L03,-16.39 | -29.86,1,1,A-Mem | A-Mem,MRAgent | MRAgent
+Maximum architecture overlap,A-Mem,MRAgent,1,B dominates,0,2,0,L01 | L03,-16.39 | -29.86,1,1,A-Mem | A-Mem,MRAgent | MRAgent
+Maximum architecture overlap,A-Mem,MRAgent,3,B dominates,0,2,0,L01 | L03,-16.39 | -29.86,1,1,A-Mem | A-Mem,MRAgent | MRAgent
+Maximum architecture overlap,A-Mem,Mem0,0,trade-off,2,1,1,L01 | L03 | L05 | E02,0.64 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0
+Maximum architecture overlap,A-Mem,Mem0,1,A dominates,1,0,3,L01 | L03 | L05 | E02,0.64 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0
+Maximum architecture overlap,A-Mem,Mem0,3,all within threshold,0,0,4,L01 | L03 | L05 | E02,0.64 | 1.90 | -0.86 | 0.00,2,2,A-Mem | A-Mem | A-Mem | A-Mem,Mem0 | Mem0 | Mem0 | Mem0
+Maximum architecture overlap,A-Mem,MemOS,0,B dominates,0,3,0,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Maximum architecture overlap,A-Mem,MemOS,1,B dominates,0,2,1,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Maximum architecture overlap,A-Mem,MemOS,3,B dominates,0,1,2,L05 | E02 | E03,-2.12 | -0.09 | -30.7,2,2,A-Mem | A-Mem | A-Mem,MemOS | MemOS + RootMem | MemOS
+Maximum architecture overlap,A-Mem,MemoryOS,0,A dominates,2,0,0,L01 | L03,8.22 | 4.39,1,1,A-Mem | A-Mem,MemoryOS | MemoryOS
+Maximum architecture overlap,A-Mem,MemoryOS,1,A dominates,2,0,0,L01 | L03,8.22 | 4.39,1,1,A-Mem | A-Mem,MemoryOS | MemoryOS
+Maximum architecture overlap,A-Mem,MemoryOS,3,A dominates,2,0,0,L01 | L03,8.22 | 4.39,1,1,A-Mem | A-Mem,MemoryOS | MemoryOS
+Maximum architecture overlap,A-Mem,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Maximum architecture overlap,A-Mem,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Maximum architecture overlap,A-Mem,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.86 | -0.13,1,1,A-Mem | A-Mem,T-Mem | T-Mem
+Maximum architecture overlap,A-Mem,TACITREE,0,trade-off,1,1,0,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Maximum architecture overlap,A-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Maximum architecture overlap,A-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,6.86 | -0.13,1,1,A-Mem | A-Mem,TACITREE | TACITREE
+Maximum architecture overlap,EverMemOS,LightMem,0,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Maximum architecture overlap,EverMemOS,LightMem,1,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Maximum architecture overlap,EverMemOS,LightMem,3,B dominates,0,1,1,L05 | E02,-6.73 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,LightMem + RootMem | LightMem
+Maximum architecture overlap,EverMemOS,Mem0,0,A dominates,2,0,0,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Maximum architecture overlap,EverMemOS,Mem0,1,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Maximum architecture overlap,EverMemOS,Mem0,3,A dominates,1,0,1,L05 | E02,5.32 | 0.09,1,1,EverMemOS | EverMemOS + RootMem,Mem0 | Mem0
+Maximum architecture overlap,EverMemOS,MemOS,0,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Maximum architecture overlap,EverMemOS,MemOS,1,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Maximum architecture overlap,EverMemOS,MemOS,3,A dominates,1,0,1,L05 | E02,4.06 | 0.00,1,1,EverMemOS | EverMemOS + RootMem,MemOS | MemOS + RootMem
+Maximum architecture overlap,EverMemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Maximum architecture overlap,EverMemOS,T-Mem,1,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Maximum architecture overlap,EverMemOS,T-Mem,3,all within threshold,0,0,2,L05 | E02,-0.68 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,T-Mem | T-Mem
+Maximum architecture overlap,EverMemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Maximum architecture overlap,EverMemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Maximum architecture overlap,EverMemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,13.04 | -0.04,1,1,EverMemOS | EverMemOS + RootMem,TACITREE | TACITREE
+Maximum architecture overlap,Generative Agents,MemGPT,0,trade-off,1,1,0,L02 | L04,5.000 | -10.000,1,1,Generative Agents | Generative Agents,MemGPT | MemGPT
+Maximum architecture overlap,Generative Agents,MemGPT,1,trade-off,1,1,0,L02 | L04,5.000 | -10.000,1,1,Generative Agents | Generative Agents,MemGPT | MemGPT
+Maximum architecture overlap,Generative Agents,MemGPT,3,trade-off,1,1,0,L02 | L04,5.000 | -10.000,1,1,Generative Agents | Generative Agents,MemGPT | MemGPT
+Maximum architecture overlap,Generative Agents,MemoryBank,0,B dominates,0,2,0,L02 | L04,-2.500 | -2.500,1,1,Generative Agents | Generative Agents,MemoryBank | MemoryBank
+Maximum architecture overlap,Generative Agents,MemoryBank,1,B dominates,0,2,0,L02 | L04,-2.500 | -2.500,1,1,Generative Agents | Generative Agents,MemoryBank | MemoryBank
+Maximum architecture overlap,Generative Agents,MemoryBank,3,all within threshold,0,0,2,L02 | L04,-2.500 | -2.500,1,1,Generative Agents | Generative Agents,MemoryBank | MemoryBank
+Maximum architecture overlap,Generative Agents,SCMemory,0,A dominates,2,0,0,L02 | L04,20.000 | 5.000,1,1,Generative Agents | Generative Agents,SCMemory | SCMemory
+Maximum architecture overlap,Generative Agents,SCMemory,1,A dominates,2,0,0,L02 | L04,20.000 | 5.000,1,1,Generative Agents | Generative Agents,SCMemory | SCMemory
+Maximum architecture overlap,Generative Agents,SCMemory,3,A dominates,2,0,0,L02 | L04,20.000 | 5.000,1,1,Generative Agents | Generative Agents,SCMemory | SCMemory
+Maximum architecture overlap,LangMem,MRAgent,0,B dominates,0,2,0,L01 | L03,-7.98 | -4.66,1,1,LangMem | LangMem,MRAgent | MRAgent
+Maximum architecture overlap,LangMem,MRAgent,1,B dominates,0,2,0,L01 | L03,-7.98 | -4.66,1,1,LangMem | LangMem,MRAgent | MRAgent
+Maximum architecture overlap,LangMem,MRAgent,3,B dominates,0,2,0,L01 | L03,-7.98 | -4.66,1,1,LangMem | LangMem,MRAgent | MRAgent
+Maximum architecture overlap,LangMem,Mem0,0,A dominates,2,0,0,L01 | L03,9.05 | 27.10,1,1,LangMem | LangMem,Mem0 | Mem0
+Maximum architecture overlap,LangMem,Mem0,1,A dominates,2,0,0,L01 | L03,9.05 | 27.10,1,1,LangMem | LangMem,Mem0 | Mem0
+Maximum architecture overlap,LangMem,Mem0,3,A dominates,2,0,0,L01 | L03,9.05 | 27.10,1,1,LangMem | LangMem,Mem0 | Mem0
+Maximum architecture overlap,LangMem,MemoryOS,0,A dominates,2,0,0,L01 | L03,16.63 | 29.59,1,1,LangMem | LangMem,MemoryOS | MemoryOS
+Maximum architecture overlap,LangMem,MemoryOS,1,A dominates,2,0,0,L01 | L03,16.63 | 29.59,1,1,LangMem | LangMem,MemoryOS | MemoryOS
+Maximum architecture overlap,LangMem,MemoryOS,3,A dominates,2,0,0,L01 | L03,16.63 | 29.59,1,1,LangMem | LangMem,MemoryOS | MemoryOS
+Maximum architecture overlap,LightMem,Mem0,0,A dominates,2,0,0,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Maximum architecture overlap,LightMem,Mem0,1,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Maximum architecture overlap,LightMem,Mem0,3,A dominates,1,0,1,L05 | E02,12.05 | 0.09,1,1,LightMem + RootMem | LightMem,Mem0 | Mem0
+Maximum architecture overlap,LightMem,MemOS,0,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Maximum architecture overlap,LightMem,MemOS,1,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Maximum architecture overlap,LightMem,MemOS,3,trade-off,1,1,1,L05 | E02 | E03,10.79 | 0.00 | -23.5,2,2,LightMem + RootMem | LightMem | LightMem,MemOS | MemOS + RootMem | MemOS
+Maximum architecture overlap,LightMem,T-Mem,0,trade-off,1,1,0,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Maximum architecture overlap,LightMem,T-Mem,1,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Maximum architecture overlap,LightMem,T-Mem,3,A dominates,1,0,1,L05 | E02,6.05 | -0.04,1,1,LightMem + RootMem | LightMem,T-Mem | T-Mem
+Maximum architecture overlap,LightMem,TACITREE,0,trade-off,1,1,0,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Maximum architecture overlap,LightMem,TACITREE,1,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Maximum architecture overlap,LightMem,TACITREE,3,A dominates,1,0,1,L05 | E02,19.77 | -0.04,1,1,LightMem + RootMem | LightMem,TACITREE | TACITREE
+Maximum architecture overlap,MEM1,MemAgent,0,B dominates,0,2,0,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Maximum architecture overlap,MEM1,MemAgent,1,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Maximum architecture overlap,MEM1,MemAgent,3,B dominates,0,1,1,E04 | E05,-0.67 | -36.72,1,1,MEM1 | MEM1,MemAgent | MemAgent
+Maximum architecture overlap,MRAgent,Mem0,0,A dominates,2,0,0,L01 | L03,17.03 | 31.76,1,1,MRAgent | MRAgent,Mem0 | Mem0
+Maximum architecture overlap,MRAgent,Mem0,1,A dominates,2,0,0,L01 | L03,17.03 | 31.76,1,1,MRAgent | MRAgent,Mem0 | Mem0
+Maximum architecture overlap,MRAgent,Mem0,3,A dominates,2,0,0,L01 | L03,17.03 | 31.76,1,1,MRAgent | MRAgent,Mem0 | Mem0
+Maximum architecture overlap,MRAgent,MemoryOS,0,A dominates,2,0,0,L01 | L03,24.61 | 34.25,1,1,MRAgent | MRAgent,MemoryOS | MemoryOS
+Maximum architecture overlap,MRAgent,MemoryOS,1,A dominates,2,0,0,L01 | L03,24.61 | 34.25,1,1,MRAgent | MRAgent,MemoryOS | MemoryOS
+Maximum architecture overlap,MRAgent,MemoryOS,3,A dominates,2,0,0,L01 | L03,24.61 | 34.25,1,1,MRAgent | MRAgent,MemoryOS | MemoryOS
+Maximum architecture overlap,Mem0,MemOS,0,B dominates,0,2,0,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Maximum architecture overlap,Mem0,MemOS,1,B dominates,0,1,1,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Maximum architecture overlap,Mem0,MemOS,3,all within threshold,0,0,2,L05 | E02,-1.26 | -0.09,1,1,Mem0 | Mem0,MemOS | MemOS + RootMem
+Maximum architecture overlap,Mem0,MemoryOS,0,A dominates,2,0,0,L01 | L03,7.58 | 2.49,1,1,Mem0 | Mem0,MemoryOS | MemoryOS
+Maximum architecture overlap,Mem0,MemoryOS,1,A dominates,2,0,0,L01 | L03,7.58 | 2.49,1,1,Mem0 | Mem0,MemoryOS | MemoryOS
+Maximum architecture overlap,Mem0,MemoryOS,3,A dominates,1,0,1,L01 | L03,7.58 | 2.49,1,1,Mem0 | Mem0,MemoryOS | MemoryOS
+Maximum architecture overlap,Mem0,T-Mem,0,B dominates,0,2,0,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Maximum architecture overlap,Mem0,T-Mem,1,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Maximum architecture overlap,Mem0,T-Mem,3,B dominates,0,1,1,L05 | E02,-6.00 | -0.13,1,1,Mem0 | Mem0,T-Mem | T-Mem
+Maximum architecture overlap,Mem0,TACITREE,0,trade-off,1,1,0,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Maximum architecture overlap,Mem0,TACITREE,1,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Maximum architecture overlap,Mem0,TACITREE,3,A dominates,1,0,1,L05 | E02,7.72 | -0.13,1,1,Mem0 | Mem0,TACITREE | TACITREE
+Maximum architecture overlap,MemGPT,MemoryBank,0,trade-off,1,1,0,L02 | L04,-7.500 | 7.500,1,1,MemGPT | MemGPT,MemoryBank | MemoryBank
+Maximum architecture overlap,MemGPT,MemoryBank,1,trade-off,1,1,0,L02 | L04,-7.500 | 7.500,1,1,MemGPT | MemGPT,MemoryBank | MemoryBank
+Maximum architecture overlap,MemGPT,MemoryBank,3,trade-off,1,1,0,L02 | L04,-7.500 | 7.500,1,1,MemGPT | MemGPT,MemoryBank | MemoryBank
+Maximum architecture overlap,MemGPT,SCMemory,0,A dominates,2,0,0,L02 | L04,15.000 | 15.000,1,1,MemGPT | MemGPT,SCMemory | SCMemory
+Maximum architecture overlap,MemGPT,SCMemory,1,A dominates,2,0,0,L02 | L04,15.000 | 15.000,1,1,MemGPT | MemGPT,SCMemory | SCMemory
+Maximum architecture overlap,MemGPT,SCMemory,3,A dominates,2,0,0,L02 | L04,15.000 | 15.000,1,1,MemGPT | MemGPT,SCMemory | SCMemory
+Maximum architecture overlap,MemOS,T-Mem,0,B dominates,0,2,0,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Maximum architecture overlap,MemOS,T-Mem,1,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Maximum architecture overlap,MemOS,T-Mem,3,B dominates,0,1,1,L05 | E02,-4.74 | -0.04,1,1,MemOS | MemOS + RootMem,T-Mem | T-Mem
+Maximum architecture overlap,MemOS,TACITREE,0,trade-off,1,1,0,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Maximum architecture overlap,MemOS,TACITREE,1,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Maximum architecture overlap,MemOS,TACITREE,3,A dominates,1,0,1,L05 | E02,8.98 | -0.04,1,1,MemOS | MemOS + RootMem,TACITREE | TACITREE
+Maximum architecture overlap,MemoryBank,SCMemory,0,A dominates,2,0,0,L02 | L04,22.500 | 7.500,1,1,MemoryBank | MemoryBank,SCMemory | SCMemory
+Maximum architecture overlap,MemoryBank,SCMemory,1,A dominates,2,0,0,L02 | L04,22.500 | 7.500,1,1,MemoryBank | MemoryBank,SCMemory | SCMemory
+Maximum architecture overlap,MemoryBank,SCMemory,3,A dominates,2,0,0,L02 | L04,22.500 | 7.500,1,1,MemoryBank | MemoryBank,SCMemory | SCMemory
+Maximum architecture overlap,T-Mem,TACITREE,0,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Maximum architecture overlap,T-Mem,TACITREE,1,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
+Maximum architecture overlap,T-Mem,TACITREE,3,A dominates,1,0,1,L05 | E02,13.72 | 0.00,1,1,T-Mem | T-Mem,TACITREE | TACITREE
